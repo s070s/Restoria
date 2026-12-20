@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Θωμάς Ξυδάκης",
+      "en": "Dr. Thomas Xydakis"
+    },
+    "doctor.specialty": "Οφθαλμίατρος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0106",
+      "en": "Reg. No. 0106"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Λάρισας",
+      "en": "Medical Association of Larisa"
+    },
+    "doctor.bio": {
+      "el": "Ο Δρ. Θωμάς Ξυδάκης είναι οφθαλμίατρος στη Λάρισα, με πάνω από 16 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με το γλαύκωμα και τις παθήσεις του αμφιβληστροειδούς.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο του, στη διεύθυνση Ρούσβελτ 24.",
+      "en": "Dr. Thomas Xydakis is an ophthalmologist in Larisa with more than 16 years of experience. He focuses on glaucoma and retinal conditions.\n\nHe sees patients by appointment at his office, 24 Roosevelt Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓαλλικά",
+    "practice.name": {
+      "el": "Οφθαλμολογικό Ιατρείο Ξυδάκη",
+      "en": "Xydakis Ophthalmology Office"
+    },
+    "practice.brandLine": {
+      "el": "Καθαρή όραση για όλους",
+      "en": "Clear vision for everyone"
+    },
+    "practice.wordmark": {
+      "el": "Ξυδάκης",
+      "en": "Xydakis"
+    },
+    "practice.blurb": {
+      "el": "Οφθαλμολογικό Ιατρείο στη Λάρισα.",
+      "en": "Ophthalmology Office in Larisa."
+    },
+    "contact.phone": "2410 555 106",
+    "contact.mobile": "6944 555 106",
+    "contact.whatsapp": "Όχι",
+    "contact.viber": "Όχι",
+    "contact.email": "xydakis@example.com",
+    "contact.street": {
+      "el": "Ρούσβελτ 24",
+      "en": "24 Roosevelt Street"
+    },
+    "contact.zip": "413 35",
+    "contact.area": {
+      "el": "Κέντρο",
+      "en": "City centre"
+    },
+    "contact.city": {
+      "el": "Λάρισα",
+      "en": "Larisa"
+    },
+    "contact.lat": "39.6390",
+    "contact.lng": "22.4210",
+    "hours.monday": "08:30-13:30",
+    "hours.tuesday": "08:30-13:30, 17:00-20:00",
+    "hours.wednesday": "08:30-13:30",
+    "hours.thursday": "08:30-13:30, 17:00-20:00",
+    "hours.friday": "08:30-13:30",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Οφθαλμολογικός έλεγχος",
+      "en": "Eye examination"
+    },
+    "services.1.description": {
+      "el": "Πλήρης έλεγχος όρασης και υγείας των ματιών.",
+      "en": "A complete check of vision and eye health."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Μέτρηση πίεσης ματιού",
+      "en": "Eye pressure measurement"
+    },
+    "services.2.description": {
+      "el": "Έλεγχος για γλαύκωμα με ανώδυνη μέτρηση.",
+      "en": "A glaucoma check with a painless measurement."
+    },
+    "services.2.duration": "15 λεπτά",
+    "services.3.name": {
+      "el": "Εξέταση βυθού",
+      "en": "Fundus examination"
+    },
+    "services.3.description": {
+      "el": "Εξέταση του αμφιβληστροειδούς με διαστολή της κόρης.",
+      "en": "An examination of the retina with a dilated pupil."
+    },
+    "services.3.duration": "30 λεπτά",
+    "about.education.1.years": "2002-2008",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Πανεπιστήμιο Θεσσαλίας",
+      "en": "University of Thessaly"
+    },
+    "about.education.2.years": "2008-2013",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Οφθαλμολογίας",
+      "en": "Ophthalmology residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Λάρισας",
+      "en": "Larisa General Hospital"
+    },
+    "about.experience.1.years": "2013-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Λάρισα",
+      "en": "Larisa"
+    },
+    "about.expertise.1": {
+      "el": "Γλαύκωμα",
+      "en": "Glaucoma"
+    },
+    "about.expertise.2": {
+      "el": "Εξέταση βυθού",
+      "en": "Fundus examination"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2410 555 106 ή στείλτε e-mail στο xydakis@example.com.",
+      "en": "Call 2410 555 106 or send an e-mail to xydakis@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "xydakis@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Θωμάς Ξυδάκης – Οφθαλμίατρος",
+      "en": "Dr. Thomas Xydakis – ophthalmologist"
+    },
+    "seo.home.title": {
+      "el": "Οφθαλμίατρος στη Λάρισα | Δρ. Θωμάς Ξυδάκης",
+      "en": "ophthalmologist in Larisa | Dr. Thomas Xydakis"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με οφθαλμίατρος στη Λάρισα. Οφθαλμολογικό Ιατρείο Ξυδάκη.",
+      "en": "Book an appointment with an ophthalmologist in Larisa. Xydakis Ophthalmology Office."
+    }
+  },
+  "design": {
+    "seed": "1106"
+  }
+}

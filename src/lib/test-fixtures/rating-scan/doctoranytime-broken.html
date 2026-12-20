@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<!-- Hand-made sample of a page that is not a profile (plan 36): a broken JSON-LD block, JSON-LD without a
+     rating, and no header badge. The parser must find nothing. -->
+<html lang="el">
+<head>
+<title>Η σελίδα δεν βρέθηκε | doctoranytime</title>
+<script type="application/ld+json">{ "@type": "Physician", "aggregateRating": { "ratingValue": </script>
+<script type="application/ld+json">{ "@context": "https://schema.org/", "@type": "Organization", "name": "doctoranytime" }</script>
+</head>
+<body>
+<h1>Η σελίδα που ζητήσατε δεν υπάρχει.</h1>
+<span class="grade">Βαθμός</span>
+</body>
+</html>

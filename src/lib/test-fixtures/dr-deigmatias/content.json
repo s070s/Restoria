@@ -1,0 +1,1619 @@
+{
+  "schemaVersion": 2,
+  "vertical": "doctor",
+  "identity": {
+    "name": {
+      "el": "Ανδρέας Δειγματιάς",
+      "en": "Andreas Deigmatias"
+    },
+    "brandLine": {
+      "el": "Ουρολόγος – Ανδρολόγος",
+      "en": "Urologist – Andrologist"
+    },
+    "logo": "content/media/logo.svg",
+    "icons": {
+      "icon": "content/media/icons/icon.svg",
+      "appleIcon": "content/media/icons/apple-icon.png",
+      "favicon": "content/media/icons/favicon.ico"
+    },
+    "domain": "dr-deigmatias.gsotiro.workers.dev",
+    "seoSiteName": {
+      "el": "Ανδρέας Δειγματιάς — Ουρολόγος Ηλιούπολη",
+      "en": "Andreas Deigmatias — Urologist Ilioupoli"
+    },
+    "noindex": true
+  },
+  "theme": {
+    "tokens": {
+      "--background": {
+        "light": "#ffffff",
+        "dark": "#ffffff"
+      },
+      "--foreground": {
+        "light": "#1a1b1d",
+        "dark": "#1a1b1d"
+      },
+      "--surface": {
+        "light": "#f2f6f7",
+        "dark": "#f2f6f7"
+      },
+      "--gold": {
+        "light": "#216676",
+        "dark": "#216676"
+      },
+      "--gold-soft": {
+        "light": "#267588",
+        "dark": "#267588"
+      },
+      "--card": {
+        "light": "#ffffff",
+        "dark": "#ffffff"
+      },
+      "--card-foreground": {
+        "light": "#1a1b1d",
+        "dark": "#1a1b1d"
+      },
+      "--popover": {
+        "light": "#ffffff",
+        "dark": "#ffffff"
+      },
+      "--popover-foreground": {
+        "light": "#1a1b1d",
+        "dark": "#1a1b1d"
+      },
+      "--primary": {
+        "light": "#216676",
+        "dark": "#216676"
+      },
+      "--primary-foreground": {
+        "light": "#ffffff",
+        "dark": "#ffffff"
+      },
+      "--secondary": {
+        "light": "#f2f6f7",
+        "dark": "#f2f6f7"
+      },
+      "--secondary-foreground": {
+        "light": "#1a1b1d",
+        "dark": "#1a1b1d"
+      },
+      "--muted": {
+        "light": "#f2f6f7",
+        "dark": "#f2f6f7"
+      },
+      "--muted-foreground": {
+        "light": "#505359",
+        "dark": "#505359"
+      },
+      "--accent": {
+        "light": "#f2f6f7",
+        "dark": "#f2f6f7"
+      },
+      "--accent-foreground": {
+        "light": "#1a1b1d",
+        "dark": "#1a1b1d"
+      },
+      "--destructive": {
+        "light": "#95310a",
+        "dark": "#95310a"
+      },
+      "--border": {
+        "light": "color-mix(in srgb, #216676 14%, transparent)",
+        "dark": "color-mix(in srgb, #216676 14%, transparent)"
+      },
+      "--input": {
+        "light": "color-mix(in srgb, #1a1b1d 48%, transparent)",
+        "dark": "color-mix(in srgb, #1a1b1d 48%, transparent)"
+      },
+      "--ring": {
+        "light": "color-mix(in srgb, #216676 70%, transparent)",
+        "dark": "color-mix(in srgb, #216676 70%, transparent)"
+      },
+      "--chart-1": {
+        "light": "#216676",
+        "dark": "#216676"
+      },
+      "--chart-2": {
+        "light": "#6b6f76",
+        "dark": "#6b6f76"
+      },
+      "--chart-3": {
+        "light": "#9a9ea4",
+        "dark": "#9a9ea4"
+      },
+      "--chart-4": {
+        "light": "#c7cad0",
+        "dark": "#c7cad0"
+      },
+      "--chart-5": {
+        "light": "#e4e6e9",
+        "dark": "#e4e6e9"
+      },
+      "--sidebar": {
+        "light": "#ffffff",
+        "dark": "#ffffff"
+      },
+      "--sidebar-foreground": {
+        "light": "#1a1b1d",
+        "dark": "#1a1b1d"
+      },
+      "--sidebar-primary": {
+        "light": "#216676",
+        "dark": "#216676"
+      },
+      "--sidebar-primary-foreground": {
+        "light": "#ffffff",
+        "dark": "#ffffff"
+      },
+      "--sidebar-accent": {
+        "light": "#f2f6f7",
+        "dark": "#f2f6f7"
+      },
+      "--sidebar-accent-foreground": {
+        "light": "#1a1b1d",
+        "dark": "#1a1b1d"
+      },
+      "--sidebar-border": {
+        "light": "color-mix(in srgb, #216676 14%, transparent)",
+        "dark": "color-mix(in srgb, #216676 14%, transparent)"
+      },
+      "--sidebar-ring": {
+        "light": "color-mix(in srgb, #216676 70%, transparent)",
+        "dark": "color-mix(in srgb, #216676 70%, transparent)"
+      }
+    },
+    "fonts": {
+      "heading": {
+        "family": "Commissioner",
+        "source": "google",
+        "url": null,
+        "fallback": "system-ui, sans-serif",
+        "weights": [
+          300,
+          400,
+          700
+        ]
+      },
+      "body": {
+        "family": "Manrope",
+        "source": "google",
+        "url": null,
+        "fallback": "system-ui, sans-serif",
+        "weights": [
+          300,
+          400,
+          700
+        ]
+      }
+    },
+    "textStyles": {
+      "body": {
+        "fontRef": "body",
+        "weight": 300
+      },
+      "heading1": {
+        "fontRef": "heading",
+        "weight": 700
+      },
+      "heading2": {
+        "fontRef": "heading",
+        "weight": 700
+      },
+      "heading3": {
+        "fontRef": "heading",
+        "weight": 700
+      },
+      "kicker": {
+        "fontRef": "body",
+        "weight": 500,
+        "sizeRem": {
+          "desktop": 0.75,
+          "tablet": 0.75,
+          "mobile": 0.75
+        }
+      }
+    },
+    "baseFontSize": 106.25,
+    "letterCase": {
+      "titles": "normal",
+      "menu": "normal",
+      "buttons": "normal"
+    }
+  },
+  "contact": {
+    "phone": "+302107000000",
+    "mobile": "+30 690 000 0001",
+    "mobileApps": {
+      "whatsapp": true,
+      "viber": true
+    },
+    "email": null,
+    "address": {
+      "street": "Οδός Δείγματος 10",
+      "zip": "16342",
+      "area": "Ηλιούπολη",
+      "city": "Αθήνα",
+      "full": "Οδός Δείγματος 10, 16342 Ηλιούπολη, Αττική",
+      "streetEn": "10 Deigmatos Street",
+      "areaEn": "Ilioupoli",
+      "cityEn": "Athens"
+    },
+    "coords": {
+      "lat": 37.9143566,
+      "lng": 23.7459198
+    },
+    "hours": [
+      {
+        "day": "sunday",
+        "open": false
+      },
+      {
+        "day": "monday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "16:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "tuesday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "16:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "wednesday",
+        "open": false
+      },
+      {
+        "day": "thursday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "16:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "friday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "16:00",
+            "close": "21:00"
+          }
+        ]
+      },
+      {
+        "day": "saturday",
+        "open": false
+      }
+    ],
+    "socials": {
+      "instagram": null,
+      "facebook": null,
+      "tiktok": null,
+      "linkedin": "https://gr.linkedin.com/in/andreas-deigmatias-a0000000",
+      "youtube": null,
+      "x": null,
+      "threads": null,
+      "pinterest": null
+    }
+  },
+  "integrations": {
+    "calcom": {
+      "username": null,
+      "eventType": null
+    },
+    "brevo": {
+      "listId": null,
+      "returnPage": null
+    }
+  },
+  "presence": {
+    "google": "https://www.google.com/maps/place/Deigmatias+Example",
+    "googleMaps": "https://maps.app.goo.gl/ExAmPlE0000000000",
+    "doctoranytime": "https://www.doctoranytime.gr/d/Ourologos/deigmatias-andreas",
+    "xrysosOdigos": null,
+    "vrisko": null
+  },
+  "rating": {
+    "average": 5,
+    "count": 28,
+    "asOf": "2026-10-07",
+    "featuredReviews": [
+      {
+        "author": "G. G.",
+        "stars": 5,
+        "text": "Πολύ καλή εμπειρία. Ο γιατρός ήταν ήρεμος και προσεκτικός, μου εξήγησε τα πάντα με υπομονή και έφυγα με όλες τις απαντήσεις που χρειαζόμουν.",
+        "originalDate": "05/2026",
+        "sourceUrl": "https://www.google.com/maps/place/Deigmatias+Example",
+        "source": "Google"
+      },
+      {
+        "author": "Β.",
+        "stars": 5,
+        "text": "Συνεπής στο ραντεβού, ευγενικός και πολύ κατατοπιστικός. Το συστήνω.",
+        "originalDate": "07/2026",
+        "sourceUrl": "https://www.doctoranytime.gr/d/Ourologos/deigmatias-andreas",
+        "source": "DoctorAnytime"
+      },
+      {
+        "author": "D.",
+        "stars": 5,
+        "text": "Με άκουσε προσεκτικά και βρήκε γρήγορα τι έφταιγε. Ευχαριστώ πολύ.",
+        "originalDate": "07/2026",
+        "sourceUrl": "https://www.doctoranytime.gr/d/Ourologos/deigmatias-andreas",
+        "source": "DoctorAnytime"
+      },
+      {
+        "author": "M. K.",
+        "stars": 5,
+        "text": "Ήρθαμε με ένα επείγον πρόβλημα και μας εξυπηρέτησε την ίδια μέρα. Μας εξήγησε καθαρά κάθε βήμα και μας κράτησε ενήμερους μέχρι το τέλος. Ευγενικός και πολύ επαγγελματίας.",
+        "originalDate": "04/2026",
+        "sourceUrl": "https://www.google.com/maps/place/Deigmatias+Example",
+        "source": "Google"
+      },
+      {
+        "author": "G.",
+        "stars": 5,
+        "text": "Άψογη εξυπηρέτηση από την πρώτη επικοινωνία μέχρι την εξέταση.",
+        "originalDate": "07/2026",
+        "sourceUrl": "https://www.doctoranytime.gr/d/Ourologos/deigmatias-andreas",
+        "source": "DoctorAnytime"
+      },
+      {
+        "author": "A. G.",
+        "stars": 5,
+        "text": "Ευχάριστος χώρος, ήρεμη ατμόσφαιρα και γιατρός που εξηγεί με απλά λόγια. Ένιωσα άνετα από την αρχή και πήρα σαφείς οδηγίες για τη συνέχεια.",
+        "originalDate": "12/2025",
+        "sourceUrl": "https://www.google.com/maps/place/Deigmatias+Example",
+        "source": "Google"
+      },
+      {
+        "author": "Κ.",
+        "stars": 5,
+        "text": "Σοβαρός και προσεκτικός γιατρός. Νιώθεις ασφάλεια.",
+        "originalDate": "06/2026",
+        "sourceUrl": "https://www.doctoranytime.gr/d/Ourologos/deigmatias-andreas",
+        "source": "DoctorAnytime"
+      },
+      {
+        "author": "Π.",
+        "stars": 5,
+        "text": "Όλα πολύ καλά. Πήρα όλες τις πληροφορίες που ήθελα.",
+        "originalDate": "05/2026",
+        "sourceUrl": "https://www.doctoranytime.gr/d/Ourologos/deigmatias-andreas",
+        "source": "DoctorAnytime"
+      }
+    ]
+  },
+  "announcement": null,
+  "site": {
+    "header": {
+      "cta": {
+        "label": {
+          "el": "Κλείστε ραντεβού",
+          "en": "Book an appointment"
+        },
+        "href": "https://www.doctoranytime.gr/d/Ourologos/deigmatias-andreas"
+      },
+      "showBrandLine": false,
+      "mobileLayout": "centered",
+      "homeLink": true,
+      "groups": [
+        {
+          "key": "about-doctor",
+          "label": {
+            "el": "Σχετικά με τον Ιατρό",
+            "en": "About the Doctor"
+          },
+          "order": 1
+        },
+        {
+          "key": "services",
+          "label": {
+            "el": "Υπηρεσίες",
+            "en": "Services"
+          },
+          "order": 2,
+          "source": "services",
+          "page": "services"
+        }
+      ]
+    },
+    "footer": {
+      "blurb": {
+        "el": "",
+        "en": ""
+      },
+      "newsletter": {
+        "enabled": true,
+        "title": {
+          "el": "Ενημερωτικό δελτίο",
+          "en": "Newsletter"
+        },
+        "body": {
+          "el": "Νέα του ιατρείου και ενημερωτικά άρθρα. Διαγραφή με ένα κλικ, όποτε θέλετε.",
+          "en": "Office news and informative articles. Unsubscribe with one click, any time."
+        },
+        "consentText": {
+          "el": "Με την εγγραφή σας αποδέχεστε την",
+          "en": "By subscribing you accept the"
+        },
+        "successMessage": {
+          "el": "Σας στείλαμε ένα email. Πατήστε τον σύνδεσμο που περιέχει για να ολοκληρωθεί η εγγραφή.",
+          "en": "We have sent you an e-mail. Click the link in it to complete your subscription."
+        }
+      },
+      "showLocation": false,
+      "brandIcons": "always",
+      "showUpdated": true
+    },
+    "notFound": {
+      "title": {
+        "el": "Η σελίδα δεν βρέθηκε",
+        "en": "Page not found"
+      },
+      "body": {
+        "el": "Η σελίδα που αναζητάτε δεν υπάρχει.",
+        "en": "The page you're looking for doesn't exist."
+      }
+    }
+  },
+  "practice": {
+    "doctorName": {
+      "el": "Ανδρέας Δειγματιάς",
+      "en": "Andreas Deigmatias"
+    },
+    "specialty": {
+      "el": "Ουρολόγος – Ανδρολόγος",
+      "en": "Urologist – Andrologist"
+    },
+    "medicalSpecialty": "Urologic",
+    "credentials": [
+      {
+        "title": {
+          "el": "Πτυχίο Ιατρικής",
+          "en": "Medical Degree"
+        },
+        "year": 2010,
+        "institution": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης"
+      },
+      {
+        "title": {
+          "el": "MSc, Ανδρολογία και Αναπαραγωγή",
+          "en": "MSc, Andrology and Reproduction"
+        },
+        "year": 2024,
+        "institution": "Πανεπιστήμιο Δυτικής Αττικής"
+      }
+    ],
+    "services": [
+      {
+        "slug": "fusion-biopsy",
+        "name": {
+          "el": "Βιοψία προστάτη με fusion",
+          "en": "Fusion prostate biopsy"
+        },
+        "description": {
+          "el": "Σύγχρονη τεχνική στοχευμένης βιοψίας που συνδυάζει τα ευρήματα της πολυπαραμετρικής μαγνητικής τομογραφίας με την υπερηχογραφική απεικόνιση σε πραγματικό χρόνο.",
+          "en": "A modern targeted-biopsy technique combining multiparametric MRI findings with real-time ultrasound imaging."
+        },
+        "duration": null,
+        "icon": "content/media/services/fusion-biopsy.jpg",
+        "image": "content/media/services/fusion-biopsy.jpg",
+        "imageAlt": {
+          "el": "Βιοψία προστάτη με τεχνική fusion",
+          "en": "Fusion prostate biopsy"
+        },
+        "seo": {
+          "title": {
+            "el": "Βιοψία προστάτη με fusion | Ουρολόγος Ηλιούπολη",
+            "en": "Fusion prostate biopsy | Urologist Ilioupoli"
+          },
+          "description": {
+            "el": "Στοχευμένη βιοψία προστάτη με MRI και υπέρηχο σε πραγματικό χρόνο. Κλείστε ραντεβού με τον ουρολόγο Δρ. Ανδρέα Δειγματιά στην Ηλιούπολη.",
+            "en": "Targeted prostate biopsy combining MRI and real-time ultrasound imaging. Book an appointment with urologist Dr. Andreas Deigmatias in Ilioupoli, Athens."
+          }
+        },
+        "sections": [
+          {
+            "heading": {
+              "el": "Πότε ενδείκνυται;",
+              "en": "When is it indicated?"
+            },
+            "text": {
+              "el": "Η βιοψία fusion προτείνεται σε άνδρες με αυξημένο PSA, παθολογική δακτυλική εξέταση ή ύποπτα ευρήματα στη μαγνητική τομογραφία. Είναι επίσης ιδιαίτερα χρήσιμη σε περιπτώσεις όπου προηγούμενη βιοψία ήταν αρνητική, αλλά εξακολουθεί να υπάρχει κλινική υποψία για καρκίνο του προστάτη.",
+              "en": "Fusion biopsy is recommended for men with an elevated PSA, an abnormal digital rectal examination or suspicious findings on MRI. It is also particularly useful in cases where a previous biopsy was negative but there is still clinical suspicion of prostate cancer."
+            }
+          },
+          {
+            "heading": {
+              "el": "Γιατί να επιλέξω βιοψία fusion;",
+              "en": "Why choose a fusion biopsy?"
+            },
+            "text": {
+              "el": "Η τεχνική fusion προσφέρει μεγαλύτερη ακρίβεια στον εντοπισμό κλινικά σημαντικών καρκίνων, μειώνοντας παράλληλα την πιθανότητα άσκοπων ή επαναλαμβανόμενων βιοψιών. Χάρη στη στοχευμένη λήψη δειγμάτων, βελτιώνεται η διαγνωστική αξιοπιστία και διευκολύνεται η λήψη των κατάλληλων θεραπευτικών αποφάσεων.",
+              "en": "The fusion technique offers greater accuracy in detecting clinically significant cancers, while reducing the likelihood of unnecessary or repeated biopsies. Thanks to targeted sampling, diagnostic reliability is improved and the right treatment decisions can be made more easily."
+            }
+          },
+          {
+            "heading": {
+              "el": "Τα οφέλη της μεθόδου",
+              "en": "Benefits of the method"
+            },
+            "text": {
+              "el": "• Υψηλότερη διαγνωστική ακρίβεια\n• Στοχευμένη δειγματοληψία ύποπτων βλαβών\n• Μικρότερη πιθανότητα να μην ανιχνευθεί σημαντικός καρκίνος\n• Χρήσιμη σε ασθενείς με προηγούμενες αρνητικές βιοψίες\n• Συμβάλλει στον καλύτερο σχεδιασμό της θεραπείας",
+              "en": "• Higher diagnostic accuracy\n• Targeted sampling of suspicious lesions\n• Lower likelihood of missing a significant cancer\n• Useful for patients with previous negative biopsies\n• Helps with better treatment planning"
+            }
+          },
+          {
+            "heading": {
+              "el": "Τι να περιμένω;",
+              "en": "What should I expect?"
+            },
+            "text": {
+              "el": "Η διαδικασία πραγματοποιείται υπό κατάλληλη αναισθησία και είναι συνήθως σύντομη και καλά ανεκτή. Ο ασθενής επιστρέφει σύντομα στις καθημερινές του δραστηριότητες, ενώ τα αποτελέσματα της ιστολογικής ανάλυσης καθοδηγούν τα επόμενα βήματα της αντιμετώπισης.",
+              "en": "The procedure is performed under appropriate anesthesia and is usually short and well tolerated. The patient soon returns to daily activities, while the results of the histological analysis guide the next steps of treatment."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "flexible-ureteroscopy",
+        "name": {
+          "el": "Εύκαμπτη ουρητηροσκόπηση",
+          "en": "Flexible ureteroscopy"
+        },
+        "description": {
+          "el": "Ελάχιστα επεμβατική ενδοσκοπική μέθοδος: ένα λεπτό εύκαμπτο ενδοσκόπιο φτάνει από τις φυσικές οδούς έως τον ουρητήρα και τον νεφρό, για τη διάγνωση και την αντιμετώπιση λίθων, αιματουρίας και στενωμάτων, χωρίς τομές.",
+          "en": "A minimally invasive endoscopic method: a thin flexible scope reaches the ureter and kidney through the natural urinary passages, to diagnose and treat stones, blood in the urine and narrowing, without incisions."
+        },
+        "duration": null,
+        "icon": "content/media/services/flexible-urethroscopy.jpg",
+        "image": "content/media/services/flexible-urethroscopy.jpg",
+        "imageAlt": {
+          "el": "Εύκαμπτη ουρητηροσκόπηση",
+          "en": "Flexible ureteroscopy"
+        },
+        "seo": {
+          "title": {
+            "el": "Εύκαμπτη ουρητηροσκόπηση | Ουρολόγος Ηλιούπολη",
+            "en": "Flexible ureteroscopy | Urologist Ilioupoli"
+          },
+          "description": {
+            "el": "Εύκαμπτη ουρητηροσκόπηση: διάγνωση και θεραπεία λίθων νεφρού και ουρητήρα με λεπτό εύκαμπτο ενδοσκόπιο, χωρίς τομές. Ουρολόγος Δρ. Α. Δειγματιάς, Ηλιούπολη.",
+            "en": "Flexible ureteroscopy: diagnosis and treatment of kidney and ureter stones with a thin flexible scope, no incisions. Urologist Dr. A. Deigmatias, Ilioupoli."
+          }
+        },
+        "sections": [
+          {
+            "heading": {
+              "el": "Πότε συνιστάται;",
+              "en": "When is it recommended?"
+            },
+            "text": {
+              "el": "Η εξέταση ενδείκνυται κυρίως για τη διάγνωση και αντιμετώπιση λίθων του ουροποιητικού συστήματος, καθώς και για τη διερεύνηση αιματουρίας, στενωμάτων ή ύποπτων αλλοιώσεων του ουρητήρα και του νεφρού.",
+              "en": "The procedure is mainly used to diagnose and treat stones of the urinary tract, and to investigate blood in the urine, narrowing or suspicious changes of the ureter and kidney."
+            }
+          },
+          {
+            "heading": {
+              "el": "Γιατί να επιλέξω εύκαμπτη ουρητηροσκόπηση;",
+              "en": "Why choose flexible ureteroscopy?"
+            },
+            "text": {
+              "el": "Η μέθοδος επιτρέπει άμεση οπτικοποίηση του ουροποιητικού συστήματος και, σε πολλές περιπτώσεις, ταυτόχρονη θεραπεία χωρίς την ανάγκη ανοικτού χειρουργείου. Προσφέρει υψηλή ακρίβεια, γρήγορη ανάρρωση και μικρότερη επιβάρυνση για τον ασθενή.",
+              "en": "The method allows direct visualization of the urinary tract and, in many cases, treatment at the same time, without the need for open surgery. It offers high accuracy, fast recovery and less strain on the patient."
+            }
+          },
+          {
+            "heading": {
+              "el": "Τα οφέλη της μεθόδου",
+              "en": "Benefits of the method"
+            },
+            "text": {
+              "el": "• Ελάχιστα επεμβατική προσέγγιση χωρίς τομές\n• Υψηλή επιτυχία στην αντιμετώπιση λίθων του νεφρού και του ουρητήρα\n• Μειωμένος μετεγχειρητικός πόνος\n• Σύντομη νοσηλεία και ταχεία επιστροφή στις καθημερινές δραστηριότητες\n• Δυνατότητα διάγνωσης και θεραπείας στην ίδια επέμβαση",
+              "en": "• A minimally invasive approach with no incisions\n• High success in treating kidney and ureter stones\n• Less pain after the procedure\n• A short hospital stay and a quick return to daily activities\n• Diagnosis and treatment in the same procedure"
+            }
+          },
+          {
+            "heading": {
+              "el": "Τι να περιμένω;",
+              "en": "What should I expect?"
+            },
+            "text": {
+              "el": "Η επέμβαση πραγματοποιείται συνήθως με αναισθησία και έχει μικρή διάρκεια. Μετά την ολοκλήρωσή της, οι περισσότεροι ασθενείς επιστρέφουν σύντομα στις καθημερινές τους δραστηριότητες, ακολουθώντας τις οδηγίες του θεράποντος ουρολόγου.",
+              "en": "The procedure is usually performed under anesthesia and takes a short time. Afterwards, most patients soon return to their daily activities, following the instructions of their urologist."
+            }
+          }
+        ]
+      },
+      {
+        "slug": "uroflowmetry",
+        "name": {
+          "el": "Ουρομέτρηση",
+          "en": "Uroflowmetry"
+        },
+        "description": {
+          "el": "Αξιολόγηση της ροής των ούρων και της λειτουργίας του κατώτερου ουροποιητικού συστήματος.",
+          "en": "Assessment of urine flow and lower urinary tract function."
+        },
+        "duration": null,
+        "icon": "content/media/services/uroflowmetry.jpg",
+        "image": "content/media/services/uroflowmetry.jpg",
+        "imageAlt": {
+          "el": "Ουρομέτρηση – μέτρηση ροής ούρων",
+          "en": "Uroflowmetry — urine flow measurement"
+        },
+        "seo": {
+          "title": {
+            "el": "Ουρομέτρηση | Ουρολόγος Ηλιούπολη",
+            "en": "Uroflowmetry | Urologist Ilioupoli"
+          },
+          "description": {
+            "el": "Αξιολόγηση της ροής των ούρων και του ουροποιητικού συστήματος. Κλείστε ραντεβού με τον ουρολόγο Δρ. Ανδρέα Δειγματιά στην Ηλιούπολη.",
+            "en": "Assessment of urine flow and lower urinary tract function. Book an appointment with urologist Dr. Andreas Deigmatias in Ilioupoli, Athens."
+          }
+        },
+        "sections": [
+          {
+            "heading": {
+              "el": "Πότε συνιστάται;",
+              "en": "When is it recommended?"
+            },
+            "text": {
+              "el": "Η εξέταση συνιστάται σε άνδρες που εμφανίζουν συμπτώματα όπως αδύναμη ροή ούρων, δυσκολία στην έναρξη της ούρησης, συχνουρία, νυκτουρία ή αίσθημα ατελούς κένωσης της κύστης.",
+              "en": "The test is recommended for men who have symptoms such as a weak urine stream, difficulty starting urination, frequent urination, nocturia or a feeling of incomplete bladder emptying."
+            }
+          },
+          {
+            "heading": {
+              "el": "Γιατί να κάνω ουρομέτρηση;",
+              "en": "Why have uroflowmetry?"
+            },
+            "text": {
+              "el": "Η ουρομέτρηση βοηθά τον ουρολόγο να αξιολογήσει αντικειμενικά τη λειτουργία της ούρησης και να εντοπίσει πιθανή απόφραξη από διογκωμένο προστάτη ή άλλες διαταραχές του κατώτερου ουροποιητικού συστήματος.",
+              "en": "Uroflowmetry helps the urologist objectively assess urinary function and detect a possible obstruction caused by an enlarged prostate or other disorders of the lower urinary tract."
+            }
+          },
+          {
+            "heading": {
+              "el": "Τα οφέλη της εξέτασης",
+              "en": "Benefits of the test"
+            },
+            "text": {
+              "el": "• Γρήγορη και ανώδυνη διαδικασία\n• Πραγματοποιείται εύκολα στο ιατρείο\n• Δεν απαιτεί επεμβατικές παρεμβάσεις\n• Παρέχει άμεσες πληροφορίες για τη λειτουργία της ούρησης\n• Συμβάλλει στη διάγνωση και παρακολούθηση παθήσεων του προστάτη",
+              "en": "• A quick and painless procedure\n• Easily performed in the office\n• No invasive procedures required\n• Gives immediate information on urinary function\n• Helps diagnose and monitor prostate conditions"
+            }
+          },
+          {
+            "heading": {
+              "el": "Τι να περιμένω;",
+              "en": "What should I expect?"
+            },
+            "text": {
+              "el": "Κατά τη διάρκεια της εξέτασης θα σας ζητηθεί να ουρήσετε σε ειδική συσκευή που καταγράφει την ταχύτητα και τον όγκο της ροής των ούρων. Η διαδικασία διαρκεί λίγα λεπτά και τα αποτελέσματα είναι άμεσα διαθέσιμα για αξιολόγηση από τον ουρολόγο σας.",
+              "en": "During the test you will be asked to urinate into a special device that records the speed and volume of the urine flow. The test takes a few minutes and the results are immediately available for your urologist to assess."
+            }
+          }
+        ]
+      }
+    ],
+    "insurance": [],
+    "languages": [
+      "el",
+      "en"
+    ],
+    "registrationNo": {
+      "el": "Α.Π. 1234",
+      "en": "Reg. No. 1234"
+    },
+    "expertise": [
+      {
+        "el": "Ογκολογική ουρολογία",
+        "en": "Uro-oncology"
+      },
+      {
+        "el": "Ενδοσκοπική ουρολογία",
+        "en": "Endoscopic urology"
+      },
+      {
+        "el": "Λιθίαση ουροποιητικού",
+        "en": "Urinary tract stone disease"
+      },
+      {
+        "el": "Διουρηθρική προστατεκτομή TURis",
+        "en": "TURis transurethral prostatectomy"
+      },
+      {
+        "el": "Ανδρική υπογονιμότητα",
+        "en": "Male infertility"
+      },
+      {
+        "el": "Στυτική δυσλειτουργία",
+        "en": "Erectile dysfunction"
+      },
+      {
+        "el": "Rezūm προστατεκτομή",
+        "en": "Rezūm prostate therapy"
+      }
+    ],
+    "cv": {
+      "education": [
+        {
+          "title": {
+            "el": "Πτυχίο Ιατρικής",
+            "en": "Medical Degree"
+          },
+          "subtitle": {
+            "el": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης",
+            "en": "Aristotle University of Thessaloniki"
+          },
+          "period": {
+            "el": "2003–2010",
+            "en": "2003–2010"
+          }
+        },
+        {
+          "title": {
+            "el": "MSc, Ανδρολογία και Αναπαραγωγή",
+            "en": "MSc, Andrology and Reproduction"
+          },
+          "subtitle": {
+            "el": "Πανεπιστήμιο Δυτικής Αττικής",
+            "en": "University of West Attica"
+          },
+          "period": {
+            "el": "2022–2024",
+            "en": "2022–2024"
+          }
+        }
+      ],
+      "experience": [
+        {
+          "title": {
+            "el": "Ιδιωτικό ιατρείο",
+            "en": "Private doctor"
+          },
+          "subtitle": {
+            "el": "Ηλιούπολη",
+            "en": "Ilioupoli"
+          },
+          "period": {
+            "el": "Σήμερα",
+            "en": "Present"
+          }
+        },
+        {
+          "title": {
+            "el": "Επιμελητής & Επιστημονικός Συνεργάτης",
+            "en": "Consultant & Scientific Collaborator"
+          },
+          "subtitle": {
+            "el": "Κλινική Δείγμα Νότου",
+            "en": "Deigma South Clinic"
+          },
+          "period": {
+            "el": "2023–σήμερα",
+            "en": "2023–present"
+          }
+        },
+        {
+          "title": {
+            "el": "Επιμελητής",
+            "en": "Consultant"
+          },
+          "subtitle": {
+            "el": "Deigma Central Clinic",
+            "en": "Deigma Central Clinic"
+          },
+          "period": {
+            "el": "2021–2023",
+            "en": "2021–2023"
+          }
+        },
+        {
+          "title": {
+            "el": "Επιμελητής",
+            "en": "Consultant"
+          },
+          "subtitle": {
+            "el": "Γενικό Νοσοκομείο Δείγμα",
+            "en": "Deigma General Hospital"
+          },
+          "period": {
+            "el": "2019–2020",
+            "en": "2019–2020"
+          }
+        }
+      ],
+      "collaborations": [
+        {
+          "title": {
+            "el": "Κλινική Δείγμα Νότου",
+            "en": "Deigma South Clinic"
+          },
+          "subtitle": null,
+          "period": null
+        },
+        {
+          "title": {
+            "el": "Deigma Central Clinic",
+            "en": "Deigma Central Clinic"
+          },
+          "subtitle": null,
+          "period": null
+        },
+        {
+          "title": {
+            "el": "Κλινική Δείγμα",
+            "en": "Bioclinic"
+          },
+          "subtitle": null,
+          "period": null
+        }
+      ],
+      "memberships": [
+        {
+          "title": {
+            "el": "Ευρωπαϊκή Ουρολογική Εταιρεία (EAU)",
+            "en": "European Association of Urology (EAU)"
+          },
+          "subtitle": null,
+          "period": {
+            "el": "2017–σήμερα",
+            "en": "2017–present"
+          }
+        }
+      ],
+      "publications": [
+        {
+          "title": {
+            "el": "Συγγραφή κεφαλαίων σε επιστημονικά βιβλία, Deigma Press",
+            "en": "Book chapters, Deigma Press"
+          },
+          "subtitle": null,
+          "period": {
+            "el": "2019",
+            "en": "2019"
+          }
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "enabled": true,
+      "seo": {
+        "title": {
+          "el": "Ανδρέας Δειγματιάς | Ουρολόγος – Ανδρολόγος",
+          "en": "Andreas Deigmatias | Urologist – Andrologist"
+        },
+        "description": {
+          "el": "Ιδιωτικό ιατρείο ουρολογίας του Δρ. Ανδρέα Δειγματιά στην Ηλιούπολη Αθηνών. Ραντεβού, υπηρεσίες, εξειδίκευση και κριτικές ασθενών.",
+          "en": "Private urologist Dr. Andreas Deigmatias in Ilioupoli, Athens. Appointments, services, expertise and patient reviews."
+        },
+        "ogImage": "content/media/og-el.png"
+      },
+      "nav": {
+        "label": {
+          "el": "Αρχική",
+          "en": "Home"
+        },
+        "order": 0,
+        "area": "header"
+      },
+      "sections": [
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "centered",
+            "doctorName": {
+              "el": "Ανδρέας Δειγματιάς",
+              "en": "Andreas Deigmatias"
+            },
+            "specialty": {
+              "el": "Ουρολόγος – Ανδρολόγος, MSc, MD, PhDc",
+              "en": "Urologist – Andrologist, MSc, MD, PhDc"
+            },
+            "background": "content/media/hero-bg.jpg",
+            "backgroundVeil": 55,
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            },
+            "bookDoctorAnytimeLabel": {
+              "el": "Κλείστε ραντεβού",
+              "en": "Book an appointment"
+            },
+            "bookDoctorAnytimeSecondaryLabel": {
+              "el": "…στο DoctorAnytime",
+              "en": "…on DoctorAnytime"
+            },
+            "portraitAlt": {
+              "el": "Ανδρέας Δειγματιάς",
+              "en": "Andreas Deigmatias"
+            }
+          }
+        },
+        {
+          "type": "intro-video",
+          "props": {
+            "kicker": {
+              "el": "Γνωρίστε τον ιατρό",
+              "en": "Meet the doctor"
+            },
+            "width": 1920,
+            "height": 1080,
+            "sources": [
+              {
+                "src": "/images/video/intro-480.mp4",
+                "type": "video/mp4",
+                "width": 854
+              },
+              {
+                "src": "/images/video/intro-720.mp4",
+                "type": "video/mp4",
+                "width": 1280
+              },
+              {
+                "src": "/images/video/intro-1080.mp4",
+                "type": "video/mp4",
+                "width": 1920
+              }
+            ],
+            "posters": [
+              {
+                "src": "/images/video/intro-poster-640.webp",
+                "width": 640
+              },
+              {
+                "src": "/images/video/intro-poster.webp",
+                "width": 1280
+              }
+            ]
+          }
+        },
+        {
+          "type": "services",
+          "props": {
+            "defaultIcon": "content/media/services/default.svg",
+            "kicker": {
+              "el": "Υπηρεσίες",
+              "en": "Services"
+            },
+            "layoutPhone": "rows"
+          }
+        },
+        {
+          "type": "insurance",
+          "props": {
+            "kicker": {
+              "el": "Ασφάλιση",
+              "en": "Insurance"
+            },
+            "title": {
+              "el": "Αποδεκτοί φορείς / ασφάλειες",
+              "en": "Accepted insurers / funds"
+            }
+          }
+        },
+        {
+          "type": "reviews-strip",
+          "props": {
+            "limit": 8,
+            "note": {
+              "el": "17 στο DoctorAnytime · 11 στο Google",
+              "en": "17 on DoctorAnytime · 11 on Google"
+            },
+            "kicker": {
+              "el": "Κριτικές",
+              "en": "Reviews"
+            },
+            "basedOn": {
+              "el": "με βάση {count} κριτικές",
+              "en": "based on {count} reviews"
+            },
+            "reviewSources": [
+              "google",
+              "doctoranytime"
+            ],
+            "allOn": {
+              "el": "Όλες οι κριτικές στο {platform}",
+              "en": "All reviews on {platform}"
+            },
+            "rhythm": "compact"
+          }
+        },
+        {
+          "type": "map-embed",
+          "props": {
+            "embedUrl": "https://maps.google.com/maps?cid=100000000000000001&output=embed",
+            "requireConsent": false
+          }
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "enabled": true,
+      "seo": {
+        "title": {
+          "el": "Βιογραφικό και σπουδές ουρολόγου",
+          "en": "Urologist Biography and Education"
+        },
+        "description": {
+          "el": "Βιογραφικό, σπουδές, επαγγελματική εμπειρία και ακαδημαϊκές δημοσιεύσεις του Δρ. Ανδρέα Δειγματιά, Ουρολόγου – Ανδρολόγου.",
+          "en": "Biography, education, professional experience and academic publications of Dr. Andreas Deigmatias, Urologist – Andrologist."
+        }
+      },
+      "nav": {
+        "label": {
+          "el": "Ο Ιατρός",
+          "en": "The Doctor"
+        },
+        "order": 1,
+        "area": "header",
+        "group": "about-doctor"
+      },
+      "sections": [
+        {
+          "type": "about-doctor",
+          "props": {
+            "title": {
+              "el": "Σχετικά με τον Ιατρό",
+              "en": "About the Doctor"
+            },
+            "body": {
+              "el": "Ο Δρ. Ανδρέας Δειγματιάς, MSc, MD, PhDc, είναι Ουρολόγος – Ανδρολόγος με ιδιωτικό ιατρείο στην Ηλιούπολη. Δίνει χρόνο σε κάθε επίσκεψη, εξηγεί κάθε εξέταση με απλά λόγια και συζητά μαζί σας κάθε επιλογή θεραπείας. Σπούδασε Ιατρική και ειδικεύτηκε στην Ουρολογία σε δημόσια νοσοκομεία της Αθήνας, ενώ συνεχίζει να παρακολουθεί συνέδρια και σεμινάρια του κλάδου. Είναι μέλος της European Association of Urology (EAU).",
+              "en": "Dr. Andreas Deigmatias, MSc, MD, PhDc, is a Urologist – Andrologist with a private office in Ilioupoli. He gives each visit the time it needs, explains every test in plain words and talks through each treatment choice with you. He studied Medicine and trained in Urology at public hospitals in Athens, and keeps attending the field's conferences and seminars. He is a member of the European Association of Urology (EAU)."
+            },
+            "portrait": "content/media/portrait-desktop.webp",
+            "photoMobile": "content/media/portrait-mobile.webp",
+            "portraitAlt": {
+              "el": "Ανδρέας Δειγματιάς",
+              "en": "Andreas Deigmatias"
+            }
+          }
+        },
+        {
+          "type": "cv",
+          "props": {
+            "registrationNoLabel": {
+              "el": "Αρ. Μητρώου Ιατρικού Συλλόγου",
+              "en": "Medical Council Registration No."
+            },
+            "title": {
+              "el": "Επαγγελματικό Προφίλ",
+              "en": "Professional Profile"
+            },
+            "headings": {
+              "education": {
+                "el": "Σπουδές",
+                "en": "Education"
+              },
+              "experience": {
+                "el": "Επαγγελματική εμπειρία",
+                "en": "Professional experience"
+              },
+              "collaborations": {
+                "el": "Συνεργασίες με Νοσοκομεία & Κλινικές",
+                "en": "Hospital & clinic collaborations"
+              },
+              "memberships": {
+                "el": "Μέλος συλλόγων",
+                "en": "Society memberships"
+              },
+              "publications": {
+                "el": "Ακαδημαϊκές δημοσιεύσεις",
+                "en": "Academic publications"
+              },
+              "languages": {
+                "el": "Ξένες γλώσσες",
+                "en": "Languages"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gallery",
+      "enabled": true,
+      "seo": {
+        "title": {
+          "el": "Το ιατρείο στην Ηλιούπολη",
+          "en": "The Office in Ilioupoli"
+        },
+        "description": {
+          "el": "Δείτε τους χώρους του ιατρείου του Δρ. Ανδρέα Δειγματιά στην Ηλιούπολη πριν την επίσκεψή σας: χώρος αναμονής, γραφείο και χώρος εξέτασης.",
+          "en": "See the office of Dr. Andreas Deigmatias in Ilioupoli before your visit: waiting room, consulting room and examination room."
+        }
+      },
+      "nav": {
+        "label": {
+          "el": "Ο Χώρος",
+          "en": "The Office"
+        },
+        "order": 2,
+        "area": "header",
+        "group": "about-doctor"
+      },
+      "sections": [
+        {
+          "type": "photo-gallery",
+          "props": {
+            "title": {
+              "el": "Το ιατρείο",
+              "en": "The Office"
+            },
+            "photos": [
+              {
+                "photo": "content/media/gallery/gallery-01.jpg",
+                "alt": {
+                  "el": "Χώρος αναμονής και γραφείο υποδοχής",
+                  "en": "Waiting room and reception desk"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-02.jpg",
+                "alt": {
+                  "el": "Χώρος αναμονής με τηλεόραση και διακριτικό φωτισμό οροφής",
+                  "en": "Waiting room with a television and soft ceiling lighting"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-03.jpg",
+                "alt": {
+                  "el": "Χώρος αναμονής με μωσαϊκό δάπεδο και πολυθρόνα",
+                  "en": "Waiting room with a mosaic floor and an armchair"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-04.jpg",
+                "alt": {
+                  "el": "Γυάλινο τραπεζάκι και φωτισμός στον χώρο αναμονής",
+                  "en": "Glass coffee table and lighting in the waiting room"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-05.jpg",
+                "alt": {
+                  "el": "Γραφείο ιατρού με λευκό γραφείο, υπολογιστή και παράθυρο",
+                  "en": "Consulting room with a white desk, a computer and a window"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-06.jpg",
+                "alt": {
+                  "el": "Ιατρείο με γραφείο και καρέκλες επισκεπτών",
+                  "en": "Consulting room with a desk and visitor chairs"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-07.jpg",
+                "alt": {
+                  "el": "Ιατρείο με γραφείο, υπερηχογράφο και καρέκλες",
+                  "en": "Office with a desk, an ultrasound machine and chairs"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-08.jpg",
+                "alt": {
+                  "el": "Χώρος εξέτασης με εξεταστικό κρεβάτι και υπερηχογράφο",
+                  "en": "Examination room with an examination couch and an ultrasound machine"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-09.jpg",
+                "alt": {
+                  "el": "Εξεταστικό κρεβάτι και υπερηχογράφος",
+                  "en": "Examination couch and ultrasound machine"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-10.jpg",
+                "alt": {
+                  "el": "Κεφαλές υπερήχων στην κονσόλα του υπερηχογράφου",
+                  "en": "Ultrasound probes on the ultrasound console"
+                }
+              },
+              {
+                "photo": "content/media/gallery/gallery-11.jpg",
+                "alt": {
+                  "el": "Λεπτομέρεια από τον εξοπλισμό υπερήχων",
+                  "en": "Detail of the ultrasound equipment"
+                }
+              }
+            ],
+            "layout": "slideshow",
+            "autoplay": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "enabled": true,
+      "seo": {
+        "title": {
+          "el": "Επικοινωνία και ραντεβού",
+          "en": "Contact and Appointments"
+        },
+        "description": {
+          "el": "Στοιχεία επικοινωνίας, διεύθυνση του ιατρείου στην Ηλιούπολη, ώρες λειτουργίας και χάρτης Google. Κλείστε ραντεβού με τον Δρ. Ανδρέα Δειγματιά.",
+          "en": "Contact details, the office address in Ilioupoli, opening hours and Google Maps. Book an appointment with Dr. Andreas Deigmatias."
+        }
+      },
+      "nav": {
+        "label": {
+          "el": "Επικοινωνία",
+          "en": "Contact"
+        },
+        "order": 3,
+        "area": "header"
+      },
+      "sections": [
+        {
+          "type": "contact-details",
+          "props": {
+            "kicker": {
+              "el": "Επικοινωνία",
+              "en": "Contact"
+            },
+            "intro": {
+              "el": "Για ραντεβού και κάθε απορία, είμαστε στη διάθεσή σας.",
+              "en": "For appointments and any questions, we're here to help."
+            },
+            "addressTitle": {
+              "el": "Διεύθυνση",
+              "en": "Address"
+            },
+            "phoneTitle": {
+              "el": "Τηλέφωνο",
+              "en": "Phone"
+            },
+            "hoursTitle": {
+              "el": "Ώρες λειτουργίας",
+              "en": "Opening hours"
+            }
+          }
+        },
+        {
+          "type": "map-embed",
+          "props": {
+            "embedUrl": "https://maps.google.com/maps?cid=100000000000000001&output=embed",
+            "requireConsent": false
+          }
+        },
+        {
+          "type": "presence-links",
+          "props": {
+            "title": {
+              "el": "Βρείτε μας σε",
+              "en": "Find us on"
+            },
+            "labels": {
+              "google": {
+                "el": "Κριτικές Google",
+                "en": "Google Reviews"
+              }
+            },
+            "rhythm": "compact"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "services",
+      "enabled": true,
+      "seo": {
+        "title": {
+          "el": "Υπηρεσίες | Ουρολόγος Ηλιούπολη",
+          "en": "Services | Urologist Ilioupoli"
+        },
+        "description": {
+          "el": "Οι υπηρεσίες του ιδιωτικού ιατρείου ουρολογίας του Δρ. Ανδρέα Δειγματιά στην Ηλιούπολη Αθηνών. Κλείστε ραντεβού online.",
+          "en": "The services of private urologist Dr. Andreas Deigmatias in Ilioupoli, Athens. Book online."
+        }
+      },
+      "sections": [
+        {
+          "type": "services",
+          "props": {
+            "layout": "accordion"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "privacy",
+      "enabled": true,
+      "seo": {
+        "title": {
+          "el": "Πολιτική απορρήτου",
+          "en": "Privacy Policy"
+        },
+        "description": {
+          "el": "Πολιτική απορρήτου του ιστότοπου του Δρ. Ανδρέα Δειγματιά: ποια δεδομένα συλλέγονται, ο ενσωματωμένος χάρτης Google και τα δικαιώματά σας.",
+          "en": "Privacy policy of the website of Dr. Andreas Deigmatias: what data is collected, the embedded Google map and your rights as a visitor."
+        }
+      },
+      "nav": {
+        "label": {
+          "el": "Πολιτική Απορρήτου",
+          "en": "Privacy Policy"
+        },
+        "order": 1,
+        "area": "legal"
+      },
+      "sections": [
+        {
+          "type": "legal",
+          "props": {
+            "lastUpdated": {
+              "el": "Τελευταία ενημέρωση: Οκτώβριος 2026",
+              "en": "Last updated: October 2026"
+            },
+            "title": {
+              "el": "Πολιτική Απορρήτου",
+              "en": "Privacy Policy"
+            },
+            "sections": [
+              {
+                "h": {
+                  "el": "Ποιοι είμαστε",
+                  "en": "Who we are"
+                },
+                "p": {
+                  "el": "Ο ιστότοπος αυτός είναι ενημερωτική παρουσίαση του ιατρείου. Σεβόμαστε τα προσωπικά σας δεδομένα και τα επεξεργαζόμαστε σύμφωνα με τον Γενικό Κανονισμό Προστασίας Δεδομένων (GDPR).",
+                  "en": "This website is an informational presentation of the medical office. We respect your personal data and process it in accordance with the General Data Protection Regulation (GDPR)."
+                }
+              },
+              {
+                "h": {
+                  "el": "Ποια δεδομένα συλλέγουμε",
+                  "en": "What data we collect"
+                },
+                "p": {
+                  "el": "Ο ιστότοπος δεν διαθέτει φόρμα επικοινωνίας. Τα μόνα προσωπικά δεδομένα που συλλέγει είναι η διεύθυνση email όσων εγγράφονται, με δική τους επιλογή, στο ενημερωτικό δελτίο (βλ. παρακάτω). Ο προγραμματισμός ραντεβού γίνεται μέσω του DoctorAnytime, όπου ισχύει η δική του πολιτική απορρήτου.",
+                  "en": "The site has no contact form. The only personal data it collects is the e-mail address of those who choose to subscribe to the newsletter (see below). Appointment booking happens via DoctorAnytime, where their own privacy policy applies."
+                }
+              },
+              {
+                "h": {
+                  "el": "Ενημερωτικό δελτίο (newsletter)",
+                  "en": "Newsletter"
+                },
+                "p": {
+                  "el": "Αν εγγραφείτε στο ενημερωτικό δελτίο, κρατάμε μόνο τη διεύθυνση email σας και την ημερομηνία της εγγραφής και της επιβεβαίωσής της, με νομική βάση τη συγκατάθεσή σας (άρθρο 6 παρ. 1 α΄ GDPR). Η εγγραφή ολοκληρώνεται μόνο αφού πατήσετε τον σύνδεσμο επιβεβαίωσης στο email που θα λάβετε (διπλή επιβεβαίωση). Τη λίστα και την αποστολή των email τα διαχειρίζεται για λογαριασμό μας η Brevo (Γαλλία), ως εκτελούσα την επεξεργασία, με αποθήκευση εντός της Ευρωπαϊκής Ένωσης· δεν δίνουμε τη διεύθυνσή σας σε κανέναν άλλο και τα email δεν περιέχουν ιατρικές συμβουλές για το δικό σας περιστατικό. Κάθε email έχει σύνδεσμο διαγραφής, με τον οποίο φεύγετε από τη λίστα αμέσως. Κρατάμε τη διεύθυνσή σας όσο είστε εγγεγραμμένοι και τη διαγράφουμε όταν διαγραφείτε ή όταν μας το ζητήσετε.",
+                  "en": "If you subscribe to the newsletter, we keep only your e-mail address and the date of your sign-up and of its confirmation, on the legal basis of your consent (Article 6(1)(a) GDPR). Your subscription is complete only after you click the confirmation link in the e-mail you receive (double opt-in). The list and the sending of the e-mails are handled on our behalf by Brevo (France), as processor, with storage within the European Union; we do not give your address to anyone else, and the e-mails contain no medical advice about your own case. Every e-mail has an unsubscribe link that removes you from the list at once. We keep your address while you are subscribed and delete it when you unsubscribe or ask us to."
+                }
+              },
+              {
+                "h": {
+                  "el": "Στατιστικά επισκεψιμότητας",
+                  "en": "Analytics"
+                },
+                "p": {
+                  "el": "Ο ιστότοπος ενδέχεται να χρησιμοποιεί εργαλεία ανάλυσης επισκεψιμότητας με ανωνυμοποιημένα δεδομένα. Περισσότερα στην Πολιτική Cookies.",
+                  "en": "The site may use traffic analytics tools with anonymised data. See the Cookie Policy for details."
+                }
+              },
+              {
+                "h": {
+                  "el": "Χάρτης Google",
+                  "en": "Google Map"
+                },
+                "p": {
+                  "el": "Οι σελίδες που εμφανίζουν χάρτη (Αρχική, Επικοινωνία) φορτώνουν αυτόματα τον ενσωματωμένο χάρτη Google Maps. Κατά τη φόρτωση ο browser σας επικοινωνεί με τους διακομιστές της Google και της διαβιβάζει τη διεύθυνση IP σας και τεχνικά στοιχεία της σύνδεσης· η Google ενδέχεται να χρησιμοποιεί cookies. Ο ιστότοπος δεν θέτει δικά του cookies για τον χάρτη και δεν λαμβάνει αυτά τα δεδομένα. Ισχύει η πολιτική απορρήτου της Google (policies.google.com/privacy). Αν δεν το επιθυμείτε, μπορείτε να αποκλείσετε το περιεχόμενο τρίτων στον browser σας και να χρησιμοποιήσετε τη διεύθυνση του ιατρείου στη σελίδα Επικοινωνία.",
+                  "en": "Pages that show a map (Home, Contact) load an embedded Google Maps map automatically. When it loads, your browser connects to Google's servers and sends them your IP address and technical connection details; Google may use cookies. This website sets no cookies of its own for the map and does not receive this data. Google's privacy policy applies (policies.google.com/privacy). If you do not want this, block third-party content in your browser and use the office address on the Contact page."
+                }
+              },
+              {
+                "h": {
+                  "el": "Τα δικαιώματά σας",
+                  "en": "Your rights"
+                },
+                "p": {
+                  "el": "Έχετε δικαίωμα πρόσβασης, διόρθωσης και διαγραφής των δεδομένων σας. Για οποιοδήποτε αίτημα, επικοινωνήστε μαζί μας τηλεφωνικά.",
+                  "en": "You have the right to access, correct and delete your data. For any request, contact us by phone."
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "terms",
+      "enabled": true,
+      "seo": {
+        "title": {
+          "el": "Όροι χρήσης",
+          "en": "Terms of Use"
+        },
+        "description": {
+          "el": "Όροι χρήσης του ιστότοπου του Δρ. Ανδρέα Δειγματιά: ενημερωτικός χαρακτήρας, όχι ιατρική συμβουλή, πνευματική ιδιοκτησία και εξωτερικοί σύνδεσμοι.",
+          "en": "Terms of use of the website of Dr. Andreas Deigmatias: informational purpose, not medical advice, intellectual property and external links."
+        }
+      },
+      "nav": {
+        "label": {
+          "el": "Όροι Χρήσης",
+          "en": "Terms of Use"
+        },
+        "order": 2,
+        "area": "legal"
+      },
+      "sections": [
+        {
+          "type": "legal",
+          "props": {
+            "title": {
+              "el": "Όροι Χρήσης",
+              "en": "Terms of Use"
+            },
+            "lastUpdated": {
+              "el": "Τελευταία ενημέρωση: Ιούλιος 2026",
+              "en": "Last updated: July 2026"
+            },
+            "sections": [
+              {
+                "h": {
+                  "el": "Αποδοχή όρων",
+                  "en": "Acceptance of terms"
+                },
+                "p": {
+                  "el": "Η χρήση του ιστότοπου συνεπάγεται την αποδοχή των παρόντων όρων. Ο ιστότοπος έχει αποκλειστικά ενημερωτικό χαρακτήρα για το ιατρείο και τις παρεχόμενες υπηρεσίες.",
+                  "en": "Using this website implies acceptance of these terms. The site is purely informational, covering the office and its services."
+                }
+              },
+              {
+                "h": {
+                  "el": "Δεν αποτελεί ιατρική συμβουλή",
+                  "en": "Not medical advice"
+                },
+                "p": {
+                  "el": "Το περιεχόμενο του ιστότοπου έχει ενημερωτικό σκοπό και δεν υποκαθιστά την ιατρική συμβουλή, διάγνωση ή θεραπεία. Για οποιοδήποτε ιατρικό ζήτημα, κλείστε ραντεβού.",
+                  "en": "The site's content is for informational purposes only and does not replace medical advice, diagnosis, or treatment. For any medical matter, please book an appointment."
+                }
+              },
+              {
+                "h": {
+                  "el": "Πνευματική ιδιοκτησία",
+                  "en": "Intellectual property"
+                },
+                "p": {
+                  "el": "Το περιεχόμενο του ιστότοπου (κείμενα, φωτογραφίες) αποτελεί ιδιοκτησία του ιατρείου και δεν επιτρέπεται η αναπαραγωγή του χωρίς άδεια.",
+                  "en": "The website content (texts, photos) is the property of the office and may not be reproduced without permission."
+                }
+              },
+              {
+                "h": {
+                  "el": "Εξωτερικοί σύνδεσμοι",
+                  "en": "External links"
+                },
+                "p": {
+                  "el": "Ο ιστότοπος περιέχει συνδέσμους προς πλατφόρμες τρίτων (DoctorAnytime, Google Maps). Δεν φέρουμε ευθύνη για το περιεχόμενο ή τις πολιτικές τους.",
+                  "en": "The site links to third-party platforms (DoctorAnytime, Google Maps). We are not responsible for their content or policies."
+                }
+              },
+              {
+                "h": {
+                  "el": "Εφαρμοστέο δίκαιο",
+                  "en": "Governing law"
+                },
+                "p": {
+                  "el": "Οι παρόντες όροι διέπονται από το ελληνικό δίκαιο. Αρμόδια είναι τα δικαστήρια των Αθηνών.",
+                  "en": "These terms are governed by Greek law. The courts of Athens have jurisdiction."
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cookies",
+      "enabled": true,
+      "seo": {
+        "title": {
+          "el": "Πολιτική cookies",
+          "en": "Cookie Policy"
+        },
+        "description": {
+          "el": "Πολιτική cookies του ιστότοπου του Δρ. Ανδρέα Δειγματιά: τι είναι τα cookies, ποια χρησιμοποιούμε, cookies τρίτων και πώς τα διαχειρίζεστε.",
+          "en": "Cookie policy of the website of Dr. Andreas Deigmatias: what cookies are, which ones we use, third-party cookies (Google map) and how to manage them."
+        }
+      },
+      "nav": {
+        "label": {
+          "el": "Πολιτική Cookies",
+          "en": "Cookie Policy"
+        },
+        "order": 3,
+        "area": "legal"
+      },
+      "sections": [
+        {
+          "type": "legal",
+          "props": {
+            "lastUpdated": {
+              "el": "Τελευταία ενημέρωση: Σεπτέμβριος 2026",
+              "en": "Last updated: September 2026"
+            },
+            "title": {
+              "el": "Πολιτική Cookies",
+              "en": "Cookie Policy"
+            },
+            "sections": [
+              {
+                "h": {
+                  "el": "Τι είναι τα cookies",
+                  "en": "What cookies are"
+                },
+                "p": {
+                  "el": "Τα cookies είναι μικρά αρχεία κειμένου που αποθηκεύονται στη συσκευή σας κατά την περιήγηση, ώστε ο ιστότοπος να λειτουργεί σωστά.",
+                  "en": "Cookies are small text files stored on your device while browsing, allowing the site to work properly."
+                }
+              },
+              {
+                "h": {
+                  "el": "Ποια cookies χρησιμοποιούμε",
+                  "en": "Which cookies we use"
+                },
+                "p": {
+                  "el": "Απολύτως απαραίτητα: για βασικές λειτουργίες όπως η γλώσσα προτίμησης. Στατιστικά (προαιρετικά): ανώνυμα δεδομένα επισκεψιμότητας, μόνο εφόσον ενεργοποιηθούν.",
+                  "en": "Strictly necessary: for core features such as your language preference. Analytics (optional): anonymous traffic data, only if enabled."
+                }
+              },
+              {
+                "h": {
+                  "el": "Cookies τρίτων",
+                  "en": "Third-party cookies"
+                },
+                "p": {
+                  "el": "Ο ενσωματωμένος χάρτης Google φορτώνεται αυτόματα στις σελίδες που τον περιέχουν (Αρχική, Επικοινωνία) και ενδέχεται να θέτει δικά του cookies, σύμφωνα με τις πολιτικές της Google.",
+                  "en": "The embedded Google map loads automatically on the pages that contain it (Home, Contact) and may set its own cookies, per Google's policies."
+                }
+              },
+              {
+                "h": {
+                  "el": "Διαχείριση cookies",
+                  "en": "Managing cookies"
+                },
+                "p": {
+                  "el": "Μπορείτε να διαγράψετε ή να αποκλείσετε τα cookies από τις ρυθμίσεις του browser σας.",
+                  "en": "You can delete or block cookies from your browser settings."
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/el/services/flexible-urethroscopy",
+      "to": "/el/services/flexible-ureteroscopy",
+      "permanent": true
+    },
+    {
+      "from": "/en/services/flexible-urethroscopy",
+      "to": "/en/services/flexible-ureteroscopy",
+      "permanent": true
+    }
+  ]
+}

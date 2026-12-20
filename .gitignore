@@ -1,0 +1,69 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+# the local editor's own production build (`npm run editor`, src/lib/editor-mode.ts)
+/.next-editor/
+# one editor per port: the lock file `npm run editor` holds while it runs (scripts/editor-lock.mjs)
+/.restoria-editor-*.lock
+# npm run package-editor writes the colleague zip here (scripts/package-editor.mjs)
+/dist/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+# ...except the committed template. Keep this negation directly under the rule
+# it negates: any later `.env*` line silently re-ignores it, and nothing fails
+# loudly — `git add .env.example` just does nothing in a fork where it is not
+# tracked yet. A stale block at the end of this file did exactly that.
+!.env.example
+
+# cloudflare / wrangler
+# .wrangler/ is wrangler's local state (created by `wrangler deploy`/`dev` on the
+# manual-fallback path — docs/developer/DEVELOPER-GUIDE/ §9). .dev.vars holds the local
+# BREVO_API_KEY for Function testing; it does NOT match the .env* rule above, so
+# it needs its own line or a live key is one `git add -A` away from being committed.
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+*.db
+*.db-journal
+
+# control-plane local SQLite data (plan 06, p06-01) — this machine's
+# pipeline/dashboard state only, created on first use by
+# src/app/(control-plane)/restoria/lib/db.ts, never shipped, never committed.
+/data/
+
+# scripts/build-client.mjs's transient home for src/app/(control-plane)
+# while `next build` runs (see that script) — moved back immediately after;
+# only ever present if a build was interrupted mid-way.
+/.control-plane-stash/
+
+# build-time media pipeline (scripts/optimize-media.mjs, plan 14 §4a.5 + p16-01) —
+# both directories are mirrored/generated from content/media/ by `prebuild`
+# every time, never committed; the media budget (src/lib/limits.ts's
+# mediaBudgetBytes) tracks content/media/ only, and an accidentally-committed
+# copy of either would silently balloon it.
+/public/media/
+/public/media-optimized/
+
+# generated build input (scripts/optimize-media.mjs, 2026-09-12) — src/generated/
+# holds decoder output the app imports (media-dimensions.json), not source. It is
+# rewritten by `prebuild` on every build and created as `{}` by `postinstall`, so
+# committing it would only put a per-machine snapshot of content/media/ into every
+# review diff.
+/src/generated/

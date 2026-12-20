@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Ιουλία Ζαφειρίου",
+      "en": "Dr. Ioulia Zafeiriou"
+    },
+    "doctor.specialty": "Παιδίατρος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0113",
+      "en": "Reg. No. 0113"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Πατρών",
+      "en": "Medical Association of Patras"
+    },
+    "doctor.bio": {
+      "el": "Η Δρ. Ιουλία Ζαφειρίου είναι παιδίατρος στην Πάτρα, με πάνω από 9 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με την ανάπτυξη των παιδιών και τους εμβολιασμούς.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο της, στη διεύθυνση Αγίου Ανδρέου 96.",
+      "en": "Dr. Ioulia Zafeiriou is a paediatrician in Patras with more than 9 years of experience. She focuses on child development and vaccinations.\n\nShe sees patients by appointment at her office, 96 Agiou Andreou Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά",
+    "practice.name": {
+      "el": "Παιδιατρικό Ιατρείο Ζαφειρίου",
+      "en": "Zafeiriou Paediatric Office"
+    },
+    "practice.brandLine": {
+      "el": "Υγεία για τα παιδιά σας",
+      "en": "Health for your children"
+    },
+    "practice.wordmark": {
+      "el": "Ζαφειρίου",
+      "en": "Zafeiriou"
+    },
+    "practice.blurb": {
+      "el": "Παιδιατρικό Ιατρείο στην Πάτρα.",
+      "en": "Paediatric Office in Patras."
+    },
+    "contact.phone": "2610 555 113",
+    "contact.mobile": "6944 555 113",
+    "contact.whatsapp": "Ναι",
+    "contact.viber": "Ναι",
+    "contact.email": "zafeiriou@example.com",
+    "contact.street": {
+      "el": "Αγίου Ανδρέου 96",
+      "en": "96 Agiou Andreou Street"
+    },
+    "contact.zip": "262 21",
+    "contact.area": {
+      "el": "Κέντρο",
+      "en": "City centre"
+    },
+    "contact.city": {
+      "el": "Πάτρα",
+      "en": "Patras"
+    },
+    "contact.lat": "38.2500",
+    "contact.lng": "21.7350",
+    "hours.monday": "09:00-15:00",
+    "hours.tuesday": "09:00-14:00, 17:00-20:00",
+    "hours.wednesday": "09:00-15:00",
+    "hours.thursday": "09:00-14:00, 17:00-20:00",
+    "hours.friday": "09:00-14:00",
+    "hours.saturday": "10:00-13:00",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Εξέταση παιδιού",
+      "en": "Child examination"
+    },
+    "services.1.description": {
+      "el": "Εξέταση για κάθε ηλικία, από νεογέννητο έως έφηβο.",
+      "en": "An examination for every age, from newborn to teenager."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Εμβολιασμοί",
+      "en": "Vaccinations"
+    },
+    "services.2.description": {
+      "el": "Εμβολιασμός σύμφωνα με το εθνικό πρόγραμμα.",
+      "en": "Vaccination following the national programme."
+    },
+    "services.2.duration": "15 λεπτά",
+    "services.3.name": {
+      "el": "Παρακολούθηση ανάπτυξης",
+      "en": "Growth monitoring"
+    },
+    "services.3.description": {
+      "el": "Τακτική μέτρηση ύψους, βάρους και ανάπτυξης.",
+      "en": "Regular measurement of height, weight and development."
+    },
+    "services.3.duration": "30 λεπτά",
+    "about.education.1.years": "2009-2015",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Πανεπιστήμιο Πατρών",
+      "en": "University of Patras"
+    },
+    "about.education.2.years": "2015-2020",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Παιδιατρικής",
+      "en": "Paediatrics residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Πατρών",
+      "en": "Patras General Hospital"
+    },
+    "about.experience.1.years": "2020-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Πάτρα",
+      "en": "Patras"
+    },
+    "about.expertise.1": {
+      "el": "Εμβολιασμοί",
+      "en": "Vaccinations"
+    },
+    "about.expertise.2": {
+      "el": "Παρακολούθηση ανάπτυξης",
+      "en": "Growth monitoring"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2610 555 113 ή στείλτε e-mail στο zafeiriou@example.com.",
+      "en": "Call 2610 555 113 or send an e-mail to zafeiriou@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "zafeiriou@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Ιουλία Ζαφειρίου – Παιδίατρος",
+      "en": "Dr. Ioulia Zafeiriou – paediatrician"
+    },
+    "seo.home.title": {
+      "el": "Παιδίατρος στην Πάτρα | Δρ. Ιουλία Ζαφειρίου",
+      "en": "paediatrician in Patras | Dr. Ioulia Zafeiriou"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με παιδίατρος στην Πάτρα. Παιδιατρικό Ιατρείο Ζαφειρίου.",
+      "en": "Book an appointment with a paediatrician in Patras. Zafeiriou Paediatric Office."
+    }
+  },
+  "design": {
+    "seed": "1113"
+  }
+}

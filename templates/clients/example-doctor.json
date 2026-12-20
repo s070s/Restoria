@@ -1,0 +1,65 @@
+{
+  "$schema": "./client-preset.schema.json",
+  "$comment": "Fictional client (every name, number and address is invented). Copy this file per client, fill what you know, leave out the rest; the editor lists what still keeps the example's placeholders.",
+  "presetVersion": 1,
+  "vertical": "doctor",
+  "displayName": "Ιατρείο Ιωαννίδου",
+  "slug": "dr-ioannidou",
+  "doctor": {
+    "name": { "el": "Δρ. Ελένη Ιωαννίδου", "en": "Dr. Eleni Ioannidou" },
+    "specialty": { "el": "Παθολόγος", "en": "Internist" },
+    "registrationNo": "00000",
+    "association": { "el": "Ιατρικός Σύλλογος Θεσσαλονίκης", "en": "Medical Association of Thessaloniki" },
+    "languages": ["Ελληνικά", "English"],
+    "bio": {
+      "el": "Η Δρ. Ιωαννίδου είναι παθολόγος με πολυετή εμπειρία στην πρόληψη και τη φροντίδα χρόνιων παθήσεων. Αφιερώνει χρόνο σε κάθε ασθενή και εξηγεί με απλά λόγια κάθε βήμα.",
+      "en": "Dr. Ioannidou is an internist with many years of experience in prevention and the care of chronic conditions. She takes time for every patient and explains each step in plain words."
+    }
+  },
+  "practice": {
+    "name": { "el": "Ιατρείο Ιωαννίδου", "en": "Ioannidou Medical Office" },
+    "brandLine": { "el": "Παθολογικό Ιατρείο", "en": "Internal Medicine Office" }
+  },
+  "contact": {
+    "phone": "+30 2310 000000",
+    "mobile": "+30 694 000 0001",
+    "email": "info@iatreio-ioannidou.example",
+    "address": { "street": "Οδός Παραδείγματος 1", "zip": "54600", "area": "Κέντρο", "city": "Θεσσαλονίκη", "areaEn": "Kentro", "cityEn": "Thessaloniki" },
+    "coords": { "lat": 40.6401, "lng": 22.9444 }
+  },
+  "hours": {
+    "monday": ["09:00-13:00", "17:00-20:00"],
+    "tuesday": ["09:00-13:00"],
+    "wednesday": ["09:00-13:00"],
+    "thursday": ["09:00-13:00", "17:00-20:00"],
+    "friday": ["09:00-13:00"]
+  },
+  "services": [
+    {
+      "slug": "pathologikos-elegchos",
+      "name": { "el": "Παθολογικός έλεγχος", "en": "General check-up" },
+      "description": { "el": "Πλήρης κλινική εξέταση και εκτίμηση.", "en": "Full clinical examination and assessment." },
+      "duration": 30
+    },
+    {
+      "slug": "proliptikos-elegchos",
+      "name": { "el": "Προληπτικός έλεγχος", "en": "Preventive screening" },
+      "description": { "el": "Εξετάσεις ρουτίνας και καθοδήγηση για την πρόληψη.", "en": "Routine tests and guidance for prevention." }
+    }
+  ],
+  "links": {
+    "doctoranytime": "https://www.doctoranytime.gr/d/Pathologos/example-ioannidou",
+    "google": "https://www.google.com/maps/place/example-ioannidou",
+    "facebook": "https://www.facebook.com/example.ioannidou"
+  },
+  "legal": {
+    "legalName": { "el": "Ελένη Ιωαννίδου", "en": "Eleni Ioannidou" },
+    "vatNumber": "000000000",
+    "doy": "ΔΟΥ Θεσσαλονίκης (παράδειγμα)",
+    "gemi": "000000000000",
+    "registeredAddress": "Οδός Παραδείγματος 1, 54600 Θεσσαλονίκη"
+  },
+  "photosFolder": "C:\\Πελάτες\\dr-ioannidou\\photos",
+  "cloudflare": { "accountId": "" },
+  "domain": "iatreio-ioannidou.example"
+}

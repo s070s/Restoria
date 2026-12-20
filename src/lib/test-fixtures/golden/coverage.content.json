@@ -1,0 +1,3955 @@
+{
+  "schemaVersion": 2,
+  "vertical": "doctor",
+  "identity": {
+    "name": {
+      "el": "Ιατρείο Παπαδόπουλος",
+      "en": "Papadopoulos Medical Practice"
+    },
+    "brandLine": {
+      "el": "Ουρολογική Κλινική",
+      "en": "Urology Clinic"
+    },
+    "domain": "example-clinic.gr",
+    "noindex": true,
+    "seoSiteName": {
+      "el": "Δρ. Παπαδόπουλος – Ουρολόγος",
+      "en": "Dr. Papadopoulos – Urologist"
+    },
+    "logo": "content/media/logo.svg",
+    "icons": {
+      "icon": "content/media/icons/icon.svg",
+      "appleIcon": "content/media/icons/apple-icon.png",
+      "favicon": "content/media/icons/favicon.ico"
+    }
+  },
+  "theme": {
+    "fonts": {
+      "heading": {
+        "family": "Manrope",
+        "source": "google",
+        "url": null,
+        "fallback": "sans-serif",
+        "weights": [
+          300,
+          400,
+          700
+        ]
+      },
+      "body": {
+        "family": "Manrope",
+        "source": "google",
+        "url": null,
+        "fallback": "sans-serif",
+        "weights": [
+          300,
+          400,
+          700
+        ]
+      }
+    },
+    "textStyles": {
+      "body": {
+        "fontRef": "body",
+        "weight": 300
+      },
+      "heading1": {
+        "fontRef": "heading",
+        "weight": 700
+      },
+      "heading2": {
+        "fontRef": "heading",
+        "weight": 700
+      },
+      "heading3": {
+        "fontRef": "heading",
+        "weight": 700
+      },
+      "kicker": {
+        "fontRef": "body",
+        "weight": 500,
+        "sizeRem": {
+          "desktop": 0.75,
+          "tablet": 0.75,
+          "mobile": 0.75
+        }
+      }
+    },
+    "baseFontSize": 106.25
+  },
+  "contact": {
+    "phone": "+302101234567",
+    "mobile": "+44 7700 900123",
+    "email": "info@example-clinic.gr",
+    "address": {
+      "street": "Λεωφόρος Συγγρού 100",
+      "zip": "11741",
+      "area": "Νέος Κόσμος",
+      "city": "Αθήνα",
+      "full": "Λεωφόρος Συγγρού 100, Νέος Κόσμος, 11741 Αθήνα"
+    },
+    "coords": {
+      "lat": 37.9575,
+      "lng": 23.7162
+    },
+    "hours": [
+      {
+        "day": "monday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "09:00",
+            "close": "13:00"
+          },
+          {
+            "open": "17:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "tuesday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "09:00",
+            "close": "13:00"
+          }
+        ]
+      },
+      {
+        "day": "wednesday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "09:00",
+            "close": "13:00"
+          }
+        ]
+      },
+      {
+        "day": "thursday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "09:00",
+            "close": "13:00"
+          },
+          {
+            "open": "17:00",
+            "close": "20:00"
+          }
+        ]
+      },
+      {
+        "day": "friday",
+        "open": true,
+        "ranges": [
+          {
+            "open": "09:00",
+            "close": "13:00"
+          }
+        ]
+      },
+      {
+        "day": "saturday",
+        "open": false
+      },
+      {
+        "day": "sunday",
+        "open": false
+      }
+    ],
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/example-papadopoulos",
+      "instagram": "https://www.instagram.com/example_clinic",
+      "facebook": "https://www.facebook.com/example.clinic",
+      "tiktok": "https://www.tiktok.com/@example_clinic",
+      "youtube": "https://www.youtube.com/@example-clinic",
+      "x": "https://x.com/example_clinic",
+      "threads": "https://www.threads.net/@example_clinic",
+      "pinterest": "https://www.pinterest.com/example_clinic"
+    }
+  },
+  "integrations": {
+    "formDelivery": {
+      "enabled": false
+    },
+    "turnstile": {
+      "siteKey": null
+    },
+    "calcom": {
+      "username": "example-clinic",
+      "eventType": "first-visit"
+    }
+  },
+  "presence": {
+    "doctoranytime": "https://www.doctoranytime.gr/giatros/example-papadopoulos",
+    "google": "https://www.google.com/maps/place/example-clinic",
+    "googleMaps": "https://maps.google.com/?cid=123456789",
+    "xrysosOdigos": "https://www.xo.gr/business/example-clinic"
+  },
+  "rating": {
+    "average": 4.9,
+    "count": 87,
+    "asOf": "2026-08-31",
+    "featuredReviews": [
+      {
+        "author": "Μαρία Κ.",
+        "stars": 5,
+        "text": "Άψογη εξυπηρέτηση και σαφής ενημέρωση σε κάθε βήμα. Ο γιατρός αφιέρωσε όσο χρόνο χρειαζόταν και απάντησε σε όλες μου τις απορίες.",
+        "originalDate": "12/08/2026",
+        "sourceUrl": "https://www.doctoranytime.gr/giatros/example-papadopoulos",
+        "source": "DoctorAnytime"
+      },
+      {
+        "author": "Γιώργος Α.",
+        "stars": 5,
+        "text": "Γρήγορο ραντεβού, ξεκάθαρη εξήγηση της διαδικασίας και ουσιαστική φροντίδα. Το συστήνω ανεπιφύλακτα.",
+        "originalDate": "27/07/2026",
+        "sourceUrl": "https://www.doctoranytime.gr/giatros/example-papadopoulos",
+        "source": "DoctorAnytime"
+      }
+    ]
+  },
+  "site": {
+    "header": {
+      "cta": {
+        "label": {
+          "el": "Ραντεβού",
+          "en": "Book"
+        },
+        "href": "https://www.doctoranytime.gr/giatros/example-papadopoulos"
+      },
+      "showBrandLine": false,
+      "mobileLayout": "centered",
+      "homeLink": true,
+      "groups": [
+        {
+          "key": "about",
+          "label": {
+            "el": "Σχετικά με τον Ιατρό",
+            "en": "About the doctor"
+          },
+          "order": 1
+        },
+        {
+          "key": "services",
+          "label": {
+            "el": "Υπηρεσίες",
+            "en": "Services"
+          },
+          "order": 2,
+          "source": "services"
+        }
+      ]
+    },
+    "footer": {
+      "blurb": {
+        "el": "Ουρολογικό ιατρείο στον Νέο Κόσμο της Αθήνας — διάγνωση, θεραπεία και φροντίδα με έμφαση στον άνθρωπο.",
+        "en": "Urology practice in Neos Kosmos, Athens — diagnosis, treatment and care with a focus on the person."
+      },
+      "newsletter": null,
+      "showLocation": false
+    },
+    "notFound": {
+      "title": {
+        "el": "Η σελίδα δεν βρέθηκε",
+        "en": "Page not found"
+      },
+      "body": {
+        "el": "Η σελίδα που αναζητάτε δεν υπάρχει ή έχει μετακινηθεί.",
+        "en": "The page you are looking for does not exist or has moved."
+      }
+    }
+  },
+  "practice": {
+    "doctorName": {
+      "el": "Δρ. Ιωάννης Παπαδόπουλος",
+      "en": "Dr. Ioannis Papadopoulos"
+    },
+    "specialty": {
+      "el": "Ουρολόγος – Χειρουργός",
+      "en": "Urologist – Surgeon"
+    },
+    "credentials": [
+      {
+        "title": {
+          "el": "Διδάκτωρ Ιατρικής Σχολής Αθηνών",
+          "en": "PhD, Athens Medical School"
+        },
+        "year": 2010,
+        "institution": "Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών"
+      },
+      {
+        "title": {
+          "el": "Ειδίκευση Ουρολογίας",
+          "en": "Urology Residency"
+        },
+        "year": 2008,
+        "institution": "Γενικό Νοσοκομείο Αθηνών «Γ. Γεννηματάς»"
+      }
+    ],
+    "services": [
+      {
+        "slug": "cystoscopy",
+        "name": {
+          "el": "Κυστεοσκόπηση",
+          "en": "Cystoscopy"
+        },
+        "description": {
+          "el": "Διαγνωστική εξέταση της ουροδόχου κύστης.",
+          "en": "Diagnostic examination of the bladder."
+        },
+        "duration": 30,
+        "icon": "content/media/services/cystoscopy.svg",
+        "image": "content/media/services/cystoscopy-hero.svg",
+        "imageAlt": {
+          "el": "Αφηρημένο σχέδιο σε γαλάζιους τόνους (παράδειγμα)",
+          "en": "Abstract drawing in soft blue tones (sample)"
+        },
+        "body": {
+          "el": "Η κυστεοσκόπηση είναι εξέταση κατά την οποία ο ιατρός παρατηρεί το εσωτερικό της ουροδόχου κύστης με ένα λεπτό ενδοσκόπιο. Το κείμενο αυτό είναι παράδειγμα για το φανταστικό ιατρείο του εγχειριδίου και δεν αποτελεί ιατρική οδηγία.\n\nΠριν από την εξέταση ο ιατρός εξηγεί τη διαδικασία και απαντά στις ερωτήσεις σας. Για να κλείσετε ραντεβού, χρησιμοποιήστε το κουμπί παρακάτω.",
+          "en": "Cystoscopy is an examination in which the doctor looks at the inside of the bladder with a thin endoscope. This text is a sample for the fictional practice in the documentation and is not medical advice.\n\nBefore the examination the doctor explains the procedure and answers your questions. To book an appointment, use the button below."
+        },
+        "seo": {
+          "title": {
+            "el": "Κυστεοσκόπηση στον Νέο Κόσμο",
+            "en": "Cystoscopy in Neos Kosmos"
+          },
+          "description": {
+            "el": "Διαγνωστική εξέταση της ουροδόχου κύστης. Κλείστε ραντεβού online με τον ουρολόγο Δρ. Ιωάννη Παπαδόπουλο στον Νέο Κόσμο, Αθήνα.",
+            "en": "Diagnostic examination of the bladder. Book an appointment online with urologist Dr. Ioannis Papadopoulos in Neos Kosmos, Athens."
+          }
+        }
+      },
+      {
+        "slug": "consultation",
+        "name": {
+          "el": "Ιατρική συμβουλή",
+          "en": "Consultation"
+        },
+        "description": {
+          "el": "Αρχική εκτίμηση και καθοδήγηση.",
+          "en": "Initial assessment and guidance."
+        },
+        "duration": 20,
+        "icon": null,
+        "seo": {
+          "title": {
+            "el": "Ιατρική συμβουλή ουρολόγου",
+            "en": "Urology Consultation"
+          },
+          "description": {
+            "el": "Αρχική εκτίμηση και καθοδήγηση. Κλείστε ραντεβού online με τον ουρολόγο Δρ. Ιωάννη Παπαδόπουλο στον Νέο Κόσμο, Αθήνα.",
+            "en": "Initial assessment and guidance. Book an appointment online with urologist Dr. Ioannis Papadopoulos in Neos Kosmos, Athens."
+          }
+        }
+      }
+    ],
+    "insurance": [
+      "ΕΟΠΥΥ",
+      "Εθνική Ασφαλιστική",
+      "Interamerican"
+    ],
+    "languages": [
+      "el",
+      "en"
+    ],
+    "registrationNo": "ΠΙΣ-12345",
+    "expertise": [
+      {
+        "el": "Λαπαροσκοπική Ουρολογία",
+        "en": "Laparoscopic Urology"
+      },
+      {
+        "el": "Ανδρολογία",
+        "en": "Andrology"
+      }
+    ],
+    "cv": {
+      "education": [
+        {
+          "title": {
+            "el": "Πτυχίο Ιατρικής",
+            "en": "Medical Degree"
+          },
+          "subtitle": {
+            "el": "Πανεπιστήμιο Αθηνών",
+            "en": "University of Athens"
+          },
+          "period": {
+            "el": "1998–2004",
+            "en": "1998–2004"
+          }
+        }
+      ],
+      "experience": [
+        {
+          "title": {
+            "el": "Επιμελητής Ουρολογίας",
+            "en": "Urology Attending Physician"
+          },
+          "subtitle": {
+            "el": "Νοσοκομείο «Ευαγγελισμός»",
+            "en": "Evangelismos Hospital"
+          },
+          "period": {
+            "el": "2010–2018",
+            "en": "2010–2018"
+          }
+        }
+      ],
+      "collaborations": [],
+      "memberships": [
+        {
+          "title": {
+            "el": "Ελληνική Ουρολογική Εταιρεία",
+            "en": "Hellenic Urological Association"
+          },
+          "subtitle": null,
+          "period": null
+        }
+      ],
+      "publications": []
+    }
+  },
+  "pages": [
+    {
+      "slug": "extras",
+      "seo": {
+        "title": {
+          "el": "Ενότητες για έλεγχο",
+          "en": "Sections under test"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής που περιέχει κάθε τύπο ενότητας.",
+          "en": "A test page holding every section type."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "prose",
+          "props": {
+            "heading": {
+              "el": "Ελεύθερο κείμενο",
+              "en": "Free text"
+            },
+            "body": {
+              "el": "Πρώτη παράγραφος.\n\nΔεύτερη παράγραφος.",
+              "en": "First paragraph.\n\nSecond paragraph."
+            }
+          }
+        },
+        {
+          "type": "prose",
+          "props": {
+            "body": {
+              "el": "Κείμενο χωρίς τίτλο.",
+              "en": "Text without a heading."
+            }
+          }
+        },
+        {
+          "type": "intro-video",
+          "props": {
+            "kicker": {
+              "el": "Γνωρίστε τον ιατρό",
+              "en": "Meet the doctor"
+            },
+            "title": {
+              "el": "Μια εισαγωγή",
+              "en": "An introduction"
+            },
+            "videoTitle": {
+              "el": "Ο ιατρός συστήνεται",
+              "en": "The doctor introduces himself"
+            },
+            "width": 1920,
+            "height": 1080,
+            "sources": [
+              {
+                "src": "/images/video/intro-1080.mp4",
+                "type": "video/mp4",
+                "width": 1920
+              },
+              {
+                "src": "content/media/video/intro-480.mp4",
+                "width": 854
+              }
+            ],
+            "posters": [
+              {
+                "src": "content/media/video/intro-poster.webp",
+                "width": 1280
+              }
+            ]
+          }
+        },
+        {
+          "type": "cal-booking",
+          "props": {}
+        },
+        {
+          "type": "newsletter",
+          "props": {
+            "title": {
+              "el": "Ενημερωτικό δελτίο",
+              "en": "Newsletter"
+            },
+            "consentText": {
+              "el": "Συμφωνώ να λαμβάνω ενημερώσεις.",
+              "en": "I agree to receive updates."
+            },
+            "successMessage": {
+              "el": "Ευχαριστούμε για την εγγραφή σας.",
+              "en": "Thank you for subscribing."
+            }
+          }
+        },
+        {
+          "type": "newsletter",
+          "props": {
+            "heading": {
+              "el": "Παλιός τίτλος (heading)",
+              "en": "Legacy heading"
+            }
+          }
+        },
+        {
+          "type": "newsletter",
+          "props": {}
+        },
+        {
+          "type": "freeform",
+          "props": {
+            "elements": [
+              {
+                "id": "el-text",
+                "type": "text",
+                "props": {
+                  "text": "Κείμενο ελεύθερης σύνθεσης."
+                }
+              },
+              {
+                "id": "el-image",
+                "type": "image",
+                "props": {
+                  "src": "content/media/portrait.png",
+                  "alt": "Πορτρέτο"
+                }
+              },
+              {
+                "id": "el-button",
+                "type": "button",
+                "props": {
+                  "label": "Κλείστε ραντεβού",
+                  "href": "#cal-booking-inline"
+                },
+                "layout": {
+                  "desktop": {
+                    "x": 1,
+                    "y": 1,
+                    "w": 6,
+                    "h": 1,
+                    "order": 1
+                  },
+                  "mobile": {
+                    "order": 2,
+                    "hidden": false
+                  },
+                  "animations": {
+                    "hover": "lift",
+                    "entrance": "fade",
+                    "scroll": "fade-in"
+                  }
+                }
+              },
+              {
+                "id": "el-link",
+                "type": "link",
+                "props": {
+                  "label": "Επικοινωνία",
+                  "href": "/el/contact"
+                }
+              },
+              {
+                "id": "el-divider",
+                "type": "divider",
+                "props": {}
+              },
+              {
+                "id": "el-spacer",
+                "type": "spacer",
+                "props": {
+                  "height": 48
+                }
+              },
+              {
+                "id": "el-gallery",
+                "type": "gallery",
+                "props": {
+                  "images": [
+                    "content/media/portrait.png",
+                    "content/media/logo.svg"
+                  ]
+                }
+              },
+              {
+                "id": "el-video",
+                "type": "video",
+                "props": {
+                  "url": "content/media/video/intro-480.mp4"
+                }
+              },
+              {
+                "id": "el-map",
+                "type": "map",
+                "props": {
+                  "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$ref": "visit-note",
+          "mode": "synced"
+        },
+        {
+          "$ref": "visit-note",
+          "mode": "copy",
+          "props": {
+            "heading": {
+              "el": "Αντίγραφο μπλοκ",
+              "en": "Block copy"
+            },
+            "body": {
+              "el": "Κείμενο του αντιγράφου.",
+              "en": "The copy's own text."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "visit",
+      "seo": {
+        "title": {
+          "el": "Νέες ενότητες για έλεγχο",
+          "en": "New sections under test"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τις ενότητες faq, steps, cta-band και logo-strip.",
+          "en": "A test page holding the faq, steps, cta-band and logo-strip sections."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "faq",
+          "props": {
+            "kicker": {
+              "el": "Ερωτήσεις",
+              "en": "Questions"
+            },
+            "title": {
+              "el": "Συχνές ερωτήσεις",
+              "en": "FAQ"
+            },
+            "intro": {
+              "el": "Οι απαντήσεις με μια ματιά.",
+              "en": "The answers at a glance."
+            },
+            "items": [
+              {
+                "q": {
+                  "el": "Χρειάζεται παραπεμπτικό;",
+                  "en": "Do I need a referral?"
+                },
+                "a": {
+                  "el": "Όχι.\n\nΜπορείτε να κλείσετε ραντεβού απευθείας.",
+                  "en": "No.\n\nYou can book directly."
+                },
+                "group": {
+                  "el": "Ραντεβού",
+                  "en": "Appointments"
+                }
+              },
+              {
+                "q": {
+                  "el": "Πόσο διαρκεί η επίσκεψη;",
+                  "en": "How long is a visit?"
+                },
+                "a": {
+                  "el": "Περίπου μισή ώρα.",
+                  "en": "About half an hour."
+                },
+                "group": null
+              },
+              {
+                "q": {
+                  "el": "Δέχεστε κάρτα;",
+                  "en": "Do you take cards?"
+                },
+                "a": {
+                  "el": "Ναι, κάρτα και μετρητά.",
+                  "en": "Yes, cards and cash."
+                },
+                "group": {
+                  "el": "Πληρωμή",
+                  "en": "Payment"
+                }
+              },
+              {
+                "q": {
+                  "el": "Μπορώ να αλλάξω ώρα;",
+                  "en": "Can I change my time?"
+                },
+                "a": {
+                  "el": "Ναι, τηλεφωνικά.",
+                  "en": "Yes, by phone."
+                },
+                "group": {
+                  "el": "Ραντεβού",
+                  "en": "Appointments"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "props": {
+            "layout": "grouped",
+            "tone": "surface",
+            "title": {
+              "el": "Ανά θέμα",
+              "en": "By topic"
+            },
+            "items": [
+              {
+                "q": {
+                  "el": "Χρειάζεται παραπεμπτικό;",
+                  "en": "Do I need a referral?"
+                },
+                "a": {
+                  "el": "Όχι.\n\nΜπορείτε να κλείσετε ραντεβού απευθείας.",
+                  "en": "No.\n\nYou can book directly."
+                },
+                "group": {
+                  "el": "Ραντεβού",
+                  "en": "Appointments"
+                }
+              },
+              {
+                "q": {
+                  "el": "Πόσο διαρκεί η επίσκεψη;",
+                  "en": "How long is a visit?"
+                },
+                "a": {
+                  "el": "Περίπου μισή ώρα.",
+                  "en": "About half an hour."
+                },
+                "group": null
+              },
+              {
+                "q": {
+                  "el": "Δέχεστε κάρτα;",
+                  "en": "Do you take cards?"
+                },
+                "a": {
+                  "el": "Ναι, κάρτα και μετρητά.",
+                  "en": "Yes, cards and cash."
+                },
+                "group": {
+                  "el": "Πληρωμή",
+                  "en": "Payment"
+                }
+              },
+              {
+                "q": {
+                  "el": "Μπορώ να αλλάξω ώρα;",
+                  "en": "Can I change my time?"
+                },
+                "a": {
+                  "el": "Ναι, τηλεφωνικά.",
+                  "en": "Yes, by phone."
+                },
+                "group": {
+                  "el": "Ραντεβού",
+                  "en": "Appointments"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "faq",
+          "props": {
+            "layout": "two-column",
+            "items": [
+              {
+                "q": {
+                  "el": "Χρειάζεται παραπεμπτικό;",
+                  "en": "Do I need a referral?"
+                },
+                "a": {
+                  "el": "Όχι.\n\nΜπορείτε να κλείσετε ραντεβού απευθείας.",
+                  "en": "No.\n\nYou can book directly."
+                },
+                "group": {
+                  "el": "Ραντεβού",
+                  "en": "Appointments"
+                }
+              },
+              {
+                "q": {
+                  "el": "Πόσο διαρκεί η επίσκεψη;",
+                  "en": "How long is a visit?"
+                },
+                "a": {
+                  "el": "Περίπου μισή ώρα.",
+                  "en": "About half an hour."
+                },
+                "group": null
+              },
+              {
+                "q": {
+                  "el": "Δέχεστε κάρτα;",
+                  "en": "Do you take cards?"
+                },
+                "a": {
+                  "el": "Ναι, κάρτα και μετρητά.",
+                  "en": "Yes, cards and cash."
+                },
+                "group": {
+                  "el": "Πληρωμή",
+                  "en": "Payment"
+                }
+              },
+              {
+                "q": {
+                  "el": "Μπορώ να αλλάξω ώρα;",
+                  "en": "Can I change my time?"
+                },
+                "a": {
+                  "el": "Ναι, τηλεφωνικά.",
+                  "en": "Yes, by phone."
+                },
+                "group": {
+                  "el": "Ραντεβού",
+                  "en": "Appointments"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "props": {
+            "intro": {
+              "el": "Τι θα γίνει.",
+              "en": "What to expect."
+            },
+            "items": [
+              {
+                "title": {
+                  "el": "Βήμα 1",
+                  "en": "Step 1"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 1.",
+                  "en": "What happens in step 1."
+                }
+              },
+              {
+                "title": {
+                  "el": "Βήμα 2",
+                  "en": "Step 2"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 2.",
+                  "en": "What happens in step 2."
+                }
+              },
+              {
+                "title": {
+                  "el": "Βήμα 3",
+                  "en": "Step 3"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 3.",
+                  "en": "What happens in step 3."
+                }
+              }
+            ],
+            "bring": [
+              {
+                "el": "Προηγούμενες εξετάσεις",
+                "en": "Previous test results"
+              },
+              {
+                "el": "Λίστα φαρμάκων",
+                "en": "Medication list"
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "props": {
+            "layout": "vertical",
+            "kicker": {
+              "el": "Διαδικασία",
+              "en": "Process"
+            },
+            "items": [
+              {
+                "title": {
+                  "el": "Βήμα 1",
+                  "en": "Step 1"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 1.",
+                  "en": "What happens in step 1."
+                }
+              },
+              {
+                "title": {
+                  "el": "Βήμα 2",
+                  "en": "Step 2"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 2.",
+                  "en": "What happens in step 2."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "steps",
+          "props": {
+            "layout": "cards",
+            "tone": "surface",
+            "title": {
+              "el": "Σε κάρτες",
+              "en": "As cards"
+            },
+            "items": [
+              {
+                "title": {
+                  "el": "Βήμα 1",
+                  "en": "Step 1"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 1.",
+                  "en": "What happens in step 1."
+                }
+              },
+              {
+                "title": {
+                  "el": "Βήμα 2",
+                  "en": "Step 2"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 2.",
+                  "en": "What happens in step 2."
+                }
+              },
+              {
+                "title": {
+                  "el": "Βήμα 3",
+                  "en": "Step 3"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 3.",
+                  "en": "What happens in step 3."
+                }
+              },
+              {
+                "title": {
+                  "el": "Βήμα 4",
+                  "en": "Step 4"
+                },
+                "text": {
+                  "el": "Περιγραφή του βήματος 4.",
+                  "en": "What happens in step 4."
+                }
+              }
+            ],
+            "bringTitle": {
+              "el": "Μην ξεχάσετε",
+              "en": "Do not forget"
+            },
+            "bring": [
+              {
+                "el": "Ταυτότητα",
+                "en": "ID card"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta-band",
+          "props": {
+            "title": {
+              "el": "Κλείστε το ραντεβού σας",
+              "en": "Book your appointment"
+            },
+            "text": {
+              "el": "Είμαστε εδώ για εσάς.",
+              "en": "We are here for you."
+            }
+          }
+        },
+        {
+          "type": "cta-band",
+          "props": {
+            "tone": "plain",
+            "title": {
+              "el": "Επικοινωνήστε",
+              "en": "Get in touch"
+            },
+            "callLabel": {
+              "el": "Καλέστε μας",
+              "en": "Call us"
+            },
+            "bookLabel": {
+              "el": "Online κράτηση",
+              "en": "Book online"
+            }
+          }
+        },
+        {
+          "type": "logo-strip",
+          "props": {
+            "items": [
+              {
+                "logo": "content/media/logo.svg",
+                "name": {
+                  "el": "Ιατρικός Σύλλογος",
+                  "en": "Medical Association"
+                },
+                "url": "https://www.example.org"
+              },
+              {
+                "logo": "content/media/portrait.png",
+                "name": {
+                  "el": "Νοσοκομείο",
+                  "en": "Hospital"
+                },
+                "url": null
+              },
+              {
+                "logo": null,
+                "name": {
+                  "el": "Επιστημονική Εταιρεία",
+                  "en": "Scientific Society"
+                },
+                "url": "/el/contact"
+              }
+            ]
+          }
+        },
+        {
+          "type": "logo-strip",
+          "props": {
+            "layout": "list",
+            "tone": "surface",
+            "kicker": {
+              "el": "Μέλος",
+              "en": "Member of"
+            },
+            "items": [
+              {
+                "logo": "content/media/logo.svg",
+                "name": {
+                  "el": "Ιατρικός Σύλλογος",
+                  "en": "Medical Association"
+                },
+                "url": "https://www.example.org"
+              },
+              {
+                "logo": "content/media/portrait.png",
+                "name": {
+                  "el": "Νοσοκομείο",
+                  "en": "Hospital"
+                },
+                "url": null
+              },
+              {
+                "logo": null,
+                "name": {
+                  "el": "Επιστημονική Εταιρεία",
+                  "en": "Scientific Society"
+                },
+                "url": "/el/contact"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "accordion",
+      "seo": {
+        "title": {
+          "el": "Αναδιπλούμενη λίστα υπηρεσιών",
+          "en": "Services accordion"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τη διάταξη accordion της ενότητας services.",
+          "en": "A test page holding the services section in its accordion layout."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "services",
+          "props": {
+            "layout": "accordion"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "first-screens",
+      "seo": {
+        "title": {
+          "el": "Οι δύο νέες πρώτες οθόνες",
+          "en": "The two new first screens"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τις πρώτες οθόνες «Χρώμα και φωτογραφία» και «Φωτογραφία, κείμενο κάτω αριστερά».",
+          "en": "A test page holding the first screens in the colour-and-photo and the photo-with-text-low-left looks."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "color-photo",
+            "colorFill": "strong",
+            "trustLine": {
+              "el": "Μία σύντομη πρόταση για το ιατρείο.",
+              "en": "One short sentence about the office."
+            },
+            "portrait": "content/media/portrait.png",
+            "portraitFrame": "free",
+            "portraitAlt": {
+              "el": "Πορτρέτο του ιατρού",
+              "en": "Portrait of the doctor"
+            },
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            },
+            "bookDoctorAnytimeSecondaryLabel": {
+              "el": "…στο DoctorAnytime",
+              "en": "…on DoctorAnytime"
+            },
+            "callLabel": {
+              "el": "Καλέστε μας",
+              "en": "Call us"
+            }
+          }
+        },
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "color-photo",
+            "colorFill": "tint",
+            "trustLine": {
+              "el": "Μία σύντομη πρόταση για το ιατρείο.",
+              "en": "One short sentence about the office."
+            },
+            "portrait": "content/media/portrait.png",
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            }
+          }
+        },
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "photo-low",
+            "background": "content/media/gallery/placeholder-1.svg",
+            "backgroundPosition": "top",
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            },
+            "callLabel": {
+              "el": "Καλέστε μας",
+              "en": "Call us"
+            }
+          }
+        },
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "photo-low",
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hero-promises",
+      "seo": {
+        "title": {
+          "el": "Σημεία με τικ στην πρώτη οθόνη",
+          "en": "Ticked points on the first screen"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τα «Σημεία με τικ» της πρώτης οθόνης σε κάθε διάταξη.",
+          "en": "A test page holding the first screen's ticked points in every layout."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "split",
+            "portrait": "content/media/portrait.png",
+            "background": "content/media/gallery/placeholder-1.svg",
+            "promises": [
+              {
+                "text": {
+                  "el": "Ραντεβού την ίδια εβδομάδα",
+                  "en": "Appointment the same week"
+                }
+              },
+              {
+                "text": {
+                  "el": "Σύγχρονος εξοπλισμός στο ιατρείο",
+                  "en": "Modern equipment in the office"
+                }
+              },
+              {
+                "text": {
+                  "el": "Συνεργασία με όλα τα ταμεία",
+                  "en": "Works with all insurance funds"
+                }
+              }
+            ],
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            }
+          }
+        },
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "centered",
+            "background": "content/media/gallery/placeholder-1.svg",
+            "desktopButtons": true,
+            "promises": [
+              {
+                "text": {
+                  "el": "Ραντεβού την ίδια εβδομάδα",
+                  "en": "Appointment the same week"
+                }
+              },
+              {
+                "text": {
+                  "el": "Σύγχρονος εξοπλισμός στο ιατρείο",
+                  "en": "Modern equipment in the office"
+                }
+              },
+              {
+                "text": {
+                  "el": "Συνεργασία με όλα τα ταμεία",
+                  "en": "Works with all insurance funds"
+                }
+              },
+              {
+                "text": {
+                  "el": "Άμεση απάντηση σε μηνύματα",
+                  "en": "Quick replies to messages"
+                }
+              }
+            ],
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            }
+          }
+        },
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "full-bleed",
+            "background": "content/media/gallery/placeholder-1.svg",
+            "promises": [
+              {
+                "text": {
+                  "el": "Ραντεβού την ίδια εβδομάδα",
+                  "en": "Appointment the same week"
+                }
+              },
+              {
+                "text": {
+                  "el": "Σύγχρονος εξοπλισμός στο ιατρείο",
+                  "en": "Modern equipment in the office"
+                }
+              },
+              {
+                "text": {
+                  "el": "Συνεργασία με όλα τα ταμεία",
+                  "en": "Works with all insurance funds"
+                }
+              }
+            ],
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            }
+          }
+        },
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "text-only",
+            "promises": [
+              {
+                "text": {
+                  "el": "Ραντεβού την ίδια εβδομάδα",
+                  "en": "Appointment the same week"
+                }
+              },
+              {
+                "text": {
+                  "el": "Σύγχρονος εξοπλισμός στο ιατρείο",
+                  "en": "Modern equipment in the office"
+                }
+              },
+              {
+                "text": {
+                  "el": "Συνεργασία με όλα τα ταμεία",
+                  "en": "Works with all insurance funds"
+                }
+              },
+              {
+                "text": {
+                  "el": "Άμεση απάντηση σε μηνύματα",
+                  "en": "Quick replies to messages"
+                }
+              }
+            ],
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            }
+          }
+        },
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "color-photo",
+            "colorFill": "strong",
+            "portrait": "content/media/portrait.png",
+            "portraitFrame": "free",
+            "promises": [
+              {
+                "text": {
+                  "el": "Ραντεβού την ίδια εβδομάδα",
+                  "en": "Appointment the same week"
+                }
+              },
+              {
+                "text": {
+                  "el": "Σύγχρονος εξοπλισμός στο ιατρείο",
+                  "en": "Modern equipment in the office"
+                }
+              },
+              {
+                "text": {
+                  "el": "Συνεργασία με όλα τα ταμεία",
+                  "en": "Works with all insurance funds"
+                }
+              }
+            ],
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            }
+          }
+        },
+        {
+          "type": "doctor-hero",
+          "props": {
+            "layout": "photo-low",
+            "background": "content/media/gallery/placeholder-1.svg",
+            "promises": [
+              {
+                "text": {
+                  "el": "Ραντεβού την ίδια εβδομάδα",
+                  "en": "Appointment the same week"
+                }
+              },
+              {
+                "text": {
+                  "el": "Σύγχρονος εξοπλισμός στο ιατρείο",
+                  "en": "Modern equipment in the office"
+                }
+              },
+              {
+                "text": {
+                  "el": "Συνεργασία με όλα τα ταμεία",
+                  "en": "Works with all insurance funds"
+                }
+              },
+              {
+                "text": {
+                  "el": "Άμεση απάντηση σε μηνύματα",
+                  "en": "Quick replies to messages"
+                }
+              }
+            ],
+            "bookOnlineLabel": {
+              "el": "Κλείστε ραντεβού online",
+              "en": "Book online"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "concerns",
+      "seo": {
+        "title": {
+          "el": "Τι σας απασχολεί",
+          "en": "What concerns you"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με την ενότητα «Τι σας απασχολεί».",
+          "en": "A test page holding the “What concerns you” section."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "concerns",
+          "props": {
+            "kicker": {
+              "el": "Συμπτώματα",
+              "en": "Symptoms"
+            },
+            "title": {
+              "el": "Τι σας απασχολεί;",
+              "en": "What concerns you?"
+            },
+            "intro": {
+              "el": "Διαλέξτε αυτό που σας θυμίζει περισσότερο τη δική σας κατάσταση.",
+              "en": "Pick the one that sounds most like you."
+            },
+            "items": [
+              {
+                "text": {
+                  "el": "Πόνος στο στήθος",
+                  "en": "Chest pain"
+                },
+                "href": "/services/cystoscopy",
+                "icon": "lucide:heart"
+              },
+              {
+                "text": {
+                  "el": "Δύσπνοια στην κούραση",
+                  "en": "Breathlessness on exertion"
+                },
+                "href": "/services/consultation",
+                "icon": "lucide:activity"
+              },
+              {
+                "text": {
+                  "el": "Ακανόνιστος σφυγμός",
+                  "en": "An irregular pulse"
+                },
+                "href": "/services/cystoscopy",
+                "icon": "lucide:clock"
+              },
+              {
+                "text": {
+                  "el": "Ζάλη όταν σηκώνεστε",
+                  "en": "Dizziness on standing up"
+                },
+                "href": "/services/consultation",
+                "icon": "lucide:user"
+              },
+              {
+                "text": {
+                  "el": "Πρήξιμο στα πόδια",
+                  "en": "Swollen legs"
+                },
+                "href": "/services/cystoscopy",
+                "icon": "lucide:stethoscope"
+              },
+              {
+                "text": {
+                  "el": "Υψηλή πίεση",
+                  "en": "High blood pressure"
+                },
+                "href": "/services/consultation",
+                "icon": "lucide:shield-check"
+              },
+              {
+                "text": {
+                  "el": "Έλεγχος πριν από άθληση",
+                  "en": "A check before sport"
+                },
+                "href": "/services/cystoscopy",
+                "icon": "lucide:check"
+              },
+              {
+                "text": {
+                  "el": "Ερωτήσεις για τις εξετάσεις",
+                  "en": "Questions about your tests"
+                },
+                "href": "/services/consultation",
+                "icon": "lucide:message-circle"
+              }
+            ],
+            "photo": "content/media/portrait.png",
+            "photoAlt": {
+              "el": "Ο ιατρός στο ιατρείο",
+              "en": "The doctor in the office"
+            },
+            "cardTitle": {
+              "el": "Δεν είστε σίγουροι;",
+              "en": "Not sure?"
+            },
+            "cardText": {
+              "el": "Κλείστε μια επίσκεψη στο ιατρείο και το βλέπουμε μαζί.",
+              "en": "Book a visit to the office and we look at it together."
+            },
+            "cardButtonLabel": {
+              "el": "Κλείστε ραντεβού",
+              "en": "Book an appointment"
+            },
+            "cardButtonHref": "/contact"
+          }
+        },
+        {
+          "type": "concerns",
+          "props": {
+            "items": [
+              {
+                "text": {
+                  "el": "Πόνος στο στήθος",
+                  "en": "Chest pain"
+                },
+                "href": "/services/cystoscopy",
+                "icon": "lucide:heart"
+              },
+              {
+                "text": {
+                  "el": "Δύσπνοια στην κούραση",
+                  "en": "Breathlessness on exertion"
+                },
+                "href": "/services/consultation",
+                "icon": "lucide:activity"
+              },
+              {
+                "text": {
+                  "el": "Ακανόνιστος σφυγμός",
+                  "en": "An irregular pulse"
+                },
+                "href": "",
+                "icon": "lucide:clock"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "service-tiles",
+      "seo": {
+        "title": {
+          "el": "Υπηρεσίες με φωτογραφίες",
+          "en": "Services as photo tiles"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τη διάταξη «Φωτογραφίες με τίτλο» των υπηρεσιών.",
+          "en": "A test page holding the services in their photos-with-title layout."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "services",
+          "props": {
+            "layout": "photo-tiles",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "slug": "insurance-strip",
+      "seo": {
+        "title": {
+          "el": "Λωρίδα ασφαλιστικών ταμείων",
+          "en": "Insurance strip"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τη «Λωρίδα με ονόματα» των ασφαλιστικών ταμείων.",
+          "en": "A test page holding the insurance strip with names."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "insurance",
+          "props": {
+            "style": "strip",
+            "title": {
+              "el": "Συνεργασία με",
+              "en": "We work with"
+            },
+            "linkLabel": {
+              "el": "Κλείστε ραντεβού",
+              "en": "Book an appointment"
+            },
+            "linkHref": "/contact"
+          }
+        },
+        {
+          "type": "insurance",
+          "props": {
+            "style": "strip",
+            "fees": [
+              {
+                "service": {
+                  "el": "Πρώτη επίσκεψη",
+                  "en": "First visit"
+                },
+                "price": {
+                  "el": "50 €",
+                  "en": "€50"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "numbers",
+      "seo": {
+        "title": {
+          "el": "Αριθμοί",
+          "en": "Numbers"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τη λωρίδα των αριθμών.",
+          "en": "A test page holding the number band."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "numbers",
+          "props": {
+            "kicker": {
+              "el": "Με μια ματιά",
+              "en": "At a glance"
+            },
+            "title": {
+              "el": "Το ιατρείο σε αριθμούς",
+              "en": "The office in numbers"
+            },
+            "items": [
+              {
+                "value": {
+                  "el": "25+",
+                  "en": "25+"
+                },
+                "caption": {
+                  "el": "χρόνια εμπειρίας",
+                  "en": "years of experience"
+                }
+              },
+              {
+                "value": {
+                  "el": "3",
+                  "en": "3"
+                },
+                "caption": {
+                  "el": "γλώσσες στο ιατρείο",
+                  "en": "languages at the office"
+                }
+              },
+              {
+                "value": {
+                  "el": "1.200",
+                  "en": "1,200"
+                },
+                "caption": {
+                  "el": "επισκέψεις τον χρόνο",
+                  "en": "visits a year"
+                }
+              },
+              {
+                "value": {
+                  "el": "98 %",
+                  "en": "98%"
+                },
+                "caption": {
+                  "el": "ραντεβού στην ώρα τους",
+                  "en": "appointments on time"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "numbers",
+          "props": {
+            "tone": "surface",
+            "items": [
+              {
+                "value": {
+                  "el": "2",
+                  "en": "2"
+                },
+                "caption": {
+                  "el": "συνεργαζόμενα νοσοκομεία",
+                  "en": "partner hospitals"
+                }
+              },
+              {
+                "value": {
+                  "el": "30′",
+                  "en": "30 min"
+                },
+                "caption": {
+                  "el": "η πρώτη επίσκεψη",
+                  "en": "the first visit"
+                }
+              },
+              {
+                "value": {
+                  "el": "5",
+                  "en": "5"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "steps-numbered",
+      "seo": {
+        "title": {
+          "el": "Βήματα με μεγάλους αριθμούς",
+          "en": "Steps with large numbers"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τα βήματα σε «Μεγάλους αριθμούς».",
+          "en": "A test page holding the steps with large numbers."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "steps",
+          "props": {
+            "layout": "numbered",
+            "title": {
+              "el": "Η πρώτη σας επίσκεψη",
+              "en": "Your first visit"
+            },
+            "items": [
+              {
+                "title": {
+                  "el": "Ραντεβού",
+                  "en": "Booking"
+                },
+                "text": {
+                  "el": "Κλείστε ηλεκτρονικά ή τηλεφωνικά.",
+                  "en": "Book online or by phone."
+                }
+              },
+              {
+                "title": {
+                  "el": "Ιστορικό",
+                  "en": "History"
+                },
+                "text": {
+                  "el": "Συζητάμε τι σας απασχολεί.",
+                  "en": "We talk about what concerns you."
+                }
+              },
+              {
+                "title": {
+                  "el": "Εξέταση",
+                  "en": "Examination"
+                },
+                "text": {
+                  "el": "Η κλινική εξέταση στο ιατρείο.",
+                  "en": "The examination at the office."
+                }
+              },
+              {
+                "title": {
+                  "el": "Οδηγίες",
+                  "en": "Instructions"
+                },
+                "text": {
+                  "el": "Φεύγετε με γραπτές οδηγίες.",
+                  "en": "You leave with written instructions."
+                }
+              }
+            ],
+            "photo": "content/media/portrait.png",
+            "photoAlt": {
+              "el": "Ο ιατρός στο ιατρείο",
+              "en": "The doctor in the office"
+            },
+            "primaryLabel": {
+              "el": "Κλείστε ραντεβού",
+              "en": "Book an appointment"
+            },
+            "primaryHref": "/contact",
+            "secondaryLabel": {
+              "el": "Υπηρεσίες",
+              "en": "Services"
+            },
+            "secondaryHref": "/services"
+          }
+        },
+        {
+          "type": "steps",
+          "props": {
+            "layout": "numbered",
+            "tone": "surface",
+            "items": [
+              {
+                "title": {
+                  "el": "Ραντεβού",
+                  "en": "Booking"
+                },
+                "text": {
+                  "el": "",
+                  "en": ""
+                }
+              },
+              {
+                "title": {
+                  "el": "Εξέταση",
+                  "en": "Examination"
+                },
+                "text": {
+                  "el": "",
+                  "en": ""
+                }
+              },
+              {
+                "title": {
+                  "el": "Οδηγίες",
+                  "en": "Instructions"
+                },
+                "text": {
+                  "el": "",
+                  "en": ""
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "reviews-single",
+      "seo": {
+        "title": {
+          "el": "Μία κριτική τη φορά",
+          "en": "One review at a time"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τις κριτικές μία τη φορά.",
+          "en": "A test page holding the reviews one at a time."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "reviews-strip",
+          "props": {
+            "layout": "single",
+            "title": {
+              "el": "Τι λένε για το ιατρείο",
+              "en": "What people say about the office"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "reviews-headline",
+      "seo": {
+        "title": {
+          "el": "Βαθμολογία ως τίτλος",
+          "en": "Rating as headline"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τη βαθμολογία ως τίτλο των κριτικών.",
+          "en": "A test page holding the rating as the reviews' headline."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "reviews-strip",
+          "props": {
+            "layout": "headline",
+            "limit": 5,
+            "reviewSources": [
+              "google"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "expertise-portrait",
+      "seo": {
+        "title": {
+          "el": "Θέματα δίπλα στο πορτρέτο",
+          "en": "Topics beside the portrait"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τους τομείς εξειδίκευσης δίπλα στο πορτρέτο.",
+          "en": "A test page holding the expertise topics beside the portrait."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "expertise",
+          "props": {
+            "style": "portrait",
+            "intro": {
+              "el": "Τα θέματα με τα οποία ασχολείται το ιατρείο.",
+              "en": "The topics the office deals with."
+            },
+            "portrait": "content/media/portrait.png",
+            "portraitAlt": {
+              "el": "Ο ιατρός στο ιατρείο",
+              "en": "The doctor in the office"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "contact-opening",
+      "seo": {
+        "title": {
+          "el": "Άνοιγμα της σελίδας επικοινωνίας",
+          "en": "Contact page opening"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με το άνοιγμα με φωτογραφία της σελίδας επικοινωνίας.",
+          "en": "A test page holding the contact page's opening with a photo."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "contact-details",
+          "props": {
+            "layout": "opening",
+            "kicker": {
+              "el": "Επικοινωνία",
+              "en": "Contact"
+            },
+            "title": {
+              "el": "Είμαστε κοντά σας",
+              "en": "We are close to you"
+            },
+            "intro": {
+              "el": "Καλέστε μας ή στείλτε μήνυμα για ραντεβού.",
+              "en": "Call us or send a message for an appointment."
+            },
+            "photo": "content/media/portrait.png",
+            "photoAlt": {
+              "el": "Ο ιατρός στο ιατρείο",
+              "en": "The doctor in the office"
+            },
+            "phoneTitle": {
+              "el": "Τηλέφωνο",
+              "en": "Phone"
+            }
+          }
+        },
+        {
+          "type": "contact-details",
+          "props": {
+            "layout": "opening",
+            "title": {
+              "el": "Μιλήστε μαζί μας",
+              "en": "Talk to us"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gallery-mosaic",
+      "seo": {
+        "title": {
+          "el": "Ψηφιδωτό φωτογραφιών",
+          "en": "Photo mosaic"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με το ψηφιδωτό τεσσάρων φωτογραφιών.",
+          "en": "A test page holding the four-photo mosaic."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "photo-gallery",
+          "props": {
+            "layout": "mosaic",
+            "title": {
+              "el": "Ο χώρος του ιατρείου",
+              "en": "The office"
+            },
+            "photos": [
+              {
+                "photo": "content/media/gallery/placeholder-1.svg",
+                "alt": {
+                  "el": "Η είσοδος του ιατρείου",
+                  "en": "The entrance of the practice"
+                },
+                "caption": {
+                  "el": "Άνετη πρόσβαση για όλους",
+                  "en": "Easy access for everyone"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-2.svg",
+                "alt": {
+                  "el": "Η γραμματεία στην υποδοχή",
+                  "en": "The reception desk"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-3.svg",
+                "alt": {
+                  "el": "Ο χώρος αναμονής με καθίσματα",
+                  "en": "The waiting room with seating"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-4.svg",
+                "alt": {
+                  "el": "Το γραφείο του ιατρού",
+                  "en": "The doctor's consulting room"
+                },
+                "caption": {
+                  "el": "Ένα ήσυχο, ιδιωτικό περιβάλλον",
+                  "en": "A quiet, private setting"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-5.svg",
+                "alt": {
+                  "el": "Το εξεταστήριο",
+                  "en": "The examination room"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-1.svg",
+                "alt": {
+                  "el": "Η είσοδος του ιατρείου",
+                  "en": "The entrance of the practice"
+                },
+                "caption": {
+                  "el": "Άνετη πρόσβαση για όλους",
+                  "en": "Easy access for everyone"
+                }
+              }
+            ],
+            "linkLabel": {
+              "el": "Δείτε το ιατρείο",
+              "en": "See the office"
+            },
+            "linkHref": "/gallery"
+          }
+        },
+        {
+          "type": "photo-gallery",
+          "props": {
+            "layout": "mosaic",
+            "photos": [
+              {
+                "photo": "content/media/gallery/placeholder-1.svg",
+                "alt": {
+                  "el": "Η είσοδος του ιατρείου",
+                  "en": "The entrance of the practice"
+                },
+                "caption": {
+                  "el": "Άνετη πρόσβαση για όλους",
+                  "en": "Easy access for everyone"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-2.svg",
+                "alt": {
+                  "el": "Η γραμματεία στην υποδοχή",
+                  "en": "The reception desk"
+                },
+                "caption": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "faq-open",
+      "seo": {
+        "title": {
+          "el": "Ερωτήσεις όλες ανοιχτές",
+          "en": "All questions open"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τις συχνές ερωτήσεις όλες ανοιχτές.",
+          "en": "A test page holding the FAQ with every answer open."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "faq",
+          "props": {
+            "layout": "open",
+            "items": [
+              {
+                "q": {
+                  "el": "Χρειάζεται παραπεμπτικό;",
+                  "en": "Do I need a referral?"
+                },
+                "a": {
+                  "el": "Όχι, μπορείτε να κλείσετε απευθείας.\n\n## Τι να φέρετε\n\nΤις προηγούμενες εξετάσεις σας.",
+                  "en": "No, you can book directly.\n\n## What to bring\n\nYour earlier test results."
+                },
+                "group": null
+              },
+              {
+                "q": {
+                  "el": "Πόσο διαρκεί η επίσκεψη;",
+                  "en": "How long is a visit?"
+                },
+                "a": {
+                  "el": "Περίπου μισή ώρα.",
+                  "en": "About half an hour."
+                },
+                "group": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sizes",
+      "seo": {
+        "title": {
+          "el": "Μικρές κάρτες υπηρεσιών",
+          "en": "Small service cards"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με την ενότητα services σε μέγεθος «Μικρό».",
+          "en": "A test page holding the services section at the small size."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "services",
+          "props": {
+            "size": "small"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "phone-rows",
+      "seo": {
+        "title": {
+          "el": "Υπηρεσίες σε γραμμές στο κινητό",
+          "en": "Service rows on phones"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με την ενότητα services και «Διάταξη κινητού» Γραμμές.",
+          "en": "A test page holding the services section with the phone layout set to rows."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "services",
+          "props": {
+            "layout": "photo-cards",
+            "layoutPhone": "rows"
+          }
+        },
+        {
+          "type": "services",
+          "props": {
+            "layoutPhone": "rows",
+            "sizePhone": "small"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "parts",
+      "seo": {
+        "title": {
+          "el": "Σύνθεση",
+          "en": "Composition"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με κάθε δομικό στοιχείο της ενότητας «Σύνθεση».",
+          "en": "A test page holding every building part of the parts section."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "parts",
+          "props": {
+            "partsVersion": 1,
+            "root": {
+              "id": "hero",
+              "kind": "box",
+              "props": {
+                "layout": "stack-h"
+              },
+              "style": {
+                "width": "wide",
+                "padding": "l",
+                "gap": "l",
+                "align": "center",
+                "justify": "between",
+                "background": "accent",
+                "size": "large"
+              },
+              "tablet": {
+                "padding": "m"
+              },
+              "phone": {
+                "layout": "stack-v",
+                "reverse": true,
+                "size": "small"
+              },
+              "children": [
+                {
+                  "id": "intro",
+                  "kind": "box",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "kicker",
+                      "kind": "text",
+                      "props": {
+                        "role": "kicker",
+                        "text": {
+                          "el": "Νέα ενότητα",
+                          "en": "New section"
+                        }
+                      }
+                    },
+                    {
+                      "id": "title",
+                      "kind": "text",
+                      "props": {
+                        "role": "title",
+                        "text": {
+                          "el": "Σύνθεση από δομικά στοιχεία",
+                          "en": "Built from parts"
+                        }
+                      },
+                      "style": {
+                        "textSize": "xl"
+                      },
+                      "phone": {
+                        "textSize": "m"
+                      }
+                    },
+                    {
+                      "id": "lead",
+                      "kind": "text",
+                      "props": {
+                        "role": "paragraph",
+                        "text": {
+                          "el": "Ένα κουτί σε σειρά, που γίνεται στήλη στο κινητό.",
+                          "en": "A row box that turns into a column on the phone."
+                        }
+                      },
+                      "style": {
+                        "textColor": "muted"
+                      }
+                    },
+                    {
+                      "id": "actions",
+                      "kind": "box",
+                      "props": {
+                        "layout": "stack-h"
+                      },
+                      "style": {
+                        "gap": "s"
+                      },
+                      "children": [
+                        {
+                          "id": "book",
+                          "kind": "button",
+                          "props": {
+                            "label": {
+                              "el": "Κλείστε ραντεβού",
+                              "en": "Book"
+                            },
+                            "target": {
+                              "type": "action",
+                              "action": "book"
+                            },
+                            "icon": "lucide:calendar-days"
+                          }
+                        },
+                        {
+                          "id": "call",
+                          "kind": "button",
+                          "props": {
+                            "label": {
+                              "el": "Κλήση",
+                              "en": "Call"
+                            },
+                            "target": {
+                              "type": "action",
+                              "action": "call"
+                            },
+                            "look": "outline",
+                            "icon": "lucide:phone"
+                          }
+                        },
+                        {
+                          "id": "note",
+                          "kind": "button",
+                          "props": {
+                            "label": {
+                              "el": "Πριν την επίσκεψη",
+                              "en": "Before your visit"
+                            },
+                            "target": {
+                              "type": "popup",
+                              "block": "visit-note"
+                            },
+                            "look": "link"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "portrait",
+                  "kind": "image",
+                  "props": {
+                    "src": "content/media/portrait.png",
+                    "alt": {
+                      "el": "Ο γιατρός στο ιατρείο",
+                      "en": "The doctor at the practice"
+                    },
+                    "aspect": "3:4"
+                  },
+                  "style": {
+                    "radius": "l",
+                    "shadow": "soft"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "parts",
+          "props": {
+            "partsVersion": 1,
+            "root": {
+              "id": "details",
+              "kind": "box",
+              "style": {
+                "width": "wide",
+                "padding": "l",
+                "gap": "m"
+              },
+              "phone": {
+                "padding": "s"
+              },
+              "children": [
+                {
+                  "id": "steps-title",
+                  "kind": "text",
+                  "props": {
+                    "role": "title",
+                    "text": {
+                      "el": "Τα βήματα",
+                      "en": "The steps"
+                    }
+                  }
+                },
+                {
+                  "id": "steps-intro",
+                  "kind": "rich",
+                  "props": {
+                    "text": {
+                      "el": "• Φέρτε τις εξετάσεις\n• Ελάτε νωρίτερα",
+                      "en": "• Bring your tests\n• Come early"
+                    }
+                  },
+                  "style": {
+                    "align": "center"
+                  },
+                  "phone": {
+                    "align": "start"
+                  }
+                },
+                {
+                  "id": "steps",
+                  "kind": "list",
+                  "props": {
+                    "source": "own",
+                    "columns": 3,
+                    "items": [
+                      {
+                        "title": {
+                          "el": "Κλήση",
+                          "en": "Call"
+                        },
+                        "text": {
+                          "el": "Κλείστε την ώρα σας.",
+                          "en": "Book your time."
+                        },
+                        "href": "/contact"
+                      },
+                      {
+                        "title": {
+                          "el": "Επίσκεψη",
+                          "en": "Visit"
+                        },
+                        "text": {
+                          "el": "Η εξέταση.",
+                          "en": "The examination."
+                        },
+                        "href": "https://www.example.gr/visit"
+                      },
+                      {
+                        "title": {
+                          "el": "Αποτελέσματα",
+                          "en": "Results"
+                        },
+                        "text": {
+                          "el": "Τα αποτελέσματα.",
+                          "en": "The results."
+                        }
+                      }
+                    ]
+                  },
+                  "phone": {
+                    "columns": 1,
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "step",
+                      "kind": "box",
+                      "props": {
+                        "link": {
+                          "bind": "href"
+                        }
+                      },
+                      "style": {
+                        "padding": "m",
+                        "border": "line",
+                        "radius": "m",
+                        "hover": "lift"
+                      },
+                      "children": [
+                        {
+                          "id": "step-title",
+                          "kind": "text",
+                          "props": {
+                            "role": "subtitle",
+                            "text": {
+                              "bind": "title"
+                            }
+                          }
+                        },
+                        {
+                          "id": "step-text",
+                          "kind": "text",
+                          "props": {
+                            "role": "small",
+                            "text": {
+                              "bind": "text"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "nothing",
+                  "kind": "list",
+                  "props": {
+                    "source": "own",
+                    "empty": {
+                      "el": "Δεν υπάρχουν ακόμη στοιχεία.",
+                      "en": "Nothing here yet."
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "nothing-item",
+                      "kind": "divider"
+                    }
+                  ]
+                },
+                {
+                  "id": "rule",
+                  "kind": "divider"
+                },
+                {
+                  "id": "gap",
+                  "kind": "spacer",
+                  "props": {
+                    "height": "l"
+                  },
+                  "phone": {
+                    "height": "xs"
+                  }
+                },
+                {
+                  "id": "canvas",
+                  "kind": "box",
+                  "props": {
+                    "layout": "free"
+                  },
+                  "children": [
+                    {
+                      "id": "cell-a",
+                      "kind": "text",
+                      "props": {
+                        "text": {
+                          "el": "Αριστερά",
+                          "en": "Left"
+                        }
+                      },
+                      "place": {
+                        "desktop": {
+                          "x": 0,
+                          "y": 0,
+                          "w": 6,
+                          "h": 1
+                        },
+                        "phone": {
+                          "x": 0,
+                          "y": 1,
+                          "w": 12,
+                          "h": 1
+                        }
+                      }
+                    },
+                    {
+                      "id": "cell-b",
+                      "kind": "use",
+                      "props": {
+                        "component": "parts-card",
+                        "overrides": {
+                          "name": {
+                            "text": {
+                              "el": "Αλλαγμένος τίτλος",
+                              "en": "Changed title"
+                            }
+                          }
+                        }
+                      },
+                      "place": {
+                        "desktop": {
+                          "x": 6,
+                          "y": 0,
+                          "w": 6,
+                          "h": 1
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "desktop-only",
+                  "kind": "text",
+                  "props": {
+                    "role": "small",
+                    "text": {
+                      "el": "Μόνο σε υπολογιστή.",
+                      "en": "Desktop only."
+                    }
+                  },
+                  "phone": {
+                    "hidden": true
+                  }
+                },
+                {
+                  "id": "never",
+                  "kind": "text",
+                  "props": {
+                    "text": {
+                      "el": "Κρυφό παντού.",
+                      "en": "Hidden everywhere."
+                    }
+                  },
+                  "style": {
+                    "hidden": true
+                  }
+                },
+                {
+                  "id": "video",
+                  "kind": "video",
+                  "props": {
+                    "url": "https://www.youtube.com/embed/aqz-KE-bpKQ"
+                  }
+                },
+                {
+                  "id": "map",
+                  "kind": "map"
+                },
+                {
+                  "id": "form",
+                  "kind": "form",
+                  "props": {
+                    "formId": "contact"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "parts",
+          "props": {}
+        }
+      ]
+    },
+    {
+      "slug": "parts-data",
+      "seo": {
+        "title": {
+          "el": "Σύνθεση με δεδομένα",
+          "en": "Composition with data"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής: δομικά στοιχεία δεμένα στις υπηρεσίες, τους τίτλους και τα στοιχεία του ιστότοπου.",
+          "en": "A test page: building parts bound to the services, the titles and the site's facts."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "parts",
+          "props": {
+            "partsVersion": 1,
+            "root": {
+              "id": "data",
+              "kind": "box",
+              "style": {
+                "width": "wide",
+                "padding": "l",
+                "gap": "m"
+              },
+              "children": [
+                {
+                  "id": "who",
+                  "kind": "text",
+                  "props": {
+                    "role": "kicker",
+                    "text": {
+                      "bind": "site.specialty"
+                    }
+                  }
+                },
+                {
+                  "id": "title",
+                  "kind": "text",
+                  "props": {
+                    "role": "title",
+                    "text": {
+                      "bind": "site.name"
+                    }
+                  }
+                },
+                {
+                  "id": "services",
+                  "kind": "list",
+                  "props": {
+                    "source": "services",
+                    "limit": 3,
+                    "columns": 3
+                  },
+                  "phone": {
+                    "columns": 1
+                  },
+                  "children": [
+                    {
+                      "id": "card",
+                      "kind": "box",
+                      "props": {
+                        "link": {
+                          "bind": "href"
+                        }
+                      },
+                      "style": {
+                        "padding": "m",
+                        "border": "line",
+                        "radius": "m",
+                        "background": "surface",
+                        "hover": "lift"
+                      },
+                      "children": [
+                        {
+                          "id": "photo",
+                          "kind": "image",
+                          "props": {
+                            "src": {
+                              "bind": "photo"
+                            },
+                            "aspect": "4:3"
+                          },
+                          "style": {
+                            "radius": "m"
+                          }
+                        },
+                        {
+                          "id": "name",
+                          "kind": "text",
+                          "props": {
+                            "role": "subtitle",
+                            "text": {
+                              "bind": "name"
+                            }
+                          }
+                        },
+                        {
+                          "id": "about",
+                          "kind": "text",
+                          "props": {
+                            "text": {
+                              "bind": "description"
+                            }
+                          },
+                          "style": {
+                            "textColor": "muted"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "titles",
+                  "kind": "list",
+                  "props": {
+                    "source": "credentials",
+                    "display": "stack",
+                    "empty": {
+                      "el": "Χωρίς τίτλους.",
+                      "en": "No titles."
+                    }
+                  },
+                  "style": {
+                    "gap": "xs"
+                  },
+                  "children": [
+                    {
+                      "id": "credential",
+                      "kind": "box",
+                      "props": {
+                        "layout": "stack-h"
+                      },
+                      "style": {
+                        "gap": "s"
+                      },
+                      "children": [
+                        {
+                          "id": "year",
+                          "kind": "text",
+                          "props": {
+                            "role": "small",
+                            "text": {
+                              "bind": "year"
+                            }
+                          },
+                          "style": {
+                            "textColor": "accent"
+                          }
+                        },
+                        {
+                          "id": "what",
+                          "kind": "text",
+                          "props": {
+                            "text": {
+                              "bind": "title"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "actions",
+                  "kind": "box",
+                  "props": {
+                    "layout": "stack-h"
+                  },
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "book",
+                      "kind": "button",
+                      "props": {
+                        "label": {
+                          "el": "Ραντεβού",
+                          "en": "Book"
+                        },
+                        "target": {
+                          "bind": "site.book"
+                        }
+                      }
+                    },
+                    {
+                      "id": "call",
+                      "kind": "button",
+                      "props": {
+                        "label": {
+                          "el": "Κλήση",
+                          "en": "Call"
+                        },
+                        "target": {
+                          "bind": "site.call"
+                        },
+                        "look": "quiet",
+                        "icon": "lucide:phone"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "parts-lists",
+      "seo": {
+        "title": {
+          "el": "Λίστες με εμφάνιση",
+          "en": "List displays"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής: λίστες ως ακορντεόν, καρτέλες, καρουζέλ και συλλογή φωτογραφιών.",
+          "en": "A test page: lists as an accordion, tabs, a carousel and a photo gallery."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "parts",
+          "props": {
+            "partsVersion": 1,
+            "root": {
+              "id": "lists",
+              "kind": "box",
+              "style": {
+                "width": "wide",
+                "padding": "l",
+                "gap": "xl"
+              },
+              "children": [
+                {
+                  "id": "title",
+                  "kind": "text",
+                  "props": {
+                    "role": "title",
+                    "text": {
+                      "el": "Λίστες με εμφάνιση",
+                      "en": "List displays"
+                    }
+                  }
+                },
+                {
+                  "id": "faq-box",
+                  "kind": "box",
+                  "style": {
+                    "gap": "s",
+                    "width": "text"
+                  },
+                  "children": [
+                    {
+                      "id": "faq-heading",
+                      "kind": "text",
+                      "props": {
+                        "role": "subtitle",
+                        "text": {
+                          "el": "Συχνές ερωτήσεις",
+                          "en": "Frequently asked questions"
+                        }
+                      }
+                    },
+                    {
+                      "id": "faq",
+                      "kind": "list",
+                      "props": {
+                        "source": "own",
+                        "display": "accordion",
+                        "items": [
+                          {
+                            "title": {
+                              "el": "Χρειάζομαι παραπεμπτικό;",
+                              "en": "Do I need a referral?"
+                            },
+                            "text": {
+                              "el": "Όχι. Κλείστε ραντεβού απευθείας.",
+                              "en": "No. Book an appointment directly."
+                            }
+                          },
+                          {
+                            "title": {
+                              "el": "Πόσο διαρκεί η επίσκεψη;",
+                              "en": "How long is a visit?"
+                            },
+                            "text": {
+                              "el": "Περίπου μισή ώρα.",
+                              "en": "About half an hour."
+                            }
+                          },
+                          {
+                            "title": {
+                              "el": "Δέχεστε ασφαλιστικά ταμεία;",
+                              "en": "Do you accept insurance?"
+                            },
+                            "text": {
+                              "el": "Ναι, τον ΕΟΠΥΥ και ιδιωτικές ασφάλειες.",
+                              "en": "Yes, EOPYY and private insurance."
+                            }
+                          }
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "faq-item",
+                          "kind": "box",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "faq-title",
+                              "kind": "text",
+                              "props": {
+                                "text": {
+                                  "bind": "title"
+                                }
+                              }
+                            },
+                            {
+                              "id": "faq-text",
+                              "kind": "rich",
+                              "props": {
+                                "text": {
+                                  "bind": "text"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "tabs-box",
+                  "kind": "box",
+                  "style": {
+                    "gap": "s",
+                    "width": "text"
+                  },
+                  "children": [
+                    {
+                      "id": "tabs-heading",
+                      "kind": "text",
+                      "props": {
+                        "role": "subtitle",
+                        "text": {
+                          "el": "Πριν και μετά",
+                          "en": "Before and after"
+                        }
+                      }
+                    },
+                    {
+                      "id": "steps",
+                      "kind": "list",
+                      "props": {
+                        "source": "own",
+                        "display": "tabs",
+                        "label": {
+                          "el": "Οδηγίες",
+                          "en": "Instructions"
+                        },
+                        "items": [
+                          {
+                            "title": {
+                              "el": "Πριν",
+                              "en": "Before"
+                            },
+                            "text": {
+                              "el": "Φέρτε τις παλιές σας εξετάσεις.",
+                              "en": "Bring your earlier test results."
+                            }
+                          },
+                          {
+                            "title": {
+                              "el": "Την ημέρα",
+                              "en": "On the day"
+                            },
+                            "text": {
+                              "el": "Ελάτε δέκα λεπτά νωρίτερα.",
+                              "en": "Come ten minutes early."
+                            }
+                          },
+                          {
+                            "title": {
+                              "el": "Μετά",
+                              "en": "After"
+                            },
+                            "text": {
+                              "el": "Θα λάβετε τα αποτελέσματα με email.",
+                              "en": "You will get the results by email."
+                            }
+                          }
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "step-item",
+                          "kind": "box",
+                          "style": {
+                            "gap": "s"
+                          },
+                          "children": [
+                            {
+                              "id": "step-title",
+                              "kind": "text",
+                              "props": {
+                                "text": {
+                                  "bind": "title"
+                                }
+                              }
+                            },
+                            {
+                              "id": "step-text",
+                              "kind": "rich",
+                              "props": {
+                                "text": {
+                                  "bind": "text"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "reviews-box",
+                  "kind": "box",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "reviews-heading",
+                      "kind": "text",
+                      "props": {
+                        "role": "subtitle",
+                        "text": {
+                          "el": "Τι λένε οι ασθενείς",
+                          "en": "What patients say"
+                        }
+                      }
+                    },
+                    {
+                      "id": "reviews",
+                      "kind": "list",
+                      "props": {
+                        "source": "own",
+                        "display": "carousel",
+                        "label": {
+                          "el": "Σχόλια ασθενών",
+                          "en": "Patient notes"
+                        },
+                        "items": [
+                          {
+                            "title": {
+                              "el": "Ασθενής 1",
+                              "en": "Patient 1"
+                            },
+                            "text": {
+                              "el": "Σημείωση 1: σαφής ενημέρωση και ήρεμο περιβάλλον.",
+                              "en": "Note 1: clear explanations and a calm setting."
+                            }
+                          },
+                          {
+                            "title": {
+                              "el": "Ασθενής 2",
+                              "en": "Patient 2"
+                            },
+                            "text": {
+                              "el": "Σημείωση 2: σαφής ενημέρωση και ήρεμο περιβάλλον.",
+                              "en": "Note 2: clear explanations and a calm setting."
+                            }
+                          },
+                          {
+                            "title": {
+                              "el": "Ασθενής 3",
+                              "en": "Patient 3"
+                            },
+                            "text": {
+                              "el": "Σημείωση 3: σαφής ενημέρωση και ήρεμο περιβάλλον.",
+                              "en": "Note 3: clear explanations and a calm setting."
+                            }
+                          },
+                          {
+                            "title": {
+                              "el": "Ασθενής 4",
+                              "en": "Patient 4"
+                            },
+                            "text": {
+                              "el": "Σημείωση 4: σαφής ενημέρωση και ήρεμο περιβάλλον.",
+                              "en": "Note 4: clear explanations and a calm setting."
+                            }
+                          },
+                          {
+                            "title": {
+                              "el": "Ασθενής 5",
+                              "en": "Patient 5"
+                            },
+                            "text": {
+                              "el": "Σημείωση 5: σαφής ενημέρωση και ήρεμο περιβάλλον.",
+                              "en": "Note 5: clear explanations and a calm setting."
+                            }
+                          }
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "review",
+                          "kind": "box",
+                          "style": {
+                            "padding": "m",
+                            "gap": "s",
+                            "border": "line",
+                            "radius": "m",
+                            "background": "surface"
+                          },
+                          "children": [
+                            {
+                              "id": "quote",
+                              "kind": "text",
+                              "props": {
+                                "text": {
+                                  "bind": "text"
+                                }
+                              }
+                            },
+                            {
+                              "id": "author",
+                              "kind": "text",
+                              "props": {
+                                "role": "small",
+                                "text": {
+                                  "bind": "title"
+                                }
+                              },
+                              "style": {
+                                "textColor": "muted"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "photos-box",
+                  "kind": "box",
+                  "style": {
+                    "gap": "s"
+                  },
+                  "children": [
+                    {
+                      "id": "photos-heading",
+                      "kind": "text",
+                      "props": {
+                        "role": "subtitle",
+                        "text": {
+                          "el": "Το ιατρείο",
+                          "en": "The practice"
+                        }
+                      }
+                    },
+                    {
+                      "id": "photos",
+                      "kind": "list",
+                      "props": {
+                        "source": "own",
+                        "display": "gallery",
+                        "columns": 3,
+                        "items": [
+                          {
+                            "image": "content/media/gallery/placeholder-1.svg",
+                            "alt": {
+                              "el": "Φωτογραφία 1 του ιατρείου",
+                              "en": "Photo 1 of the practice"
+                            }
+                          },
+                          {
+                            "image": "content/media/gallery/placeholder-2.svg",
+                            "alt": {
+                              "el": "Φωτογραφία 2 του ιατρείου",
+                              "en": "Photo 2 of the practice"
+                            }
+                          },
+                          {
+                            "image": "content/media/gallery/placeholder-3.svg",
+                            "alt": {
+                              "el": "Φωτογραφία 3 του ιατρείου",
+                              "en": "Photo 3 of the practice"
+                            }
+                          },
+                          {
+                            "image": "content/media/gallery/placeholder-4.svg",
+                            "alt": {
+                              "el": "Φωτογραφία 4 του ιατρείου",
+                              "en": "Photo 4 of the practice"
+                            }
+                          },
+                          {
+                            "image": "content/media/gallery/placeholder-5.svg",
+                            "alt": {
+                              "el": "Φωτογραφία 5 του ιατρείου",
+                              "en": "Photo 5 of the practice"
+                            }
+                          },
+                          {
+                            "image": "content/media/gallery/placeholder-6.svg",
+                            "alt": {
+                              "el": "Φωτογραφία 6 του ιατρείου",
+                              "en": "Photo 6 of the practice"
+                            }
+                          }
+                        ]
+                      },
+                      "phone": {
+                        "columns": 2
+                      },
+                      "children": [
+                        {
+                          "id": "photo",
+                          "kind": "image",
+                          "props": {
+                            "src": {
+                              "bind": "image"
+                            },
+                            "aspect": "4:3"
+                          },
+                          "style": {
+                            "radius": "m"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "slideshow",
+      "seo": {
+        "title": {
+          "el": "Αυτόματη εναλλαγή φωτογραφιών",
+          "en": "Gallery autoplay"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τις συλλογές που αλλάζουν φωτογραφία μόνες τους.",
+          "en": "A test page holding the galleries that change photo by themselves."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "photo-gallery",
+          "props": {
+            "title": {
+              "el": "Προβολή διαφανειών",
+              "en": "Slideshow"
+            },
+            "layout": "slideshow",
+            "autoplay": true,
+            "photos": [
+              {
+                "photo": "content/media/gallery/placeholder-1.svg",
+                "alt": {
+                  "el": "Η είσοδος του ιατρείου",
+                  "en": "The entrance of the practice"
+                },
+                "caption": {
+                  "el": "Άνετη πρόσβαση για όλους",
+                  "en": "Easy access for everyone"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-2.svg",
+                "alt": {
+                  "el": "Η γραμματεία στην υποδοχή",
+                  "en": "The reception desk"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-3.svg",
+                "alt": {
+                  "el": "Ο χώρος αναμονής με καθίσματα",
+                  "en": "The waiting room with seating"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-4.svg",
+                "alt": {
+                  "el": "Το γραφείο του ιατρού",
+                  "en": "The doctor's consulting room"
+                },
+                "caption": {
+                  "el": "Ένα ήσυχο, ιδιωτικό περιβάλλον",
+                  "en": "A quiet, private setting"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-5.svg",
+                "alt": {
+                  "el": "Το εξεταστήριο",
+                  "en": "The examination room"
+                },
+                "caption": null
+              }
+            ],
+            "lightbox": true
+          }
+        },
+        {
+          "type": "photo-gallery",
+          "props": {
+            "title": {
+              "el": "Μικρογραφίες",
+              "en": "Thumbnails"
+            },
+            "layout": "stage",
+            "autoplay": true,
+            "photos": [
+              {
+                "photo": "content/media/gallery/placeholder-1.svg",
+                "alt": {
+                  "el": "Η είσοδος του ιατρείου",
+                  "en": "The entrance of the practice"
+                },
+                "caption": {
+                  "el": "Άνετη πρόσβαση για όλους",
+                  "en": "Easy access for everyone"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-2.svg",
+                "alt": {
+                  "el": "Η γραμματεία στην υποδοχή",
+                  "en": "The reception desk"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-3.svg",
+                "alt": {
+                  "el": "Ο χώρος αναμονής με καθίσματα",
+                  "en": "The waiting room with seating"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-4.svg",
+                "alt": {
+                  "el": "Το γραφείο του ιατρού",
+                  "en": "The doctor's consulting room"
+                },
+                "caption": {
+                  "el": "Ένα ήσυχο, ιδιωτικό περιβάλλον",
+                  "en": "A quiet, private setting"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-5.svg",
+                "alt": {
+                  "el": "Το εξεταστήριο",
+                  "en": "The examination room"
+                },
+                "caption": null
+              }
+            ]
+          }
+        },
+        {
+          "type": "photo-gallery",
+          "props": {
+            "title": {
+              "el": "Κυλιόμενη προβολή",
+              "en": "Carousel"
+            },
+            "layout": "carousel",
+            "autoplay": true,
+            "photos": [
+              {
+                "photo": "content/media/gallery/placeholder-1.svg",
+                "alt": {
+                  "el": "Η είσοδος του ιατρείου",
+                  "en": "The entrance of the practice"
+                },
+                "caption": {
+                  "el": "Άνετη πρόσβαση για όλους",
+                  "en": "Easy access for everyone"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-2.svg",
+                "alt": {
+                  "el": "Η γραμματεία στην υποδοχή",
+                  "en": "The reception desk"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-3.svg",
+                "alt": {
+                  "el": "Ο χώρος αναμονής με καθίσματα",
+                  "en": "The waiting room with seating"
+                },
+                "caption": null
+              },
+              {
+                "photo": "content/media/gallery/placeholder-4.svg",
+                "alt": {
+                  "el": "Το γραφείο του ιατρού",
+                  "en": "The doctor's consulting room"
+                },
+                "caption": {
+                  "el": "Ένα ήσυχο, ιδιωτικό περιβάλλον",
+                  "en": "A quiet, private setting"
+                }
+              },
+              {
+                "photo": "content/media/gallery/placeholder-5.svg",
+                "alt": {
+                  "el": "Το εξεταστήριο",
+                  "en": "The examination room"
+                },
+                "caption": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "media-lists",
+      "seo": {
+        "title": {
+          "el": "Λίστες πολυμέσων για έλεγχο",
+          "en": "Media lists under test"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τις ενότητες video-list, episode-list και audiobook.",
+          "en": "A test page holding the video-list, episode-list and audiobook sections."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "video-list",
+          "props": {
+            "kicker": {
+              "el": "Πολυμέσα",
+              "en": "Media"
+            },
+            "title": {
+              "el": "Βίντεο",
+              "en": "Videos"
+            },
+            "intro": {
+              "el": "Δύο βίντεο για δοκιμή.",
+              "en": "Two videos for testing."
+            },
+            "channelLabel": {
+              "el": "Το κανάλι μας",
+              "en": "Our channel"
+            },
+            "channelHref": "https://www.youtube.com/@example",
+            "videos": [
+              {
+                "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+                "title": {
+                  "el": "Πρώτο βίντεο",
+                  "en": "First video"
+                },
+                "description": {
+                  "el": "Μια σύντομη περιγραφή.",
+                  "en": "A short description."
+                },
+                "poster": "content/media/portrait.png"
+              },
+              {
+                "url": "https://youtu.be/aqz-KE-bpKQ",
+                "title": {
+                  "el": "Δεύτερο βίντεο",
+                  "en": "Second video"
+                },
+                "description": {
+                  "el": "",
+                  "en": ""
+                },
+                "poster": null
+              },
+              {
+                "url": "https://vimeo.com/123456789",
+                "title": {
+                  "el": "Δεν είναι YouTube",
+                  "en": "Not YouTube"
+                },
+                "description": {
+                  "el": "",
+                  "en": ""
+                },
+                "poster": null
+              }
+            ]
+          }
+        },
+        {
+          "type": "episode-list",
+          "props": {
+            "tone": "surface",
+            "title": {
+              "el": "Podcast",
+              "en": "Podcast"
+            },
+            "shows": [
+              {
+                "label": "Spotify",
+                "href": "https://example.org/show"
+              },
+              {
+                "label": "Χωρίς σύνδεσμο",
+                "href": ""
+              }
+            ],
+            "episodes": [
+              {
+                "title": {
+                  "el": "Πρώτο επεισόδιο",
+                  "en": "First episode"
+                },
+                "description": {
+                  "el": "Η περιγραφή του επεισοδίου.",
+                  "en": "The episode's description."
+                },
+                "date": "2026-03-14",
+                "href": "https://example.org/episode-1"
+              },
+              {
+                "title": {
+                  "el": "Δεύτερο επεισόδιο",
+                  "en": "Second episode"
+                },
+                "description": {
+                  "el": "",
+                  "en": ""
+                },
+                "date": "2026-04",
+                "href": "/el/contact"
+              },
+              {
+                "title": {
+                  "el": "Χωρίς σύνδεσμο",
+                  "en": "No link"
+                },
+                "description": {
+                  "el": "",
+                  "en": ""
+                },
+                "date": "",
+                "href": ""
+              }
+            ]
+          }
+        },
+        {
+          "type": "audiobook",
+          "props": {
+            "kicker": {
+              "el": "Ακούστε",
+              "en": "Listen"
+            },
+            "title": {
+              "el": "Ηχητικό βιβλίο",
+              "en": "Audiobook"
+            },
+            "body": {
+              "el": "Λίγα λόγια για το βιβλίο.\n\nΜια δεύτερη παράγραφος.",
+              "en": "A few words about the book.\n\nA second paragraph."
+            },
+            "cover": "content/media/portrait.png",
+            "coverAlt": {
+              "el": "Το εξώφυλλο",
+              "en": "The cover"
+            },
+            "links": [
+              {
+                "label": "Βιβλιοπωλείο",
+                "href": "https://example.org/book"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "social-links",
+      "seo": {
+        "title": {
+          "el": "Κοινωνικά δίκτυα για έλεγχο",
+          "en": "Social links under test"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με την ενότητα social-links.",
+          "en": "A test page holding the social-links section."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "social-links",
+          "props": {
+            "kicker": {
+              "el": "Κοινωνικά δίκτυα",
+              "en": "Social media"
+            },
+            "title": {
+              "el": "Ακολουθήστε μας",
+              "en": "Follow us"
+            },
+            "intro": {
+              "el": "Τα προφίλ μας και δύο ακόμη σύνδεσμοι.",
+              "en": "Our profiles and two more links."
+            },
+            "tone": "surface",
+            "links": [
+              {
+                "label": "Η ομάδα μας",
+                "url": "https://www.facebook.com/groups/example"
+              },
+              {
+                "label": "",
+                "url": "https://www.example.org/news"
+              },
+              {
+                "label": "Δεν είναι ιστοσελίδα",
+                "url": "mailto:info@example.org"
+              },
+              {
+                "label": "Το ίδιο προφίλ",
+                "url": "https://www.instagram.com/example_clinic"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "audio-players",
+      "seo": {
+        "title": {
+          "el": "Αναπαραγωγή ήχου για έλεγχο",
+          "en": "Audio players under test"
+        },
+        "description": {
+          "el": "Σελίδα δοκιμής με τα επεισόδια και το ηχητικό βιβλίο που παίζουν στη σελίδα.",
+          "en": "A test page holding the podcast and the audiobook playing on the page."
+        }
+      },
+      "nav": null,
+      "sections": [
+        {
+          "type": "episode-list",
+          "props": {
+            "title": {
+              "el": "Podcast",
+              "en": "Podcast"
+            },
+            "playInPage": true,
+            "shows": [],
+            "episodes": [
+              {
+                "title": {
+                  "el": "Πρώτο επεισόδιο",
+                  "en": "First episode"
+                },
+                "description": {
+                  "el": "Στο Spotify.",
+                  "en": "On Spotify."
+                },
+                "date": "2026-03",
+                "href": "https://open.spotify.com/episode/4rOoJ6Egrf8K2IrywzwOMk"
+              },
+              {
+                "title": {
+                  "el": "Δεύτερο επεισόδιο",
+                  "en": "Second episode"
+                },
+                "description": {
+                  "el": "",
+                  "en": ""
+                },
+                "date": "",
+                "href": "https://example.org/episode-2"
+              },
+              {
+                "title": {
+                  "el": "",
+                  "en": ""
+                },
+                "description": {
+                  "el": "",
+                  "en": ""
+                },
+                "date": "",
+                "href": "https://podcasts.apple.com/gr/podcast/to-podcast/id1234567890?i=1000123456789"
+              }
+            ]
+          }
+        },
+        {
+          "type": "audiobook",
+          "props": {
+            "title": {
+              "el": "Ηχητικό βιβλίο",
+              "en": "Audiobook"
+            },
+            "playInPage": true,
+            "body": {
+              "el": "Ακούστε το βιβλίο εδώ.",
+              "en": "Listen to the book here."
+            },
+            "cover": null,
+            "coverAlt": {
+              "el": "",
+              "en": ""
+            },
+            "links": [
+              {
+                "label": "SoundCloud",
+                "href": "https://soundcloud.com/iatreio-test/episode-1"
+              },
+              {
+                "label": "Βιβλιοπωλείο",
+                "href": "https://example.org/book"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "id": "contact",
+      "name": {
+        "el": "Φόρμα επικοινωνίας",
+        "en": "Contact form"
+      },
+      "fields": [
+        {
+          "id": "name",
+          "type": "text",
+          "label": {
+            "el": "Ονοματεπώνυμο",
+            "en": "Full name"
+          },
+          "required": true
+        },
+        {
+          "id": "email",
+          "type": "email",
+          "label": {
+            "el": "Email",
+            "en": "Email"
+          },
+          "required": true
+        },
+        {
+          "id": "phone",
+          "type": "phone",
+          "label": {
+            "el": "Τηλέφωνο (προαιρετικό)",
+            "en": "Phone (optional)"
+          },
+          "required": false
+        },
+        {
+          "id": "message",
+          "type": "message",
+          "label": {
+            "el": "Μήνυμα",
+            "en": "Message"
+          },
+          "required": true,
+          "placeholder": {
+            "el": "Για ραντεβού ή γενικές ερωτήσεις. Παρακαλούμε μην περιγράφετε ιατρικά συμπτώματα εδώ.",
+            "en": "For appointments or general questions. Please do not describe medical symptoms here."
+          }
+        },
+        {
+          "id": "consent",
+          "type": "checkbox",
+          "label": {
+            "el": "Συναινώ στην επεξεργασία των στοιχείων μου για να απαντηθεί το μήνυμά μου.",
+            "en": "I consent to my details being processed to answer my message."
+          },
+          "required": true
+        }
+      ],
+      "submitLabel": {
+        "el": "Αποστολή",
+        "en": "Send"
+      },
+      "successMessage": {
+        "el": "Το μήνυμά σας εστάλη. Θα απαντήσουμε το συντομότερο.",
+        "en": "Your message was sent. We will reply as soon as possible."
+      }
+    }
+  ],
+  "blocks": {
+    "visit-note": {
+      "type": "prose",
+      "props": {
+        "heading": {
+          "el": "Πριν από την επίσκεψη",
+          "en": "Before your visit"
+        },
+        "body": {
+          "el": "Φέρτε μαζί σας τις πρόσφατες εξετάσεις σας.\n\nΑν χρειαστεί να αλλάξετε την ώρα, ενημερώστε μας μία ημέρα νωρίτερα.",
+          "en": "Please bring your recent test results.\n\nIf you need to change the time, let us know a day in advance."
+        }
+      }
+    },
+    "parts-card": {
+      "type": "parts",
+      "props": {
+        "partsVersion": 1,
+        "root": {
+          "id": "card",
+          "kind": "box",
+          "style": {
+            "padding": "m",
+            "border": "line",
+            "radius": "m",
+            "background": "surface",
+            "hover": "glow"
+          },
+          "children": [
+            {
+              "id": "icon",
+              "kind": "icon",
+              "props": {
+                "icon": "lucide:stethoscope"
+              },
+              "style": {
+                "textColor": "accent"
+              }
+            },
+            {
+              "id": "name",
+              "kind": "text",
+              "props": {
+                "role": "subtitle",
+                "text": {
+                  "el": "Κάρτα στοιχείου",
+                  "en": "Component card"
+                }
+              }
+            },
+            {
+              "id": "body",
+              "kind": "text",
+              "props": {
+                "text": {
+                  "el": "Το κείμενο της αποθηκευμένης κάρτας.",
+                  "en": "The saved card's text."
+                }
+              }
+            }
+          ]
+        }
+      },
+      "hidden": false
+    }
+  }
+}

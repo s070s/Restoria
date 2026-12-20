@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Νικηφόρος Ρούσσος",
+      "en": "Dr. Nikiforos Roussos"
+    },
+    "doctor.specialty": "Ωτορινολαρυγγολόγος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0112",
+      "en": "Reg. No. 0112"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Θεσσαλονίκης",
+      "en": "Medical Association of Thessaloniki"
+    },
+    "doctor.bio": {
+      "el": "Ο Δρ. Νικηφόρος Ρούσσος είναι ωτορινολαρυγγολόγος στη Θεσσαλονίκη, με πάνω από 13 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με τις παθήσεις των ρινικών κόλπων και την ακοή.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο του, στη διεύθυνση Μητροπόλεως 44.",
+      "en": "Dr. Nikiforos Roussos is an ENT specialist in Thessaloniki with more than 13 years of experience. He focuses on sinus conditions and hearing.\n\nHe sees patients by appointment at his office, 44 Mitropoleos Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓαλλικά",
+    "practice.name": {
+      "el": "Ωτορινολαρυγγολογικό Ιατρείο Ρούσσου",
+      "en": "Roussos ENT Office"
+    },
+    "practice.brandLine": {
+      "el": "Ακοή, μύτη και λαιμός",
+      "en": "Ears, nose and throat"
+    },
+    "practice.wordmark": {
+      "el": "Ρούσσος",
+      "en": "Roussos"
+    },
+    "practice.blurb": {
+      "el": "Ωτορινολαρυγγολογικό Ιατρείο στη Θεσσαλονίκη.",
+      "en": "ENT Office in Thessaloniki."
+    },
+    "contact.phone": "2310 555 112",
+    "contact.mobile": "6944 555 112",
+    "contact.whatsapp": "Όχι",
+    "contact.viber": "Όχι",
+    "contact.email": "roussos@example.com",
+    "contact.street": {
+      "el": "Μητροπόλεως 44",
+      "en": "44 Mitropoleos Street"
+    },
+    "contact.zip": "551 33",
+    "contact.area": {
+      "el": "Καλαμαριά",
+      "en": "Kalamaria"
+    },
+    "contact.city": {
+      "el": "Θεσσαλονίκη",
+      "en": "Thessaloniki"
+    },
+    "contact.lat": "40.6320",
+    "contact.lng": "22.9460",
+    "hours.monday": "08:30-13:30",
+    "hours.tuesday": "08:30-13:30, 17:00-20:00",
+    "hours.wednesday": "08:30-13:30",
+    "hours.thursday": "08:30-13:30, 17:00-20:00",
+    "hours.friday": "08:30-13:30",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "ΩΡΛ εξέταση",
+      "en": "ENT examination"
+    },
+    "services.1.description": {
+      "el": "Εξέταση αυτιών, μύτης και λαιμού.",
+      "en": "An examination of the ears, nose and throat."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Ακοόγραμμα",
+      "en": "Audiogram"
+    },
+    "services.2.description": {
+      "el": "Έλεγχος της ακοής με ακοόγραμμα.",
+      "en": "A hearing test with an audiogram."
+    },
+    "services.2.duration": "20 λεπτά",
+    "services.3.name": {
+      "el": "Ενδοσκόπηση ρινός",
+      "en": "Nasal endoscopy"
+    },
+    "services.3.description": {
+      "el": "Ανώδυνη εξέταση με εύκαμπτη κάμερα.",
+      "en": "A painless examination with a flexible camera."
+    },
+    "services.3.duration": "20 λεπτά",
+    "about.education.1.years": "2005-2011",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης",
+      "en": "Aristotle University of Thessaloniki"
+    },
+    "about.education.2.years": "2011-2016",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Ωτορινολαρυγγολογίας",
+      "en": "ENT residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Θεσσαλονίκης",
+      "en": "Thessaloniki General Hospital"
+    },
+    "about.experience.1.years": "2016-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Θεσσαλονίκη",
+      "en": "Thessaloniki"
+    },
+    "about.expertise.1": {
+      "el": "Ρινικοί κόλποι",
+      "en": "Sinuses"
+    },
+    "about.expertise.2": {
+      "el": "Ακοή",
+      "en": "Hearing"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2310 555 112 ή στείλτε e-mail στο roussos@example.com.",
+      "en": "Call 2310 555 112 or send an e-mail to roussos@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "roussos@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Νικηφόρος Ρούσσος – Ωτορινολαρυγγολόγος",
+      "en": "Dr. Nikiforos Roussos – ENT specialist"
+    },
+    "seo.home.title": {
+      "el": "Ωτορινολαρυγγολόγος στη Θεσσαλονίκη | Δρ. Νικηφόρος Ρούσσος",
+      "en": "ENT specialist in Thessaloniki | Dr. Nikiforos Roussos"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με ωτορινολαρυγγολόγος στη Θεσσαλονίκη. Ωτορινολαρυγγολογικό Ιατρείο Ρούσσου.",
+      "en": "Book an appointment with an ENT specialist in Thessaloniki. Roussos ENT Office."
+    }
+  },
+  "design": {
+    "seed": "1112"
+  }
+}

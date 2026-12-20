@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Αλκιβιάδης Μπαρδής",
+      "en": "Dr. Alkiviadis Bardis"
+    },
+    "doctor.specialty": "Ουρολόγος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0110",
+      "en": "Reg. No. 0110"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Μαγνησίας",
+      "en": "Medical Association of Magnesia"
+    },
+    "doctor.bio": {
+      "el": "Ο Δρ. Αλκιβιάδης Μπαρδής είναι ουρολόγος στον Βόλο, με πάνω από 20 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με τις παθήσεις του προστάτη και τις λιθιάσεις.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο του, στη διεύθυνση Δημητριάδος 78.",
+      "en": "Dr. Alkiviadis Bardis is a urologist in Volos with more than 20 years of experience. He focuses on prostate conditions and stones.\n\nHe sees patients by appointment at his office, 78 Dimitriados Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά",
+    "practice.name": {
+      "el": "Ουρολογικό Ιατρείο Μπαρδή",
+      "en": "Bardis Urology Office"
+    },
+    "practice.brandLine": {
+      "el": "Ουρολογική φροντίδα",
+      "en": "Urological care"
+    },
+    "practice.wordmark": {
+      "el": "Μπαρδής",
+      "en": "Bardis"
+    },
+    "practice.blurb": {
+      "el": "Ουρολογικό Ιατρείο στον Βόλο.",
+      "en": "Urology Office in Volos."
+    },
+    "contact.phone": "2421 555 110",
+    "contact.mobile": "6944 555 110",
+    "contact.whatsapp": "Όχι",
+    "contact.viber": "Ναι",
+    "contact.email": "bardis@example.com",
+    "contact.street": {
+      "el": "Δημητριάδος 78",
+      "en": "78 Dimitriados Street"
+    },
+    "contact.zip": "383 33",
+    "contact.area": {
+      "el": "Κέντρο",
+      "en": "City centre"
+    },
+    "contact.city": {
+      "el": "Βόλος",
+      "en": "Volos"
+    },
+    "contact.lat": "39.3690",
+    "contact.lng": "22.9440",
+    "hours.monday": "09:00-15:00",
+    "hours.tuesday": "09:00-14:00, 17:00-20:00",
+    "hours.wednesday": "09:00-15:00",
+    "hours.thursday": "09:00-14:00, 17:00-20:00",
+    "hours.friday": "09:00-14:00",
+    "hours.saturday": "10:00-13:00",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Ουρολογική εξέταση",
+      "en": "Urological examination"
+    },
+    "services.1.description": {
+      "el": "Εξέταση και συζήτηση για κάθε ουρολογικό πρόβλημα.",
+      "en": "An examination and a talk about any urological problem."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Υπερηχογράφημα ουροποιητικού",
+      "en": "Urinary tract ultrasound"
+    },
+    "services.2.description": {
+      "el": "Υπερηχογράφημα νεφρών και κύστης.",
+      "en": "An ultrasound of the kidneys and the bladder."
+    },
+    "services.2.duration": "20 λεπτά",
+    "services.3.name": {
+      "el": "Έλεγχος προστάτη",
+      "en": "Prostate check"
+    },
+    "services.3.description": {
+      "el": "Προληπτικός έλεγχος του προστάτη.",
+      "en": "A preventive check of the prostate."
+    },
+    "services.3.duration": "30 λεπτά",
+    "about.education.1.years": "1998-2004",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Πανεπιστήμιο Θεσσαλίας",
+      "en": "University of Thessaly"
+    },
+    "about.education.2.years": "2004-2009",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Ουρολογίας",
+      "en": "Urology residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Βόλου",
+      "en": "Volos General Hospital"
+    },
+    "about.experience.1.years": "2009-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Βόλος",
+      "en": "Volos"
+    },
+    "about.expertise.1": {
+      "el": "Παθήσεις προστάτη",
+      "en": "Prostate conditions"
+    },
+    "about.expertise.2": {
+      "el": "Λιθίαση",
+      "en": "Stones"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2421 555 110 ή στείλτε e-mail στο bardis@example.com.",
+      "en": "Call 2421 555 110 or send an e-mail to bardis@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "bardis@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Αλκιβιάδης Μπαρδής – Ουρολόγος",
+      "en": "Dr. Alkiviadis Bardis – urologist"
+    },
+    "seo.home.title": {
+      "el": "Ουρολόγος στον Βόλο | Δρ. Αλκιβιάδης Μπαρδής",
+      "en": "urologist in Volos | Dr. Alkiviadis Bardis"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με ουρολόγος στον Βόλο. Ουρολογικό Ιατρείο Μπαρδή.",
+      "en": "Book an appointment with a urologist in Volos. Bardis Urology Office."
+    }
+  },
+  "design": {
+    "seed": "1110"
+  }
+}

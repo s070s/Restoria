@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Αθηνά Μπεκιάρη",
+      "en": "Dr. Athina Bekiari"
+    },
+    "doctor.specialty": "Γυναικολόγος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0105",
+      "en": "Reg. No. 0105"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Αθηνών",
+      "en": "Medical Association of Athens"
+    },
+    "doctor.bio": {
+      "el": "Η Δρ. Αθηνά Μπεκιάρη είναι γυναικολόγος στην Αθήνα, με πάνω από 19 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με την πρόληψη και την παρακολούθηση της εγκυμοσύνης.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο της, στη διεύθυνση Κηφισίας 87.",
+      "en": "Dr. Athina Bekiari is a gynaecologist in Athens with more than 19 years of experience. She focuses on prevention and the follow-up of pregnancy.\n\nShe sees patients by appointment at her office, 87 Kifisias Avenue."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓερμανικά",
+    "practice.name": {
+      "el": "Γυναικολογικό Ιατρείο Μπεκιάρη",
+      "en": "Bekiari Gynaecology Office"
+    },
+    "practice.brandLine": {
+      "el": "Φροντίδα για κάθε ηλικία",
+      "en": "Care for every age"
+    },
+    "practice.wordmark": {
+      "el": "Μπεκιάρη",
+      "en": "Bekiari"
+    },
+    "practice.blurb": {
+      "el": "Γυναικολογικό Ιατρείο στην Αθήνα.",
+      "en": "Gynaecology Office in Athens."
+    },
+    "contact.phone": "210 555 0105",
+    "contact.mobile": "6944 555 105",
+    "contact.whatsapp": "Ναι",
+    "contact.viber": "Όχι",
+    "contact.email": "bekiari@example.com",
+    "contact.street": {
+      "el": "Κηφισίας 87",
+      "en": "87 Kifisias Avenue"
+    },
+    "contact.zip": "106 74",
+    "contact.area": {
+      "el": "Κολωνάκι",
+      "en": "Kolonaki"
+    },
+    "contact.city": {
+      "el": "Αθήνα",
+      "en": "Athens"
+    },
+    "contact.lat": "37.9880",
+    "contact.lng": "23.7300",
+    "hours.monday": "10:00-14:00, 17:00-21:00",
+    "hours.tuesday": "10:00-14:00, 17:00-21:00",
+    "hours.wednesday": "10:00-14:00",
+    "hours.thursday": "10:00-14:00, 17:00-21:00",
+    "hours.friday": "10:00-14:00, 17:00-21:00",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Γυναικολογική εξέταση",
+      "en": "Gynaecological examination"
+    },
+    "services.1.description": {
+      "el": "Τακτικός έλεγχος με υπερηχογράφημα.",
+      "en": "A regular check with an ultrasound."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Τεστ Παπανικολάου",
+      "en": "Pap test"
+    },
+    "services.2.description": {
+      "el": "Προληπτικός έλεγχος για τον τράχηλο της μήτρας.",
+      "en": "A preventive screening of the cervix."
+    },
+    "services.2.duration": "20 λεπτά",
+    "services.3.name": {
+      "el": "Παρακολούθηση εγκυμοσύνης",
+      "en": "Pregnancy follow-up"
+    },
+    "services.3.description": {
+      "el": "Εξετάσεις και υπερηχογραφήματα σε όλη την κύηση.",
+      "en": "Tests and ultrasounds throughout the pregnancy."
+    },
+    "services.3.duration": "40 λεπτά",
+    "about.education.1.years": "1999-2005",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών",
+      "en": "National and Kapodistrian University of Athens"
+    },
+    "about.education.2.years": "2005-2010",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Γυναικολογίας και Μαιευτικής",
+      "en": "Obstetrics and gynaecology residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Αθηνών",
+      "en": "Athens General Hospital"
+    },
+    "about.experience.1.years": "2010-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Αθήνα",
+      "en": "Athens"
+    },
+    "about.expertise.1": {
+      "el": "Παρακολούθηση εγκυμοσύνης",
+      "en": "Pregnancy follow-up"
+    },
+    "about.expertise.2": {
+      "el": "Προληπτικός έλεγχος",
+      "en": "Preventive screening"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 210 555 0105 ή στείλτε e-mail στο bekiari@example.com.",
+      "en": "Call 210 555 0105 or send an e-mail to bekiari@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "bekiari@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Αθηνά Μπεκιάρη – Γυναικολόγος",
+      "en": "Dr. Athina Bekiari – gynaecologist"
+    },
+    "seo.home.title": {
+      "el": "Γυναικολόγος στην Αθήνα | Δρ. Αθηνά Μπεκιάρη",
+      "en": "gynaecologist in Athens | Dr. Athina Bekiari"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με γυναικολόγος στην Αθήνα. Γυναικολογικό Ιατρείο Μπεκιάρη.",
+      "en": "Book an appointment with a gynaecologist in Athens. Bekiari Gynaecology Office."
+    }
+  },
+  "design": {
+    "seed": "1105"
+  }
+}

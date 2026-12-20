@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <title>Placeholder portrait</title>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f6f9"/>
+      <stop offset="1" stop-color="#dfe7ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#backdrop)"/>
+  <circle cx="600" cy="470" r="190" fill="#b7c3cf"/>
+  <path d="M220 1200c0-250 170-420 380-420s380 170 380 420z" fill="#b7c3cf"/>
+</svg>

@@ -1,0 +1,126 @@
+// Cloudflare Workers static-assets config (plan 14 task 8) for the dr-deigmatias
+// INSTANCE. Everything here started as the engine's reference copy; the four
+// per-site values below (`name`, the DRAFT_KV `id`, `CF_ACCESS_AUD`,
+// `GITHUB_REPO`) are this site's own, so never overwrite this file with the
+// engine's when pulling engine updates — merge new blocks in by hand.
+// `main` points at a real Worker script (plan 23 §3.6 task 2), invoked only
+// for /api/* and for the self-hosted video under /images/video/ and /media/video/
+// (run_worker_first below). The older Pages-style functions/api/*.ts
+// convention this replaced was deleted (plan 23 §9/§10) once nothing called it
+// anymore. src/worker/index.ts implements two routes: POST /api/forms/:formId
+// (parse -> Turnstile -> resolve -> validate -> upload cap -> compose+send
+// email, plan 23 §3.2-§3.5 — real forms DO send, once a real destination
+// address, Turnstile secret and verified sending domain are provisioned,
+// h23-09, still not done) and POST /api/newsletter (Brevo double opt-in,
+// plan 23 §9 — needs a real BREVO_API_KEY secret plus content.json's
+// integrations.brevo config; this repo's own deploy has none of this
+// provisioned yet).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Worker name `dr-deigmatias`: this repo IS Git-connected to that Worker
+  // (https://dr-deigmatias.gsotiro.workers.dev), so every push to `main` builds
+  // and deploys — treat a push to `main` as a production deploy.
+  "name": "dr-deigmatias",
+  "compatibility_date": "2026-07-31",
+  "main": "src/worker/index.ts",
+  // "404-page": an unmatched path serves Next's out/404.html with a real 404
+  // status, instead of the bare default. That is also what makes
+  // scripts/prune-disabled-pages.mjs work — a page disabled in content.json
+  // has its files removed after the build, and this turns the resulting miss
+  // into a 404 rather than a soft-404 the search engines would index.
+  //
+  // run_worker_first as an array (selective routing, not the boolean
+  // "always run the Worker" form) needs no specific minimum
+  // compatibility_date — re-verified 2026-09-06 against
+  // developers.cloudflare.com/workers/static-assets/binding/#run_worker_first,
+  // which documents it as current, standard behavior with no version/date
+  // caveat; it's gated by Wrangler CLI version (this repo's installed
+  // wrangler@4.125.0 supports it), not by compatibility_date.
+  //
+  // "/images/video/*" (plan 33) is the self-hosted video. Workers Static
+  // Assets never answers a Range request with 206, and Safari and every iPhone
+  // refuse a video without it, so this prefix — and only this prefix — goes
+  // through the Worker, which answers byte ranges (src/worker/video.ts,
+  // src/lib/http-range.ts). src/worker/video.test.ts reads this array and
+  // fails when VIDEO_PREFIX is not listed. A static asset above 25 MiB is
+  // refused at upload, so each rendition must stay below it (npm test checks).
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/images/video/*", "/media/video/*"]
+  },
+  // src/worker/email.ts's sendFormEmail() does call .send() now (plan 23 §3.4/
+  // §4 Task 7) — this destination address is still a local-dev placeholder,
+  // though: provisioning (plan 06/27, see h23-09) sets the real per-site
+  // verified address against a live Cloudflare account.
+  // `destination_address` (singular), not `allowed_destination_addresses`
+  // (plan 23 §7: the plural form loses the 25 MiB attachment cap). No minimum
+  // compatibility_date is documented for this binding (re-verified 2026-09-06
+  // against developers.cloudflare.com/email-service/configuration/send-bindings/),
+  // so the date above is untouched.
+  "send_email": [
+    { "name": "FORM_EMAIL", "destination_address": "info@example-client-domain.gr" }
+  ],
+  // `/api/draft` (plan 15 task 3 / p15-04) — draft + edit-lock storage,
+  // never a database, never read by the public site. This is THIS site's own
+  // namespace (title `dr-deigmatias`, created by h21-20 on the gsotiro
+  // account) — never another site's id, because two Workers on one namespace
+  // share one draft and one edit lock. The binding name is what the code
+  // reads (`env.DRAFT_KV`, src/worker/draft.ts): wrangler's own
+  // derived-from-title default would leave that binding unset.
+  "kv_namespaces": [
+    { "binding": "DRAFT_KV", "id": "1eeadd823075434e843af46cc298ffea" }
+  ],
+  // Per-IP throttle on the two public, unauthenticated POST routes,
+  // `/api/forms/:formId` and `/api/newsletter` (src/worker/rate-limit.ts, p31-06):
+  // 20 requests per 60 s per client IP, counted separately for each route. It is
+  // Workers' own rate-limit binding — free, and the only throttle available on a
+  // workers.dev host (no zone, so no WAF rate-limiting rules). `period` can only
+  // be 10 or 60. `namespace_id` is a string holding any positive integer, unique
+  // within the Cloudflare account; Workers on one account that use the same id
+  // share counters, which is harmless here. The counters are per Cloudflare
+  // location and eventually consistent (Cloudflare: "not an accurate accounting
+  // system") — a brake on one noisy client, not a global quota — and `wrangler
+  // dev` may not enforce them at all. To change the limit edit `limit` and
+  // deploy. Delete this block and both routes run unthrottled.
+  "ratelimits": [
+    { "name": "PUBLIC_RATE_LIMIT", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } }
+  ],
+  // CF_ACCESS_TEAM_DOMAIN/CF_ACCESS_AUD identify the Cloudflare Access
+  // application `/admin` sits behind — configuration, not secrets, so plain
+  // `vars` rather than `wrangler secret put`. CF_ACCESS_AUD below is still the
+  // engine's `REPLACE-AT-PROVISIONING` placeholder ON PURPOSE: this site is a
+  // PUBLIC PRE-SALE DEMO with no editor login, and no Access application of
+  // its own exists yet. A placeholder AUD can never verify, so every
+  // `/api/draft|publish|history` call fails JWT verification and answers 401
+  // (a blank one is refused outright, src/worker/access.ts) — fail closed
+  // either way, never an unverified caller. Sale-time provisioning (h21-03,
+  // h11-05) creates this site's OWN Access application and pastes its AUD
+  // here — never reuse another site's, or that site's editors' tokens would
+  // be accepted here. CF_ACCESS_TEAM_DOMAIN is the Zero Trust team's, the same
+  // for every site on that account, and is left set so /admin can be gated the
+  // moment the AUD arrives.
+  // `POST /api/publish` (plan 15 task 5 / p15-05) and `GET /api/history`
+  // (task 18 / p15-18) share one GitHub App auth (`src/worker/github-app.ts`)
+  // — GITHUB_APP_ID/GITHUB_REPO are configuration (plain vars);
+  // GITHUB_APP_PRIVATE_KEY is a secret and deliberately absent here — set
+  // once via `wrangler secret put GITHUB_APP_PRIVATE_KEY` using the App's
+  // PKCS8-converted private key (see `src/worker/github-app.ts`'s docblock,
+  // or README.md's `GITHUB_APP_PRIVATE_KEY` row, for the PKCS1->PKCS8
+  // conversion command). GITHUB_APP_ID is the real registered App (h15-02,
+  // `restoria-publisher`) — stable across every deploy, since it's one App
+  // installed per client repo. GITHUB_REPO is "owner/repo" for *this*
+  // Worker's own deploy target — the repo a Publish commits to and a
+  // rebuild deploys from; here that is this repo, `s070s/dr-deigmatias`. The
+  // `restoria-publisher` App has to be installed on it (GitHub → Settings →
+  // Applications, "Only select repositories") before a Publish can commit;
+  // until then a Publish answers 502 `app_not_installed`, which is the
+  // pre-sale state (h15-30).
+  "vars": {
+    "CF_ACCESS_TEAM_DOMAIN": "gsotiro.cloudflareaccess.com",
+    "CF_ACCESS_AUD": "REPLACE-AT-PROVISIONING",
+    "GITHUB_APP_ID": "4898962",
+    "GITHUB_REPO": "s070s/dr-deigmatias"
+  }
+}

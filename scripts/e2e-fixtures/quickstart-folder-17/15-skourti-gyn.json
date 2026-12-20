@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Ελπίδα Σκούρτη",
+      "en": "Dr. Elpida Skourti"
+    },
+    "doctor.specialty": "Γυναικολόγος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0115",
+      "en": "Reg. No. 0115"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Λάρισας",
+      "en": "Medical Association of Larisa"
+    },
+    "doctor.bio": {
+      "el": "Η Δρ. Ελπίδα Σκούρτη είναι γυναικολόγος στη Λάρισα, με πάνω από 10 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με την πρόληψη και την παρακολούθηση της εγκυμοσύνης.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο της, στη διεύθυνση Κύπρου 33.",
+      "en": "Dr. Elpida Skourti is a gynaecologist in Larisa with more than 10 years of experience. She focuses on prevention and the follow-up of pregnancy.\n\nShe sees patients by appointment at her office, 33 Kyprou Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓαλλικά",
+    "practice.name": {
+      "el": "Γυναικολογικό Ιατρείο Σκούρτη",
+      "en": "Skourti Gynaecology Office"
+    },
+    "practice.brandLine": {
+      "el": "Φροντίδα για κάθε ηλικία",
+      "en": "Care for every age"
+    },
+    "practice.wordmark": {
+      "el": "Σκούρτη",
+      "en": "Skourti"
+    },
+    "practice.blurb": {
+      "el": "Γυναικολογικό Ιατρείο στη Λάρισα.",
+      "en": "Gynaecology Office in Larisa."
+    },
+    "contact.phone": "2410 555 115",
+    "contact.mobile": "6944 555 115",
+    "contact.whatsapp": "Ναι",
+    "contact.viber": "Όχι",
+    "contact.email": "skourti@example.com",
+    "contact.street": {
+      "el": "Κύπρου 33",
+      "en": "33 Kyprou Street"
+    },
+    "contact.zip": "412 22",
+    "contact.area": {
+      "el": "Κέντρο",
+      "en": "City centre"
+    },
+    "contact.city": {
+      "el": "Λάρισα",
+      "en": "Larisa"
+    },
+    "contact.lat": "39.6470",
+    "contact.lng": "22.4230",
+    "hours.monday": "08:30-13:30",
+    "hours.tuesday": "08:30-13:30, 17:00-20:00",
+    "hours.wednesday": "08:30-13:30",
+    "hours.thursday": "08:30-13:30, 17:00-20:00",
+    "hours.friday": "08:30-13:30",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Γυναικολογική εξέταση",
+      "en": "Gynaecological examination"
+    },
+    "services.1.description": {
+      "el": "Τακτικός έλεγχος με υπερηχογράφημα.",
+      "en": "A regular check with an ultrasound."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Τεστ Παπανικολάου",
+      "en": "Pap test"
+    },
+    "services.2.description": {
+      "el": "Προληπτικός έλεγχος για τον τράχηλο της μήτρας.",
+      "en": "A preventive screening of the cervix."
+    },
+    "services.2.duration": "20 λεπτά",
+    "services.3.name": {
+      "el": "Παρακολούθηση εγκυμοσύνης",
+      "en": "Pregnancy follow-up"
+    },
+    "services.3.description": {
+      "el": "Εξετάσεις και υπερηχογραφήματα σε όλη την κύηση.",
+      "en": "Tests and ultrasounds throughout the pregnancy."
+    },
+    "services.3.duration": "40 λεπτά",
+    "about.education.1.years": "2008-2014",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Πανεπιστήμιο Θεσσαλίας",
+      "en": "University of Thessaly"
+    },
+    "about.education.2.years": "2014-2019",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Γυναικολογίας και Μαιευτικής",
+      "en": "Obstetrics and gynaecology residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Λάρισας",
+      "en": "Larisa General Hospital"
+    },
+    "about.experience.1.years": "2019-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Λάρισα",
+      "en": "Larisa"
+    },
+    "about.expertise.1": {
+      "el": "Παρακολούθηση εγκυμοσύνης",
+      "en": "Pregnancy follow-up"
+    },
+    "about.expertise.2": {
+      "el": "Προληπτικός έλεγχος",
+      "en": "Preventive screening"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2410 555 115 ή στείλτε e-mail στο skourti@example.com.",
+      "en": "Call 2410 555 115 or send an e-mail to skourti@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "skourti@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Ελπίδα Σκούρτη – Γυναικολόγος",
+      "en": "Dr. Elpida Skourti – gynaecologist"
+    },
+    "seo.home.title": {
+      "el": "Γυναικολόγος στη Λάρισα | Δρ. Ελπίδα Σκούρτη",
+      "en": "gynaecologist in Larisa | Dr. Elpida Skourti"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με γυναικολόγος στη Λάρισα. Γυναικολογικό Ιατρείο Σκούρτη.",
+      "en": "Book an appointment with a gynaecologist in Larisa. Skourti Gynaecology Office."
+    }
+  },
+  "design": {
+    "seed": "1115"
+  }
+}

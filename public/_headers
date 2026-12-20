@@ -1,0 +1,76 @@
+# Cloudflare static-asset headers (static-export equivalent of the old
+# next.config.ts headers() — see plan 14 task 5). Wrangler uploads this file
+# alongside ./out and applies it to every response; it is never served itself.
+#
+# This file is a TEMPLATE: the build (scripts/emit-headers.mjs, postbuild)
+# writes out/_headers from it and adds `X-Robots-Tag: noindex, nofollow` to
+# the /* rule while identity.noindex is true in content/content.json. Never
+# add an X-Robots-Tag line here — the build drops it; launch is the one
+# switch in content.json (RUNBOOK.md §1).
+#
+# Strict-Transport-Security: browsers then reach this site over HTTPS only,
+# for a year. No includeSubDomains (a client's domain may have other
+# sub-sites, e.g. a webmail, that are not on HTTPS) and no preload (a
+# browser-built list that is slow to leave). Browsers ignore the header on
+# plain HTTP, so the "Always Use HTTPS" switch on the zone does that part
+# (RUNBOOK.md §1). *.workers.dev is HTTPS-only already (.dev is preloaded).
+#
+# The CSP below is object-src / base-uri / form-action plus script-src: the
+# directives that shut a class of injection without being able to break the
+# site. script-src allows 'unsafe-inline' (the static export's inline
+# hydration scripts cannot be hashed per page) and only the three outside
+# script hosts the engine loads: Cal.com (cal-booking-slot.tsx), Turnstile
+# (turnstile-widget.tsx) and the Cloudflare beacon (consent.ts). It blocks
+# foreign script files, not inline ones. There is NO default-src / frame-src /
+# connect-src, so the YouTube, Maps and Spotify iframes and every fetch stay
+# unrestricted. A new script host needs its own entry here and in
+# src/worker/headers.test.ts. form-action 'self' is safe because every form
+# posts to a relative /api/ path (src/lib/submit.ts). No frame-ancestors: no
+# page of a client site may be framed, and X-Frame-Options: DENY already says
+# so (client sites ship no editor and so no preview frame, plan 62). Permissions-Policy
+# switches off powerful features nothing here uses, for the page and every
+# embed. This file only reaches static-asset responses; the Worker's own JSON
+# answers set theirs in src/worker/response.ts.
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: object-src 'none'; base-uri 'self'; form-action 'self'; script-src 'self' 'unsafe-inline' https://app.cal.com https://challenges.cloudflare.com https://static.cloudflareinsights.com
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+# Build output only. Next content-hashes every filename under this prefix, so
+# a changed file is a *different* URL and can never be served stale.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Owner-replaceable photos (the gallery, the portraits, the service photos).
+# Deliberately NOT immutable: these filenames are NOT hashed — an owner
+# replaces a photo in place under the same name — so a long pinned TTL would
+# show the old photo for a year.
+#
+#   max-age=3600            one browsing session, and repeat visits within the
+#                           hour, come from disk; this is where the megabytes
+#                           actually cost.
+#   stale-while-revalidate  after that hour the cached copy still paints
+#     =86400                instantly while the browser refetches in the
+#                           background, so a replaced photo is at most one
+#                           page view late and never blocks rendering.
+#
+# Net effect: an owner who swaps a photo sees it the same session, without
+# needing to know what a hard refresh is.
+#
+# /media/* is content/media/'s own served copy (mirrored verbatim by
+# scripts/optimize-media.mjs's prebuild step, p16-01). /media-optimized/* is
+# the same script's generated responsive/webp variants (plan 14 §4a.5): same
+# replaceable-in-place reasoning applies, since neither directory's filenames
+# are hashed either.
+/media/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/media-optimized/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+# HTML is deliberately left on the platform default (revalidate every time).
+# Every content.json edit rewrites these pages, and the whole point of the
+# git-backed model is that a push shows up immediately — caching them would
+# make a content fix look like it did not deploy.

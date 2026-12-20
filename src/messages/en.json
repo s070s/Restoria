@@ -1,0 +1,367 @@
+{
+  "common": {
+    "callUs": "Call us",
+    "learnMore": "Learn more",
+    "openNow": "Open now",
+    "closedNow": "Closed now",
+    "today": "Today",
+    "closed": "Closed",
+    "opensInNewTab": "(opens in a new tab)",
+    "needsViber": "(needs the Viber app)",
+    "sampleContent": "Sample content",
+    "close": "Close",
+    "closeAnnouncement": "Close announcement",
+    "chatOn": "Chat on {app}",
+    "bookOnDoctorAnytime": "Book on DoctorAnytime"
+  },
+  "consent": {
+    "mapLabel": "Google Map",
+    "mapDescription": "Loading the map sends data (such as your IP address) to Google.",
+    "mapButton": "Load map",
+    "mapOpen": "Open in Google Maps",
+    "videoLabel": "YouTube video",
+    "videoDescription": "Loading the video sends data to YouTube (Google).",
+    "videoButton": "Load video",
+    "bookingLabel": "Cal.com booking calendar",
+    "bookingDescription": "Opening the calendar sends data (such as your IP address) to Cal.com.",
+    "bookingButton": "Open the booking calendar",
+    "newsletterNotice": "By clicking “Subscribe” you ask to receive news and informative updates by email. Your subscription is complete once you confirm it from the email we send you. You can unsubscribe with one click, any time. How we use your address:",
+    "privacyLink": "Privacy Policy"
+  },
+  "cookieBanner": {
+    "label": "Cookies",
+    "message": "We use cookies to understand site traffic. Optional cookies are switched on only if you accept them.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "policyLink": "Cookie Policy"
+  },
+  "cookieSettings": {
+    "link": "Cookie Settings"
+  },
+  "nav": {
+    "home": "Home",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close menu",
+    "mobileNav": "Site navigation",
+    "mainNav": "Main navigation",
+    "language": "Language",
+    "submenu": "More pages: {label}",
+    "more": "More",
+    "moreShort": "More"
+  },
+  "home": {
+    "reviews": {
+      "kicker": "Reviews",
+      "title": "What our patients say",
+      "carouselLabel": "Reviews",
+      "previous": "Previous reviews",
+      "next": "Next reviews",
+      "pause": "Pause automatic rotation",
+      "play": "Start automatic rotation",
+      "goToPage": "Go to page {n}",
+      "showMore": "More",
+      "showLess": "Less",
+      "quoteOpen": "“",
+      "quoteClose": "”",
+      "moreReviews": "More reviews",
+      "starsOutOf": "{value} out of {max}",
+      "ratingLabel": "{value} out of {max}, {count, plural, one {# review} other {# reviews}}",
+      "sourceLink": "{source}, review by {author}",
+      "sourceProfile": "{source}: all reviews",
+      "headline": "{count, plural, one {# review} other {# reviews}}, {average, plural, one {{stars} star} other {{stars} stars}}"
+    }
+  },
+  "introVideo": {
+    "kicker": "Meet the doctor",
+    "title": "An introduction",
+    "play": "Play video",
+    "videoLabel": "Introductory video: {name}"
+  },
+  "presence": {
+    "title": "Find us on",
+    "google": "Google",
+    "googleMaps": "Google Maps",
+    "doctoranytime": "DoctorAnytime",
+    "xrysosOdigos": "Χρυσός Οδηγός",
+    "vrisko": "Vrisko"
+  },
+  "services": {
+    "kicker": "Services",
+    "title": "What we offer",
+    "duration": "{minutes} min",
+    "breadcrumbLabel": "Breadcrumb",
+    "otherTitle": "Other services",
+    "bookTitle": "Book your appointment",
+    "fullPage": "Learn more",
+    "fullPageLabel": "Learn more: {name}"
+  },
+  "credentials": {
+    "kicker": "Credentials",
+    "title": "Education & experience"
+  },
+  "insurance": {
+    "kicker": "Insurance",
+    "title": "Accepted insurers / funds",
+    "feesTitle": "Fees",
+    "service": "Service",
+    "price": "Price"
+  },
+  "expertise": {
+    "kicker": "Expertise",
+    "title": "Relevant experience"
+  },
+  "cv": {
+    "kicker": "CV",
+    "title": "CV & career",
+    "showAll": "Show all ({count})"
+  },
+  "photoGallery": {
+    "kicker": "Photos",
+    "title": "Photo gallery"
+  },
+  "easyUse": {
+    "show": "Show",
+    "hide": "Hide",
+    "openAll": "Open all",
+    "closeAll": "Close all",
+    "pause": "Pause",
+    "play": "Play"
+  },
+  "richText": {
+    "note": "Information:"
+  },
+  "skipLinks": {
+    "toContact": "Skip to contact"
+  },
+  "faqSection": {
+    "kicker": "Questions",
+    "title": "Frequently asked questions"
+  },
+  "steps": {
+    "kicker": "Step by step",
+    "title": "Your first visit",
+    "bringTitle": "What to bring"
+  },
+  "ctaBand": {
+    "call": "Call us",
+    "book": "Book now",
+    "title": "Get in touch"
+  },
+  "logoStrip": {
+    "kicker": "Affiliations",
+    "title": "Organizations and memberships"
+  },
+  "videoList": {
+    "kicker": "Media",
+    "title": "Videos",
+    "play": "Play video",
+    "loadNote": "Playing the video loads YouTube (Google).",
+    "videoName": "YouTube video",
+    "channel": "Watch on YouTube"
+  },
+  "episodeList": {
+    "kicker": "Podcast",
+    "title": "Episodes",
+    "listen": "Listen",
+    "listenTo": "Listen: {title}"
+  },
+  "audioPlayer": {
+    "play": "Play",
+    "listen": "Listen",
+    "loadNote": "Playing the video loads {provider}.",
+    "open": "Open on {provider}"
+  },
+  "socialLinks": {
+    "kicker": "Social media",
+    "title": "Follow us"
+  },
+  "mobileBar": {
+    "label": "Quick actions",
+    "call": "Call",
+    "book": "Book",
+    "directions": "Map"
+  },
+  "carousel": {
+    "region": "Carousel",
+    "previous": "Previous",
+    "next": "Next",
+    "pause": "Pause automatic rotation",
+    "play": "Start automatic rotation",
+    "goTo": "Go to item {n}",
+    "roleCarousel": "carousel",
+    "roleSlide": "slide"
+  },
+  "galleryViewer": {
+    "label": "Photo viewer",
+    "open": "Enlarge: {label}",
+    "photoOf": "photo {i} of {n}",
+    "close": "Close",
+    "previous": "Previous photo",
+    "next": "Next photo"
+  },
+  "languageNames": {
+    "el": "Greek",
+    "en": "English"
+  },
+  "forms": {
+    "deliveryDisabled": "This form will be enabled soon.",
+    "success": "Your message was sent. We will reply soon.",
+    "error": "Something went wrong. Try again or call us.",
+    "uploadTooLarge": "Files exceed 10 MB.",
+    "submit": "Send",
+    "selectOption": "Select an option",
+    "invalid": "This value is not valid.",
+    "tooLong": "This text is too long: at most {max} characters.",
+    "noScript": "The form does not work while your browser has scripts (JavaScript) turned off. Contact us:"
+  },
+  "formErrors": {
+    "unsupportedFile": "Choose a PDF or Word (.docx) document, or a photo (JPG, PNG, WebP, GIF).",
+    "turnstileFailed": "The security check did not pass. Please try again.",
+    "rateLimited": "Too many tries — please try again in a few minutes.",
+    "validationFailed": "Check the marked fields and try again.",
+    "turnstileSlow": "The security check is slow. Please try again.",
+    "sending": "Sending…",
+    "requiredMarker": "(required)",
+    "contactPhone": "Call us on",
+    "contactEmail": "Email us at",
+    "purposeNotice": "Your details are used only to answer your message.",
+    "summaryTitle": "Please check the following",
+    "fixName": "Enter your full name",
+    "fixEmail": "Enter your email address",
+    "fixEmailFormat": "Enter an email address like name@example.com",
+    "fixPhone": "Enter your phone number",
+    "fixMessage": "Enter your message",
+    "fixChoice": "Choose an option: {label}",
+    "fixDate": "Choose a date",
+    "fixFile": "Choose a file",
+    "fixConsent": "Tick the consent box to continue",
+    "fixField": "Fill in “{label}”"
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Blog",
+    "intro": "News, updates and stories, straight from us.",
+    "empty": "No posts published yet — check back soon.",
+    "readMore": "Read more",
+    "allPosts": "All posts",
+    "category": "Category",
+    "tag": "Tag",
+    "noComments": "Comments are not offered on this site."
+  },
+  "footer": {
+    "hoursTitle": "Opening hours",
+    "contactTitle": "Contact",
+    "newsletterLabel": "Your email",
+    "newsletterSubmit": "Subscribe",
+    "newsletterSuccess": "We sent you an email. Follow the link in it to complete your subscription.",
+    "newsletterError": "Something went wrong — try again.",
+    "newsletterUnavailable": "Subscribing is not available right now. Please try again later.",
+    "newsletterFailed": "Your subscription did not go through. Please try again in a moment.",
+    "newsletterRateLimited": "Too many tries — please try again in a few minutes.",
+    "newsletterTurnstileFailed": "The security check did not pass. Please try again.",
+    "newsletterTurnstileSlow": "The security check is slow. Please try again.",
+    "newsletterSending": "Sending…",
+    "newsletterEmailInvalid": "Enter a valid email.",
+    "newsletterNoScript": "Signing up does not work while your browser has scripts (JavaScript) turned off.",
+    "legalTitle": "Legal",
+    "pagesTitle": "Pages",
+    "linksTitle": "More",
+    "rights": "© {year} {name}. All rights reserved.",
+    "rightsNoName": "© {year}. All rights reserved.",
+    "madeIn": "{area}, {city}",
+    "updated": "Last updated: {date}",
+    "legal": {
+      "vat": "VAT no.",
+      "doy": "Tax office",
+      "gemi": "Business registry (GEMI) no."
+    }
+  },
+  "hours": {
+    "listLabel": "Opening hours",
+    "openUntil": "Open now · until {time}",
+    "opensAt": "Closed now · opens at {time}",
+    "opensOn": "Closed now · opens {day} {time}",
+    "closedUntil": "Closed through {date}",
+    "closedUntilLabel": "Closed through {date} · {label}"
+  },
+  "days": {
+    "sunday": "Sunday",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday"
+  },
+  "validation": {
+    "emailInvalid": "Enter a valid email",
+    "required": "This field is required",
+    "consentRequired": "We need your consent to continue"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you are looking for does not exist.",
+    "cta": "Back to home"
+  },
+  "error": {
+    "kicker": "Error",
+    "title": "Something went wrong",
+    "body": "This page did not load properly. Try again, or go back to the home page.",
+    "retry": "Try again",
+    "home": "Home page"
+  },
+  "meta": {
+    "siteName": "Website",
+    "home": {
+      "title": "Home",
+      "description": "Information, services and contact details."
+    },
+    "about": {
+      "title": "Our Story",
+      "description": "Meet us: who we are and what we do."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Photos of our premises."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Map, opening hours and a contact form."
+    },
+    "privacy": { "title": "Privacy Policy", "description": "How we protect your personal data." },
+    "terms": { "title": "Terms of Use", "description": "Terms of use for this website." },
+    "cookies": { "title": "Cookie Policy", "description": "How this website uses cookies." },
+    "blog": {
+      "title": "Blog",
+      "description": "News, updates and stories, straight from us.",
+      "categoryDescription": "Category {name}: posts, news and updates, straight from us.",
+      "tagDescription": "Tag {name}: posts, news and updates, straight from us."
+    }
+  },
+  "servicePage": {
+    "contents": "Contents",
+    "onThisPage": "On this page",
+    "faqTitle": "Frequently asked questions",
+    "reviewed": "Last reviewed"
+  },
+  "chrome": {
+    "skipToContent": "Skip to content",
+    "registryNumber": "Medical association reg. no.",
+    "notifications": "Notifications"
+  },
+  "numbers": {
+    "sourceHint": "See the source"
+  },
+  "homeSections": {
+    "allServices": "All services"
+  },
+  "mediaLabels": {
+    "videoFileLabel": "Video",
+    "captionsLabel": "English"
+  },
+  "hero": {
+    "photoCardGoogle": "{count, plural, one {# Google review} other {# Google reviews}}",
+    "videoPause": "Pause video",
+    "videoPlay": "Play video"
+  }
+}

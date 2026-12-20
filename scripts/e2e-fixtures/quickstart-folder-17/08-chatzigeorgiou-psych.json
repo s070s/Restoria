@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Πέτρος Χατζηγεωργίου",
+      "en": "Dr. Petros Chatzigeorgiou"
+    },
+    "doctor.specialty": "Ψυχίατρος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0108",
+      "en": "Reg. No. 0108"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Αθηνών",
+      "en": "Medical Association of Athens"
+    },
+    "doctor.bio": {
+      "el": "Ο Δρ. Πέτρος Χατζηγεωργίου είναι ψυχίατρος στην Αθήνα, με πάνω από 23 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με το άγχος, την κατάθλιψη και τις διαταραχές ύπνου.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο του, στη διεύθυνση Βασιλίσσης Σοφίας 52.",
+      "en": "Dr. Petros Chatzigeorgiou is a psychiatrist in Athens with more than 23 years of experience. He focuses on anxiety, depression and sleep disorders.\n\nHe sees patients by appointment at his office, 52 Vasilissis Sofias Avenue."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓερμανικά",
+    "practice.name": {
+      "el": "Ψυχιατρικό Ιατρείο Χατζηγεωργίου",
+      "en": "Chatzigeorgiou Psychiatry Office"
+    },
+    "practice.brandLine": {
+      "el": "Ψυχική υγεία με σεβασμό",
+      "en": "Mental health with respect"
+    },
+    "practice.wordmark": {
+      "el": "Χατζηγεωργίου",
+      "en": "Chatzigeorgiou"
+    },
+    "practice.blurb": {
+      "el": "Ψυχιατρικό Ιατρείο στην Αθήνα.",
+      "en": "Psychiatry Office in Athens."
+    },
+    "contact.phone": "210 555 0108",
+    "contact.mobile": "6944 555 108",
+    "contact.whatsapp": "Όχι",
+    "contact.viber": "Όχι",
+    "contact.email": "chatzigeorgiou@example.com",
+    "contact.street": {
+      "el": "Βασιλίσσης Σοφίας 52",
+      "en": "52 Vasilissis Sofias Avenue"
+    },
+    "contact.zip": "116 35",
+    "contact.area": {
+      "el": "Παγκράτι",
+      "en": "Pagrati"
+    },
+    "contact.city": {
+      "el": "Αθήνα",
+      "en": "Athens"
+    },
+    "contact.lat": "37.9840",
+    "contact.lng": "23.7360",
+    "hours.monday": "10:00-14:00, 17:00-21:00",
+    "hours.tuesday": "10:00-14:00, 17:00-21:00",
+    "hours.wednesday": "10:00-14:00",
+    "hours.thursday": "10:00-14:00, 17:00-21:00",
+    "hours.friday": "10:00-14:00, 17:00-21:00",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Ψυχιατρική αξιολόγηση",
+      "en": "Psychiatric assessment"
+    },
+    "services.1.description": {
+      "el": "Πρώτη συνάντηση για να ακούσουμε το ιστορικό σας.",
+      "en": "A first meeting to hear your history."
+    },
+    "services.1.duration": "60 λεπτά",
+    "services.2.name": {
+      "el": "Ψυχοθεραπευτική υποστήριξη",
+      "en": "Psychotherapeutic support"
+    },
+    "services.2.description": {
+      "el": "Τακτικές συνεδρίες με σταθερό πλάνο.",
+      "en": "Regular sessions with a steady plan."
+    },
+    "services.2.duration": "50 λεπτά",
+    "services.3.name": {
+      "el": "Παρακολούθηση αγωγής",
+      "en": "Medication follow-up"
+    },
+    "services.3.description": {
+      "el": "Τακτική επανεξέταση της φαρμακευτικής αγωγής.",
+      "en": "A regular review of the medication."
+    },
+    "services.3.duration": "30 λεπτά",
+    "about.education.1.years": "1995-2001",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών",
+      "en": "National and Kapodistrian University of Athens"
+    },
+    "about.education.2.years": "2001-2006",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Ψυχιατρικής",
+      "en": "Psychiatry residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Αθηνών",
+      "en": "Athens General Hospital"
+    },
+    "about.experience.1.years": "2006-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Αθήνα",
+      "en": "Athens"
+    },
+    "about.expertise.1": {
+      "el": "Διαταραχές άγχους",
+      "en": "Anxiety disorders"
+    },
+    "about.expertise.2": {
+      "el": "Διαταραχές ύπνου",
+      "en": "Sleep disorders"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 210 555 0108 ή στείλτε e-mail στο chatzigeorgiou@example.com.",
+      "en": "Call 210 555 0108 or send an e-mail to chatzigeorgiou@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "chatzigeorgiou@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Πέτρος Χατζηγεωργίου – Ψυχίατρος",
+      "en": "Dr. Petros Chatzigeorgiou – psychiatrist"
+    },
+    "seo.home.title": {
+      "el": "Ψυχίατρος στην Αθήνα | Δρ. Πέτρος Χατζηγεωργίου",
+      "en": "psychiatrist in Athens | Dr. Petros Chatzigeorgiou"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με ψυχίατρος στην Αθήνα. Ψυχιατρικό Ιατρείο Χατζηγεωργίου.",
+      "en": "Book an appointment with a psychiatrist in Athens. Chatzigeorgiou Psychiatry Office."
+    }
+  },
+  "design": {
+    "seed": "1108"
+  }
+}

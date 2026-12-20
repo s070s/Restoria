@@ -1,0 +1,9 @@
+# Stage 4. The domain
+
+| Done | # | Step | Who | Where to click | Done looks like |
+|---|---|---|---|---|---|
+| ☐ | 4.1 | If he has a mailbox on the domain, copy the mail records and add his provider's DKIM keys **before** the nameservers change | Owner | Connect domain… («Σύνδεση τομέα…») plan «Υπάρχει email σε αυτόν τον τομέα»; [HHS B7](../HUMAN-AND-HANDOVER-STEPS/03-b-dr-deigmatias-handover-end-to-end/07-b7-domain.md) | Nothing to do if the plan does not say it |
+| ☐ | 4.2 | Put the domain into «Τομέας» and publish | Owner | Site settings («Ρυθμίσεις ιστότοπου») → Identity («Ταυτότητα») → Domain («Τομέας») (the sheet's Handover («Παράδοση») has it too); Connect domain… writes it as well, once the domain is attached | The guide step shows the domain |
+| ☐ | 4.3 | Domain bought elsewhere (every `.gr`): he changes the nameservers at the registrar | Doctor | Message for the doctor: nameservers («Μήνυμα για τον ιατρό: nameservers»); [HHS: Papaki](../HUMAN-AND-HANDOVER-STEPS/01-shared-recipes/04-nameservers-at-papaki.md) | Cloudflare shows the domain «Active» (minutes to 48 hours) |
+| ☐ | 4.4 | **Connect the domain.** If he already made the Search Console property (stage 6), paste its TXT value into «Κωδικός Google» in the same run | Owner | the site row's «⋯» → Connect domain… («Σύνδεση τομέα…») → Connect («Σύνδεση»); [HHS C7](../HUMAN-AND-HANDOVER-STEPS/04-c-any-new-client-first-contact-to-handover/07-c7-domain.md) | «είναι ενεργός και συνδεδεμένος» |
+| ☐ | 4.5 | Check: `https://www.<domain>/el` lands on `https://<domain>/el`; `http://` lands on `https://`; the workers.dev address answers 404 | Owner | a browser; if a step says «χρειάζεται εσάς»: [by hand](../HUMAN-AND-HANDOVER-STEPS/01-shared-recipes/03-domain-https-and-the-workersdev-address-by-hand.md) | All three hold; the guide steps «Πάντα HTTPS» and «Κλείσιμο της προσωρινής διεύθυνσης (workers.dev)» show done |

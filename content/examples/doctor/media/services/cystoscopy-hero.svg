@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f2f4"/>
+      <stop offset="1" stop-color="#bcd7dd"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a6f7f" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#2a6f7f"/>
+      <stop offset="1" stop-color="#1c4e5b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="860" cy="330" r="290" fill="#ffffff" fill-opacity="0.45"/>
+  <circle cx="860" cy="330" r="200" fill="#ffffff" fill-opacity="0.55"/>
+  <circle cx="860" cy="330" r="110" fill="none" stroke="#2a6f7f" stroke-width="6" stroke-opacity="0.7"/>
+  <circle cx="860" cy="330" r="34" fill="#2a6f7f" fill-opacity="0.85"/>
+  <path d="M-40 640 C 220 640, 300 520, 520 470 S 760 340, 826 332" fill="none" stroke="url(#tube)" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="240" cy="180" r="14" fill="#2a6f7f" fill-opacity="0.35"/>
+  <circle cx="330" cy="120" r="8" fill="#2a6f7f" fill-opacity="0.3"/>
+  <circle cx="150" cy="260" r="6" fill="#2a6f7f" fill-opacity="0.3"/>
+  <circle cx="1080" cy="640" r="18" fill="#2a6f7f" fill-opacity="0.25"/>
+  <circle cx="990" cy="700" r="9" fill="#2a6f7f" fill-opacity="0.3"/>
+</svg>

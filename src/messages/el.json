@@ -1,0 +1,367 @@
+{
+  "common": {
+    "callUs": "Καλέστε μας",
+    "learnMore": "Μάθετε περισσότερα",
+    "openNow": "Ανοιχτό τώρα",
+    "closedNow": "Κλειστό τώρα",
+    "today": "Σήμερα",
+    "closed": "Κλειστά",
+    "opensInNewTab": "(ανοίγει σε νέα καρτέλα)",
+    "needsViber": "(χρειάζεται την εφαρμογή Viber)",
+    "sampleContent": "Ενδεικτικό περιεχόμενο",
+    "close": "Κλείσιμο",
+    "closeAnnouncement": "Κλείσιμο ανακοίνωσης",
+    "chatOn": "Συνομιλία στο {app}",
+    "bookOnDoctorAnytime": "Κλείστε ραντεβού στο DoctorAnytime"
+  },
+  "consent": {
+    "mapLabel": "Χάρτες Google",
+    "mapDescription": "Με τη φόρτωση του χάρτη μεταφέρονται δεδομένα (π.χ. η διεύθυνση IP σας) στην Google.",
+    "mapButton": "Φόρτωση χάρτη",
+    "mapOpen": "Άνοιγμα στους Χάρτες Google",
+    "videoLabel": "Βίντεο YouTube",
+    "videoDescription": "Με τη φόρτωση του βίντεο μεταφέρονται δεδομένα στο YouTube (Google).",
+    "videoButton": "Φόρτωση βίντεο",
+    "bookingLabel": "Ημερολόγιο ραντεβού Cal.com",
+    "bookingDescription": "Με το άνοιγμα του ημερολογίου μεταφέρονται δεδομένα (π.χ. η διεύθυνση IP σας) στο Cal.com.",
+    "bookingButton": "Άνοιγμα ημερολογίου ραντεβού",
+    "newsletterNotice": "Πατώντας «Εγγραφή» ζητάτε να λαμβάνετε με email νέα και ενημερωτικό υλικό. Η εγγραφή ολοκληρώνεται όταν την επιβεβαιώσετε από το email που θα σας στείλουμε. Μπορείτε να διαγραφείτε με ένα κλικ, όποτε θέλετε. Πώς χρησιμοποιούμε τη διεύθυνσή σας:",
+    "privacyLink": "Πολιτική Απορρήτου"
+  },
+  "cookieBanner": {
+    "label": "Cookies",
+    "message": "Χρησιμοποιούμε cookies για να κατανοήσουμε την επισκεψιμότητα του ιστότοπου. Τα προαιρετικά cookies ενεργοποιούνται μόνο αν τα αποδεχθείτε.",
+    "accept": "Αποδοχή",
+    "decline": "Απόρριψη",
+    "policyLink": "Πολιτική Cookies"
+  },
+  "cookieSettings": {
+    "link": "Ρυθμίσεις Cookies"
+  },
+  "nav": {
+    "home": "Αρχική",
+    "openMenu": "Άνοιγμα μενού πλοήγησης",
+    "closeMenu": "Κλείσιμο μενού",
+    "mobileNav": "Πλοήγηση ιστότοπου",
+    "mainNav": "Κύρια πλοήγηση",
+    "language": "Γλώσσα",
+    "submenu": "Περισσότερες σελίδες: {label}",
+    "more": "Περισσότερα",
+    "moreShort": "Άλλα"
+  },
+  "home": {
+    "reviews": {
+      "kicker": "Κριτικές",
+      "title": "Τι λένε οι ασθενείς μας",
+      "carouselLabel": "Κριτικές",
+      "previous": "Προηγούμενες κριτικές",
+      "next": "Επόμενες κριτικές",
+      "pause": "Παύση αυτόματης εναλλαγής",
+      "play": "Εκκίνηση αυτόματης εναλλαγής",
+      "goToPage": "Μετάβαση στη σελίδα {n}",
+      "showMore": "Περισσότερα",
+      "showLess": "Λιγότερα",
+      "quoteOpen": "«",
+      "quoteClose": "»",
+      "moreReviews": "Περισσότερες κριτικές",
+      "starsOutOf": "{value} στα {max}",
+      "ratingLabel": "{value} στα {max}, {count, plural, one {# κριτική} other {# κριτικές}}",
+      "sourceLink": "{source}, κριτική από {author}",
+      "sourceProfile": "{source}: όλες οι κριτικές",
+      "headline": "{count, plural, one {# κριτική} other {# κριτικές}}, {average, plural, one {{stars} αστέρι} other {{stars} αστέρια}}"
+    }
+  },
+  "introVideo": {
+    "kicker": "Γνωρίστε τον ιατρό",
+    "title": "Μια εισαγωγή",
+    "play": "Αναπαραγωγή βίντεο",
+    "videoLabel": "Εισαγωγικό βίντεο: {name}"
+  },
+  "presence": {
+    "title": "Βρείτε μας σε",
+    "google": "Google",
+    "googleMaps": "Google Maps",
+    "doctoranytime": "DoctorAnytime",
+    "xrysosOdigos": "Χρυσός Οδηγός",
+    "vrisko": "Vrisko"
+  },
+  "services": {
+    "kicker": "Υπηρεσίες",
+    "title": "Τι προσφέρουμε",
+    "duration": "{minutes, plural, one {# λεπτό} other {# λεπτά}}",
+    "breadcrumbLabel": "Διαδρομή πλοήγησης",
+    "otherTitle": "Άλλες υπηρεσίες",
+    "bookTitle": "Κλείστε το ραντεβού σας",
+    "fullPage": "Μάθετε περισσότερα",
+    "fullPageLabel": "Μάθετε περισσότερα: {name}"
+  },
+  "credentials": {
+    "kicker": "Διαπιστεύσεις",
+    "title": "Σπουδές & εμπειρία"
+  },
+  "insurance": {
+    "kicker": "Ασφάλιση",
+    "title": "Αποδεκτοί φορείς / ασφάλειες",
+    "feesTitle": "Τιμοκατάλογος",
+    "service": "Υπηρεσία",
+    "price": "Τιμή"
+  },
+  "expertise": {
+    "kicker": "Εξειδίκευση",
+    "title": "Σχετική εμπειρία"
+  },
+  "cv": {
+    "kicker": "Βιογραφικό",
+    "title": "Βιογραφικό & καριέρα",
+    "showAll": "Εμφάνιση όλων ({count})"
+  },
+  "photoGallery": {
+    "kicker": "Φωτογραφίες",
+    "title": "Συλλογή φωτογραφιών"
+  },
+  "easyUse": {
+    "show": "Εμφάνιση",
+    "hide": "Απόκρυψη",
+    "openAll": "Άνοιγμα όλων",
+    "closeAll": "Κλείσιμο όλων",
+    "pause": "Παύση",
+    "play": "Εκκίνηση"
+  },
+  "richText": {
+    "note": "Πληροφορία:"
+  },
+  "skipLinks": {
+    "toContact": "Μετάβαση στην επικοινωνία"
+  },
+  "faqSection": {
+    "kicker": "Ερωτήσεις",
+    "title": "Συχνές ερωτήσεις"
+  },
+  "steps": {
+    "kicker": "Βήμα βήμα",
+    "title": "Η πρώτη σας επίσκεψη",
+    "bringTitle": "Φέρτε μαζί σας"
+  },
+  "ctaBand": {
+    "call": "Καλέστε μας",
+    "book": "Κάντε κράτηση",
+    "title": "Επικοινωνήστε μαζί μας"
+  },
+  "logoStrip": {
+    "kicker": "Συνεργασίες",
+    "title": "Φορείς και σύλλογοι"
+  },
+  "videoList": {
+    "kicker": "Πολυμέσα",
+    "title": "Βίντεο",
+    "play": "Αναπαραγωγή βίντεο",
+    "loadNote": "Η αναπαραγωγή φορτώνει το YouTube (Google).",
+    "videoName": "Βίντεο YouTube",
+    "channel": "Δείτε στο YouTube"
+  },
+  "episodeList": {
+    "kicker": "Podcast",
+    "title": "Επεισόδια",
+    "listen": "Ακούστε",
+    "listenTo": "Ακούστε: {title}"
+  },
+  "audioPlayer": {
+    "play": "Αναπαραγωγή",
+    "listen": "Ακούστε",
+    "loadNote": "Η αναπαραγωγή φορτώνει το {provider}.",
+    "open": "Άνοιγμα στο {provider}"
+  },
+  "socialLinks": {
+    "kicker": "Κοινωνικά δίκτυα",
+    "title": "Ακολουθήστε μας"
+  },
+  "mobileBar": {
+    "label": "Γρήγορες ενέργειες",
+    "call": "Κλήση",
+    "book": "Ραντεβού",
+    "directions": "Χάρτης"
+  },
+  "carousel": {
+    "region": "Εναλλασσόμενη προβολή",
+    "previous": "Προηγούμενο",
+    "next": "Επόμενο",
+    "pause": "Παύση αυτόματης εναλλαγής",
+    "play": "Εκκίνηση αυτόματης εναλλαγής",
+    "goTo": "Μετάβαση στο στοιχείο {n}",
+    "roleCarousel": "καρουζέλ",
+    "roleSlide": "διαφάνεια"
+  },
+  "galleryViewer": {
+    "label": "Προβολή φωτογραφιών",
+    "open": "Μεγέθυνση: {label}",
+    "photoOf": "φωτογραφία {i} από {n}",
+    "close": "Κλείσιμο",
+    "previous": "Προηγούμενη φωτογραφία",
+    "next": "Επόμενη φωτογραφία"
+  },
+  "languageNames": {
+    "el": "Ελληνικά",
+    "en": "Αγγλικά"
+  },
+  "forms": {
+    "deliveryDisabled": "Η φόρμα θα ενεργοποιηθεί σύντομα.",
+    "success": "Το μήνυμά σας στάλθηκε. Θα σας απαντήσουμε σύντομα.",
+    "error": "Κάτι πήγε στραβά. Δοκιμάστε ξανά ή καλέστε μας.",
+    "uploadTooLarge": "Τα αρχεία ξεπερνούν τα 10 MB.",
+    "submit": "Αποστολή",
+    "selectOption": "Επιλέξτε",
+    "invalid": "Η τιμή δεν είναι έγκυρη.",
+    "tooLong": "Το κείμενο είναι πολύ μεγάλο: έως {max} χαρακτήρες.",
+    "noScript": "Η φόρμα δεν λειτουργεί όταν το πρόγραμμα περιήγησης έχει απενεργοποιημένα τα σενάρια (JavaScript). Επικοινωνήστε μαζί μας:"
+  },
+  "formErrors": {
+    "unsupportedFile": "Επιλέξτε έγγραφο PDF ή Word (.docx) ή φωτογραφία (JPG, PNG, WebP, GIF).",
+    "turnstileFailed": "Ο έλεγχος ασφαλείας δεν ολοκληρώθηκε. Δοκιμάστε ξανά.",
+    "rateLimited": "Πολλές προσπάθειες — δοκιμάστε ξανά σε λίγα λεπτά.",
+    "validationFailed": "Ελέγξτε τα πεδία που σημειώθηκαν και δοκιμάστε ξανά.",
+    "turnstileSlow": "Ο έλεγχος ασφαλείας αργεί. Δοκιμάστε ξανά.",
+    "sending": "Αποστολή…",
+    "requiredMarker": "(υποχρεωτικό)",
+    "contactPhone": "Καλέστε μας στο",
+    "contactEmail": "Γράψτε μας στο",
+    "purposeNotice": "Τα στοιχεία σας χρησιμοποιούνται μόνο για να απαντηθεί το μήνυμά σας.",
+    "summaryTitle": "Ελέγξτε τα παρακάτω",
+    "fixName": "Γράψτε το ονοματεπώνυμό σας",
+    "fixEmail": "Γράψτε το email σας",
+    "fixEmailFormat": "Γράψτε το email σας σωστά, π.χ. onoma@example.gr",
+    "fixPhone": "Γράψτε το τηλέφωνό σας",
+    "fixMessage": "Γράψτε το μήνυμά σας",
+    "fixChoice": "Επιλέξτε μία επιλογή: {label}",
+    "fixDate": "Επιλέξτε ημερομηνία",
+    "fixFile": "Επιλέξτε αρχείο",
+    "fixConsent": "Επιλέξτε το πλαίσιο της συγκατάθεσης για να συνεχίσετε",
+    "fixField": "Συμπληρώστε το πεδίο «{label}»"
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Blog",
+    "intro": "Νέα, ενημερώσεις και ιστορίες, απευθείας από εμάς.",
+    "empty": "Δεν έχουν δημοσιευτεί άρθρα ακόμα — περάστε ξανά σύντομα.",
+    "readMore": "Διαβάστε περισσότερα",
+    "allPosts": "Όλα τα άρθρα",
+    "category": "Κατηγορία",
+    "tag": "Ετικέτα",
+    "noComments": "Αυτός ο ιστότοπος δεν προσφέρει σχόλια."
+  },
+  "footer": {
+    "hoursTitle": "Ώρες λειτουργίας",
+    "contactTitle": "Επικοινωνία",
+    "newsletterLabel": "Το email σας",
+    "newsletterSubmit": "Εγγραφή",
+    "newsletterSuccess": "Σας στείλαμε ένα email. Πατήστε τον σύνδεσμο που περιέχει για να ολοκληρωθεί η εγγραφή.",
+    "newsletterError": "Κάτι πήγε στραβά — δοκιμάστε ξανά.",
+    "newsletterUnavailable": "Η εγγραφή δεν είναι διαθέσιμη αυτή τη στιγμή. Δοκιμάστε ξανά αργότερα.",
+    "newsletterFailed": "Η εγγραφή δεν ολοκληρώθηκε. Δοκιμάστε ξανά σε λίγο.",
+    "newsletterRateLimited": "Πολλές προσπάθειες — δοκιμάστε ξανά σε λίγα λεπτά.",
+    "newsletterTurnstileFailed": "Ο έλεγχος ασφαλείας δεν ολοκληρώθηκε. Δοκιμάστε ξανά.",
+    "newsletterTurnstileSlow": "Ο έλεγχος ασφαλείας αργεί. Δοκιμάστε ξανά.",
+    "newsletterSending": "Αποστολή…",
+    "newsletterEmailInvalid": "Γράψτε ένα έγκυρο email.",
+    "newsletterNoScript": "Η εγγραφή δεν λειτουργεί όταν το πρόγραμμα περιήγησης έχει απενεργοποιημένα τα σενάρια (JavaScript).",
+    "legalTitle": "Νομικά",
+    "pagesTitle": "Σελίδες",
+    "linksTitle": "Περισσότερα",
+    "rights": "© {year} {name}. Με επιφύλαξη παντός δικαιώματος.",
+    "rightsNoName": "© {year}. Με επιφύλαξη παντός δικαιώματος.",
+    "madeIn": "{area}, {city}",
+    "updated": "Τελευταία ενημέρωση: {date}",
+    "legal": {
+      "vat": "ΑΦΜ",
+      "doy": "ΔΟΥ",
+      "gemi": "ΓΕΜΗ"
+    }
+  },
+  "hours": {
+    "listLabel": "Ώρες λειτουργίας",
+    "openUntil": "Ανοιχτό τώρα · έως {time}",
+    "opensAt": "Κλειστό τώρα · ανοίγει στις {time}",
+    "opensOn": "Κλειστό τώρα · ανοίγει {day} {time}",
+    "closedUntil": "Κλειστό έως και {date}",
+    "closedUntilLabel": "Κλειστό έως και {date} · {label}"
+  },
+  "days": {
+    "sunday": "Κυριακή",
+    "monday": "Δευτέρα",
+    "tuesday": "Τρίτη",
+    "wednesday": "Τετάρτη",
+    "thursday": "Πέμπτη",
+    "friday": "Παρασκευή",
+    "saturday": "Σάββατο"
+  },
+  "validation": {
+    "emailInvalid": "Συμπληρώστε ένα έγκυρο email",
+    "required": "Το πεδίο είναι υποχρεωτικό",
+    "consentRequired": "Χρειάζεται η συγκατάθεσή σας για να συνεχίσετε"
+  },
+  "notFound": {
+    "title": "Η σελίδα δεν βρέθηκε",
+    "body": "Η σελίδα που αναζητάτε δεν υπάρχει.",
+    "cta": "Πίσω στην αρχική"
+  },
+  "error": {
+    "kicker": "Σφάλμα",
+    "title": "Κάτι πήγε στραβά",
+    "body": "Η σελίδα δεν φόρτωσε σωστά. Δοκιμάστε ξανά ή επιστρέψτε στην αρχική.",
+    "retry": "Δοκιμή ξανά",
+    "home": "Αρχική σελίδα"
+  },
+  "meta": {
+    "siteName": "Ιστότοπος",
+    "home": {
+      "title": "Αρχική",
+      "description": "Πληροφορίες, υπηρεσίες και στοιχεία επικοινωνίας."
+    },
+    "about": {
+      "title": "Η ιστορία μας",
+      "description": "Γνωρίστε μας: ποιοι είμαστε και τι κάνουμε."
+    },
+    "gallery": {
+      "title": "Φωτογραφίες",
+      "description": "Φωτογραφίες από τον χώρο μας."
+    },
+    "contact": {
+      "title": "Επικοινωνία",
+      "description": "Χάρτης, ώρες λειτουργίας και φόρμα επικοινωνίας."
+    },
+    "privacy": { "title": "Πολιτική Απορρήτου", "description": "Πώς προστατεύουμε τα προσωπικά σας δεδομένα." },
+    "terms": { "title": "Όροι Χρήσης", "description": "Όροι χρήσης του ιστότοπου." },
+    "cookies": { "title": "Πολιτική Cookies", "description": "Πώς χρησιμοποιούμε cookies σε αυτόν τον ιστότοπο." },
+    "blog": {
+      "title": "Blog",
+      "description": "Νέα, ενημερώσεις και ιστορίες, απευθείας από εμάς.",
+      "categoryDescription": "Κατηγορία {name}: άρθρα, νέα και ενημερώσεις, απευθείας από εμάς.",
+      "tagDescription": "Ετικέτα {name}: άρθρα, νέα και ενημερώσεις, απευθείας από εμάς."
+    }
+  },
+  "servicePage": {
+    "contents": "Περιεχόμενα",
+    "onThisPage": "Σε αυτή τη σελίδα",
+    "faqTitle": "Συχνές ερωτήσεις",
+    "reviewed": "Τελευταίος έλεγχος"
+  },
+  "chrome": {
+    "skipToContent": "Μετάβαση στο περιεχόμενο",
+    "registryNumber": "Αρ. Μητρώου",
+    "notifications": "Ειδοποιήσεις"
+  },
+  "numbers": {
+    "sourceHint": "Δείτε την πηγή"
+  },
+  "homeSections": {
+    "allServices": "Όλες οι υπηρεσίες"
+  },
+  "mediaLabels": {
+    "videoFileLabel": "Βίντεο",
+    "captionsLabel": "Ελληνικά"
+  },
+  "hero": {
+    "photoCardGoogle": "{count, plural, one {# κριτική Google} other {# κριτικές Google}}",
+    "videoPause": "Παύση βίντεο",
+    "videoPlay": "Αναπαραγωγή βίντεο"
+  }
+}

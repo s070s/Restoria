@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Κορίνα Λαζαρίδου",
+      "en": "Dr. Korina Lazaridou"
+    },
+    "doctor.specialty": "Οδοντίατρος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0107",
+      "en": "Reg. No. 0107"
+    },
+    "doctor.association": {
+      "el": "Οδοντιατρικός Σύλλογος Θεσσαλονίκης",
+      "en": "Dental Association of Thessaloniki"
+    },
+    "doctor.bio": {
+      "el": "Η Δρ. Κορίνα Λαζαρίδου είναι οδοντίατρος στη Θεσσαλονίκη, με πάνω από 11 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με την ενδοδοντία και την αισθητική οδοντιατρική.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο της, στη διεύθυνση Τσιμισκή 205.",
+      "en": "Dr. Korina Lazaridou is a dentist in Thessaloniki with more than 11 years of experience. She focuses on endodontics and aesthetic dentistry.\n\nShe sees patients by appointment at her office, 205 Tsimiski Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά",
+    "practice.name": {
+      "el": "Οδοντιατρείο Λαζαρίδου",
+      "en": "Lazaridou Dental Office"
+    },
+    "practice.brandLine": {
+      "el": "Χαμόγελο με φροντίδα",
+      "en": "A smile with care"
+    },
+    "practice.wordmark": {
+      "el": "Λαζαρίδου",
+      "en": "Lazaridou"
+    },
+    "practice.blurb": {
+      "el": "Οδοντιατρείο στη Θεσσαλονίκη.",
+      "en": "Dental Office in Thessaloniki."
+    },
+    "contact.phone": "2310 555 107",
+    "contact.mobile": "6944 555 107",
+    "contact.whatsapp": "Ναι",
+    "contact.viber": "Ναι",
+    "contact.email": "lazaridou@example.com",
+    "contact.street": {
+      "el": "Τσιμισκή 205",
+      "en": "205 Tsimiski Street"
+    },
+    "contact.zip": "546 21",
+    "contact.area": {
+      "el": "Κέντρο",
+      "en": "City centre"
+    },
+    "contact.city": {
+      "el": "Θεσσαλονίκη",
+      "en": "Thessaloniki"
+    },
+    "contact.lat": "40.6320",
+    "contact.lng": "22.9440",
+    "hours.monday": "09:00-15:00",
+    "hours.tuesday": "09:00-14:00, 17:00-20:00",
+    "hours.wednesday": "09:00-15:00",
+    "hours.thursday": "09:00-14:00, 17:00-20:00",
+    "hours.friday": "09:00-14:00",
+    "hours.saturday": "10:00-13:00",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Οδοντιατρικός έλεγχος",
+      "en": "Dental check-up"
+    },
+    "services.1.description": {
+      "el": "Έλεγχος δοντιών και ούλων με οδηγίες φροντίδας.",
+      "en": "A check of teeth and gums with care advice."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Καθαρισμός και αποτρύγωση",
+      "en": "Cleaning and scaling"
+    },
+    "services.2.description": {
+      "el": "Επαγγελματικός καθαρισμός των δοντιών.",
+      "en": "A professional cleaning of the teeth."
+    },
+    "services.2.duration": "40 λεπτά",
+    "services.3.name": {
+      "el": "Λεύκανση δοντιών",
+      "en": "Teeth whitening"
+    },
+    "services.3.description": {
+      "el": "Ασφαλής λεύκανση στο ιατρείο.",
+      "en": "Safe whitening at the office."
+    },
+    "services.3.duration": "60 λεπτά",
+    "about.education.1.years": "2007-2013",
+    "about.education.1.title": {
+      "el": "Πτυχίο Οδοντιατρικής",
+      "en": "Dental degree"
+    },
+    "about.education.1.place": {
+      "el": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης",
+      "en": "Aristotle University of Thessaloniki"
+    },
+    "about.education.2.years": "2013-2018",
+    "about.education.2.title": {
+      "el": "Μεταπτυχιακή εκπαίδευση στην Ενδοδοντία",
+      "en": "Postgraduate training in endodontics"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Θεσσαλονίκης",
+      "en": "Thessaloniki General Hospital"
+    },
+    "about.experience.1.years": "2018-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Θεσσαλονίκη",
+      "en": "Thessaloniki"
+    },
+    "about.expertise.1": {
+      "el": "Ενδοδοντία",
+      "en": "Endodontics"
+    },
+    "about.expertise.2": {
+      "el": "Αισθητική οδοντιατρική",
+      "en": "Aesthetic dentistry"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2310 555 107 ή στείλτε e-mail στο lazaridou@example.com.",
+      "en": "Call 2310 555 107 or send an e-mail to lazaridou@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "lazaridou@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Κορίνα Λαζαρίδου – Οδοντίατρος",
+      "en": "Dr. Korina Lazaridou – dentist"
+    },
+    "seo.home.title": {
+      "el": "Οδοντίατρος στη Θεσσαλονίκη | Δρ. Κορίνα Λαζαρίδου",
+      "en": "dentist in Thessaloniki | Dr. Korina Lazaridou"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με οδοντίατρος στη Θεσσαλονίκη. Οδοντιατρείο Λαζαρίδου.",
+      "en": "Book an appointment with a dentist in Thessaloniki. Lazaridou Dental Office."
+    }
+  },
+  "design": {
+    "seed": "1107"
+  }
+}

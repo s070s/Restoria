@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Γεράσιμος Κανελλόπουλος",
+      "en": "Dr. Gerasimos Kanellopoulos"
+    },
+    "doctor.specialty": "Καρδιολόγος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0114",
+      "en": "Reg. No. 0114"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Ηρακλείου",
+      "en": "Medical Association of Heraklion"
+    },
+    "doctor.bio": {
+      "el": "Ο Δρ. Γεράσιμος Κανελλόπουλος είναι καρδιολόγος στο Ηράκλειο, με πάνω από 22 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με την πρόληψη και την αρτηριακή υπέρταση.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο του, στη διεύθυνση Δικαιοσύνης 7.",
+      "en": "Dr. Gerasimos Kanellopoulos is a cardiologist in Heraklion with more than 22 years of experience. He focuses on prevention and high blood pressure.\n\nHe sees patients by appointment at his office, 7 Dikaiosynis Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓερμανικά",
+    "practice.name": {
+      "el": "Καρδιολογικό Ιατρείο Κανελλόπουλου",
+      "en": "Kanellopoulos Cardiology Office"
+    },
+    "practice.brandLine": {
+      "el": "Φροντίδα για την καρδιά σας",
+      "en": "Caring for your heart"
+    },
+    "practice.wordmark": {
+      "el": "Κανελλόπουλος",
+      "en": "Kanellopoulos"
+    },
+    "practice.blurb": {
+      "el": "Καρδιολογικό Ιατρείο στο Ηράκλειο.",
+      "en": "Cardiology Office in Heraklion."
+    },
+    "contact.phone": "2810 555 114",
+    "contact.mobile": "6944 555 114",
+    "contact.whatsapp": "Όχι",
+    "contact.viber": "Όχι",
+    "contact.email": "kanellopoulos@example.com",
+    "contact.street": {
+      "el": "Δικαιοσύνης 7",
+      "en": "7 Dikaiosynis Street"
+    },
+    "contact.zip": "713 05",
+    "contact.area": {
+      "el": "Κέντρο",
+      "en": "City centre"
+    },
+    "contact.city": {
+      "el": "Ηράκλειο",
+      "en": "Heraklion"
+    },
+    "contact.lat": "35.3450",
+    "contact.lng": "25.1350",
+    "hours.monday": "10:00-14:00, 17:00-21:00",
+    "hours.tuesday": "10:00-14:00, 17:00-21:00",
+    "hours.wednesday": "10:00-14:00",
+    "hours.thursday": "10:00-14:00, 17:00-21:00",
+    "hours.friday": "10:00-14:00, 17:00-21:00",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Καρδιολογική εξέταση",
+      "en": "Cardiological examination"
+    },
+    "services.1.description": {
+      "el": "Εξέταση με ηλεκτροκαρδιογράφημα.",
+      "en": "An examination with an electrocardiogram."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Triplex καρδιάς",
+      "en": "Heart ultrasound"
+    },
+    "services.2.description": {
+      "el": "Υπερηχογράφημα καρδιάς με έγχρωμο Doppler.",
+      "en": "A heart ultrasound with colour Doppler."
+    },
+    "services.2.duration": "30 λεπτά",
+    "services.3.name": {
+      "el": "Holter ρυθμού",
+      "en": "Rhythm Holter"
+    },
+    "services.3.description": {
+      "el": "Καταγραφή του καρδιακού ρυθμού για 24 ώρες.",
+      "en": "A 24-hour recording of the heart rhythm."
+    },
+    "services.3.duration": "20 λεπτά",
+    "about.education.1.years": "1996-2002",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Πανεπιστήμιο Κρήτης",
+      "en": "University of Crete"
+    },
+    "about.education.2.years": "2002-2007",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Καρδιολογίας",
+      "en": "Cardiology residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Ηρακλείου",
+      "en": "Heraklion General Hospital"
+    },
+    "about.experience.1.years": "2007-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Ηράκλειο",
+      "en": "Heraklion"
+    },
+    "about.expertise.1": {
+      "el": "Υπερηχογράφημα καρδιάς",
+      "en": "Heart ultrasound"
+    },
+    "about.expertise.2": {
+      "el": "Αρτηριακή υπέρταση",
+      "en": "High blood pressure"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2810 555 114 ή στείλτε e-mail στο kanellopoulos@example.com.",
+      "en": "Call 2810 555 114 or send an e-mail to kanellopoulos@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "kanellopoulos@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Γεράσιμος Κανελλόπουλος – Καρδιολόγος",
+      "en": "Dr. Gerasimos Kanellopoulos – cardiologist"
+    },
+    "seo.home.title": {
+      "el": "Καρδιολόγος στο Ηράκλειο | Δρ. Γεράσιμος Κανελλόπουλος",
+      "en": "cardiologist in Heraklion | Dr. Gerasimos Kanellopoulos"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με καρδιολόγος στο Ηράκλειο. Καρδιολογικό Ιατρείο Κανελλόπουλου.",
+      "en": "Book an appointment with a cardiologist in Heraklion. Kanellopoulos Cardiology Office."
+    }
+  },
+  "design": {
+    "seed": "1114"
+  }
+}

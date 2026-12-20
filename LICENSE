@@ -1,0 +1,67 @@
+Restoria — Proprietary Licence
+
+Copyright (c) 2026 George Sotiropoulos (GitHub: restoria95). All rights reserved.
+
+1. Ownership. Restoria (the editor, the site engine, their source code, documentation,
+   designs and every copy or part of them, the "Software") is a commercial product owned
+   exclusively by George Sotiropoulos (the "Owner"). No right is granted except as written
+   below. The Owner may refuse or withdraw any use at any time. Third-party components that
+   come with or are used by the Software (fonts such as Unageo, under the SIL Open Font
+   License 1.1, and the npm packages) are not covered by this licence and remain under their
+   own licences, listed in the README.
+
+2. What is forbidden. Without the Owner's prior written permission, no one may: copy the
+   Software (beyond installing it for a use this licence permits); fork it; modify it or
+   make derivative works; distribute, publish, sublicense, sell, rent, lend or host it for
+   others; reverse engineer, decompile or disassemble it; remove or change any copyright or
+   licence notice; or use it for their own business or for any third party's business.
+
+3. Colleagues and contractors. A person who collaborates with the Owner's business receives
+   a revocable, non-exclusive, non-transferable and non-sublicensable permission to install
+   and use the editor only to make, edit, update, publish and remove client websites for the
+   Owner's business, and only while the collaboration lasts. This permission ends at once on
+   the Owner's written notice (an e-mail is enough) or when the collaboration ends. When it
+   ends, every copy of the Software in that person's possession must be deleted.
+
+4. Clients. A client of the Owner's business may use the website made for that client. The
+   client's own content (texts, photos, data) stays the client's. The code of the website
+   remains the Owner's, under this licence.
+
+5. Improvements. Any improvement, suggestion or feedback about the Software, by anyone,
+   belongs to the Owner, who may use it freely and without payment.
+
+6. No warranty. The Software is provided "as is", without warranty of any kind, express or
+   implied, including fitness for a particular purpose and non-infringement.
+
+7. Limitation of liability. To the extent the law allows, the Owner is not liable for any
+   indirect, incidental or consequential damage, or for loss of data, profit or business,
+   arising from the Software or its use. In any case the Owner's total liability is limited
+   to the amount actually paid to the Owner for the use concerned.
+
+8. Law and courts. This licence is governed by Greek law. The courts of Athens, Greece, have
+   exclusive jurisdiction over any dispute about it.
+
+Contact: https://github.com/restoria95
+
+-------------------------------------------------------------------------------------------
+Περίληψη στα ελληνικά (το αγγλικό κείμενο παραπάνω είναι το δεσμευτικό)
+
+© 2026 Γιώργος Σωτηρόπουλος (GitHub: restoria95). Με επιφύλαξη παντός δικαιώματος.
+
+- Η Restoria (επεξεργαστής, μηχανή ιστότοπων, κώδικας, οδηγοί) είναι εμπορικό προϊόν και
+  ανήκει αποκλειστικά στον Γιώργο Σωτηρόπουλο, ο οποίος μπορεί να αρνηθεί ή να ανακαλέσει
+  κάθε χρήση. Τα στοιχεία τρίτων (γραμματοσειρές όπως η Unageo, με την άδεια SIL Open Font
+  License 1.1, και τα πακέτα npm) δεν καλύπτονται από αυτή την άδεια και μένουν στις δικές
+  τους άδειες, που αναφέρονται στο README.
+- Απαγορεύονται χωρίς γραπτή άδεια: η αντιγραφή (πέρα από την εγκατάσταση για επιτρεπόμενη
+  χρήση), το fork, η τροποποίηση, τα παράγωγα έργα, η διανομή, η παραχώρηση σε τρίτους, η
+  πώληση, η μίσθωση, η αποσυμπίληση, η αφαίρεση των σημειώσεων πνευματικών δικαιωμάτων και η
+  χρήση για δική σας επιχείρηση ή για επιχείρηση τρίτου.
+- Συνεργάτες: άδεια ανακλητή, μη αποκλειστική, μη μεταβιβάσιμη, μόνο για να φτιάχνουν,
+  ενημερώνουν, δημοσιεύουν και αφαιρούν ιστότοπους πελατών για την επιχείρηση του
+  ιδιοκτήτη, όσο διαρκεί η συνεργασία. Λήγει με γραπτή ειδοποίηση ή με το τέλος της
+  συνεργασίας· τότε τα αντίγραφα διαγράφονται.
+- Πελάτες: χρησιμοποιούν τον ιστότοπο που φτιάχτηκε για αυτούς. Το περιεχόμενό τους μένει
+  δικό τους· ο κώδικας μένει του ιδιοκτήτη.
+- Βελτιώσεις και σχόλια ανήκουν στον ιδιοκτήτη. Χωρίς εγγύηση· περιορισμένη ευθύνη.
+- Ελληνικό δίκαιο· αρμόδια τα δικαστήρια της Αθήνας.

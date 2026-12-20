@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Ιάσονας Βρεττός",
+      "en": "Dr. Iasonas Vrettos"
+    },
+    "doctor.specialty": "Ορθοπαιδικός",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0104",
+      "en": "Reg. No. 0104"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Πατρών",
+      "en": "Medical Association of Patras"
+    },
+    "doctor.bio": {
+      "el": "Ο Δρ. Ιάσονας Βρεττός είναι ορθοπαιδικός στην Πάτρα, με πάνω από 17 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με τους αθλητικούς τραυματισμούς και τις παθήσεις του γόνατος.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο του, στη διεύθυνση Κορίνθου 112.",
+      "en": "Dr. Iasonas Vrettos is an orthopaedic surgeon in Patras with more than 17 years of experience. He focuses on sports injuries and knee conditions.\n\nHe sees patients by appointment at his office, 112 Korinthou Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά",
+    "practice.name": {
+      "el": "Ορθοπαιδικό Ιατρείο Βρεττού",
+      "en": "Vrettos Orthopaedic Office"
+    },
+    "practice.brandLine": {
+      "el": "Κίνηση χωρίς πόνο",
+      "en": "Movement without pain"
+    },
+    "practice.wordmark": {
+      "el": "Βρεττός",
+      "en": "Vrettos"
+    },
+    "practice.blurb": {
+      "el": "Ορθοπαιδικό Ιατρείο στην Πάτρα.",
+      "en": "Orthopaedic Office in Patras."
+    },
+    "contact.phone": "2610 555 104",
+    "contact.mobile": "6944 555 104",
+    "contact.whatsapp": "Όχι",
+    "contact.viber": "Ναι",
+    "contact.email": "vrettos@example.com",
+    "contact.street": {
+      "el": "Κορίνθου 112",
+      "en": "112 Korinthou Street"
+    },
+    "contact.zip": "264 43",
+    "contact.area": {
+      "el": "Κέντρο",
+      "en": "City centre"
+    },
+    "contact.city": {
+      "el": "Πάτρα",
+      "en": "Patras"
+    },
+    "contact.lat": "38.2520",
+    "contact.lng": "21.7410",
+    "hours.monday": "09:00-15:00",
+    "hours.tuesday": "09:00-14:00, 17:00-20:00",
+    "hours.wednesday": "09:00-15:00",
+    "hours.thursday": "09:00-14:00, 17:00-20:00",
+    "hours.friday": "09:00-14:00",
+    "hours.saturday": "10:00-13:00",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Ορθοπαιδική εξέταση",
+      "en": "Orthopaedic examination"
+    },
+    "services.1.description": {
+      "el": "Εξέταση και πλάνο θεραπείας για πόνους στις αρθρώσεις.",
+      "en": "An examination and a treatment plan for joint pain."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Αθλητικές κακώσεις",
+      "en": "Sports injuries"
+    },
+    "services.2.description": {
+      "el": "Αντιμετώπιση τραυματισμών από τον αθλητισμό.",
+      "en": "Treatment of injuries from sport."
+    },
+    "services.2.duration": "40 λεπτά",
+    "services.3.name": {
+      "el": "Ενέσιμες θεραπείες άρθρωσης",
+      "en": "Joint injections"
+    },
+    "services.3.description": {
+      "el": "Θεραπείες για τον πόνο και τη φθορά των αρθρώσεων.",
+      "en": "Treatments for joint pain and wear."
+    },
+    "services.3.duration": "20 λεπτά",
+    "about.education.1.years": "2001-2007",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Πανεπιστήμιο Πατρών",
+      "en": "University of Patras"
+    },
+    "about.education.2.years": "2007-2012",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Ορθοπαιδικής",
+      "en": "Orthopaedics residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Πατρών",
+      "en": "Patras General Hospital"
+    },
+    "about.experience.1.years": "2012-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Πάτρα",
+      "en": "Patras"
+    },
+    "about.expertise.1": {
+      "el": "Αθλητικές κακώσεις",
+      "en": "Sports injuries"
+    },
+    "about.expertise.2": {
+      "el": "Παθήσεις γόνατος",
+      "en": "Knee conditions"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2610 555 104 ή στείλτε e-mail στο vrettos@example.com.",
+      "en": "Call 2610 555 104 or send an e-mail to vrettos@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "vrettos@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Ιάσονας Βρεττός – Ορθοπαιδικός",
+      "en": "Dr. Iasonas Vrettos – orthopaedic surgeon"
+    },
+    "seo.home.title": {
+      "el": "Ορθοπαιδικός στην Πάτρα | Δρ. Ιάσονας Βρεττός",
+      "en": "orthopaedic surgeon in Patras | Dr. Iasonas Vrettos"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με ορθοπαιδικός στην Πάτρα. Ορθοπαιδικό Ιατρείο Βρεττού.",
+      "en": "Book an appointment with an orthopaedic surgeon in Patras. Vrettos Orthopaedic Office."
+    }
+  },
+  "design": {
+    "seed": "1104"
+  }
+}

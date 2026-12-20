@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Hand-made sample of a DoctorAnytime profile page (plan 36), shaped like the 2026 pages: the JSON-LD type is
+     written with an entity for «+», the rating sits in a Physician inside an @graph on a 0-10 scale, a broken
+     block comes first, and the header badge shows other numbers so a test sees which one won. -->
+<html lang="el">
+<head>
+<title>Παπαδόπουλος Γιώργος - Ουρολόγος | doctoranytime</title>
+<script type="application/ld&#x2B;json">{ "@context": "https://schema.org/", "@type": "WebSite", </script>
+<script type="application/ld&#x2B;json">
+  {
+  "@context": "https://schema.org/",
+  "@graph": [
+    {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Αρχική","item":"https://www.doctoranytime.gr/"}]},
+    {"@type":"Physician","name":"Παπαδόπουλος Γιώργος","medicalSpecialty":"Urologic",
+     "aggregateRating":{"reviewCount":92,"ratingCount":95,"bestRating":"10","worstRating":"0","ratingValue":"9.8"},
+     "review":[{"@type":"Review","reviewRating":{"@type":"Rating","bestRating":"10","ratingValue":"10.0"},"author":{"@type":"Person","name":"Μαρία"}}]}
+  ]
+  }
+</script>
+</head>
+<body>
+<div class="tw-details-reviews-badges">
+  <div class="reviews">
+    <a href="#review-section" class="js-gtm-trackFx">
+      <span class="grade">
+        <span class="svg-icon svg-icon--fas-fa-star__v60"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M13 3Z" fill="currentColor"/></svg></span>
+        <span>9.1</span>
+      </span>
+      <span> | </span>
+      <span class="raters qa-expected-number-of-review-comments">40 αξιολογήσεις</span>
+    </a>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Stage 6. Go public
+
+| Done | # | Step | Who | Where to click | Done looks like |
+|---|---|---|---|---|---|
+| ☐ | 6.1 | The lawyer's privacy, terms and cookie texts, filled with his details, approved by him | Owner fills, Doctor approves | [HHS C11](../HUMAN-AND-HANDOVER-STEPS/04-c-any-new-client-first-contact-to-handover/11-c11-legal-pages.md) | The footer shows his details |
+| ☐ | 6.2 | **Open to search engines.** «Εκτός μηχανών αναζήτησης» stays on until the domain is live. Then: «Τομέας» = the domain → untick «Εκτός μηχανών αναζήτησης» → publish → check that the canonical address and the sitemap name the domain | Owner | Site settings («Ρυθμίσεις ιστότοπου») → Identity («Ταυτότητα»); Publish status… («Κατάσταση δημοσίευσης…») | The SEO check passes; `robots.txt` lists the sitemap; no `noindex` in the page |
+| ☐ | 6.3 | Rich Results Test | Owner | https://search.google.com/test/rich-results | «Local businesses» and «Organization» valid |
+| ☐ | 6.4 | **Search Console, only now that the real domain is connected.** His Google account. Add property → **Domain** → copy the TXT value → in the editor: Connect domain… («Σύνδεση τομέα…») → Another domain or Google code… («Άλλος τομέας ή κωδικός Google…») → «Κωδικός Google» → Connect («Σύνδεση») → back in Google **Verify** → **Sitemaps** → `sitemap.xml` → Submit | Doctor (signed in), Owner at the editor | [HHS: Search Console](../HUMAN-AND-HANDOVER-STEPS/01-shared-recipes/05-search-console-by-hand.md). **Unverified: confirm with screenshots on the first real setup** | «Ownership verified», the sitemap «Success»; the guide step «Search Console» shows done |
+| ☐ | 6.5 | Search Console and Business Profile belong to **his** Google account. He adds the Owner's business Gmail as a **Restricted** user in Search Console only: Settings → Users and permissions → Add user → Restricted. No monitoring duty for the Owner | Doctor | same recipe. **Unverified: confirm with screenshots on the first real setup** | The Owner's email is in the users list as Restricted |
+| ☐ | 6.6 | Bing: import from Search Console. Cloudflare Crawler Hints on | Owner | [Runbook](../../developer/RUNBOOK/README.md) launch checklist item 13 | Bing lists the sitemap; Crawler Hints is On |
+| ☐ | 6.7 | Visitor statistics stay **off** unless he asks | Owner | [Playbook](../CLIENT-DELIVERY-PLAYBOOK/README.md) | Nothing to do |

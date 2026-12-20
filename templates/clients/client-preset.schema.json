@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "restoria-client-preset.schema.json",
+  "title": "Restoria client preset (plan 36 task 6)",
+  "description": "One new doctor client: what the editor fills into the doctor example. The editor's own checks (src/app/(control-plane)/restoria/lib/client-preset.ts) are the rule; this schema only helps editors autocomplete. Every text is Greek only (a string) or {\"el\", \"en\"}.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["presetVersion", "vertical"],
+  "$defs": {
+    "text": {
+      "oneOf": [
+        { "type": "string" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["el"],
+          "properties": { "el": { "type": "string" }, "en": { "type": "string" } }
+        }
+      ]
+    },
+    "url": { "type": "string", "pattern": "^https?://" },
+    "account": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "login": { "type": "string", "maxLength": 120 }, "recovery": { "type": "string", "maxLength": 200 } }
+    },
+    "ranges": { "type": "array", "items": { "type": "string", "pattern": "^\\s*\\d{1,2}[:.][0-5]\\d\\s*[-–]\\s*\\d{1,2}[:.][0-5]\\d\\s*$" } }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "$comment": { "type": "string" },
+    "presetVersion": { "const": 1 },
+    "vertical": { "const": "doctor" },
+    "displayName": { "type": "string", "maxLength": 80, "description": "The site's name in «Οι ιστότοποί μου»; default: the office's or the doctor's name." },
+    "slug": { "type": "string", "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$", "maxLength": 63, "description": "Folder name; default: derived from the name." },
+    "doctor": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": { "$ref": "#/$defs/text" },
+        "specialty": { "$ref": "#/$defs/text" },
+        "medicalSpecialty": { "type": "string", "description": "schema.org MedicalSpecialty member, e.g. Urologic (src/lib/medical-specialty.ts); leave out when none fits." },
+        "registrationNo": { "type": "string" },
+        "association": { "$ref": "#/$defs/text" },
+        "languages": { "type": "array", "items": { "type": "string" } },
+        "bio": { "$ref": "#/$defs/text", "description": "A short biography for the About page." }
+      }
+    },
+    "practice": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "name": { "$ref": "#/$defs/text" }, "brandLine": { "$ref": "#/$defs/text" } }
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "phone": { "type": "string" },
+        "mobile": { "type": "string", "description": "The WhatsApp/Viber number." },
+        "email": { "type": "string" },
+        "address": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["street", "city"],
+          "properties": { "street": { "type": "string" }, "zip": { "type": "string" }, "area": { "type": "string" }, "city": { "type": "string" }, "areaEn": { "type": "string" }, "cityEn": { "type": "string" } }
+        },
+        "coords": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["lat", "lng"],
+          "properties": { "lat": { "type": "number" }, "lng": { "type": "number" } }
+        }
+      }
+    },
+    "hours": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Per weekday its ranges, e.g. [\"09:00-13:00\", \"17:00-20:00\"]; a day left out is closed.",
+      "properties": {
+        "monday": { "$ref": "#/$defs/ranges" },
+        "tuesday": { "$ref": "#/$defs/ranges" },
+        "wednesday": { "$ref": "#/$defs/ranges" },
+        "thursday": { "$ref": "#/$defs/ranges" },
+        "friday": { "$ref": "#/$defs/ranges" },
+        "saturday": { "$ref": "#/$defs/ranges" },
+        "sunday": { "$ref": "#/$defs/ranges" }
+      }
+    },
+    "services": {
+      "type": "array",
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slug", "name"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "name": { "$ref": "#/$defs/text" },
+          "description": { "$ref": "#/$defs/text" },
+          "duration": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Every link left out is removed from the site (the example's links are fictional); with no \"links\" at all the site shows none.",
+      "properties": {
+        "doctoranytime": { "$ref": "#/$defs/url" },
+        "google": { "$ref": "#/$defs/url" },
+        "googleMaps": { "$ref": "#/$defs/url" },
+        "xrysosOdigos": { "$ref": "#/$defs/url" },
+        "vrisko": { "$ref": "#/$defs/url" },
+        "facebook": { "$ref": "#/$defs/url" },
+        "instagram": { "$ref": "#/$defs/url" },
+        "linkedin": { "$ref": "#/$defs/url" },
+        "youtube": { "$ref": "#/$defs/url" },
+        "tiktok": { "$ref": "#/$defs/url" },
+        "x": { "$ref": "#/$defs/url" },
+        "threads": { "$ref": "#/$defs/url" },
+        "pinterest": { "$ref": "#/$defs/url" }
+      }
+    },
+    "photosFolder": { "type": "string", "description": "Absolute folder path on this computer (never a network folder such as \\\\server\\share); its .jpg/.png/.webp files are copied into the site's media library." },
+    "photos": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "File names (in photosFolder, or as uploaded) of the portrait and the logo.",
+      "properties": { "portrait": { "type": "string", "pattern": "\\.(jpe?g|png|webp)$" }, "logo": { "type": "string", "pattern": "\\.(jpe?g|png|webp)$" } }
+    },
+    "legal": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "The footer's business details (ΑΦΜ and ΓΕΜΗ are kept as written; the form only warns).",
+      "properties": { "legalName": { "$ref": "#/$defs/text" }, "vatNumber": { "type": "string" }, "doy": { "type": "string" }, "gemi": { "type": "string" }, "registeredAddress": { "type": "string" } }
+    },
+    "owner": {
+      "type": "object",
+      "description": "Retired with /admin (plan 62): accepted and ignored."
+    },
+    "cloudflare": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "accountId": { "type": "string", "pattern": "^([0-9a-f]{32})?$" } }
+    },
+    "domain": { "type": "string", "description": "e.g. iatreio-papadopoulou.gr (no https://)." },
+    "accounts": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "«Λογαριασμοί» for «Πακέτο παράδοσης»: per account the login (e-mail or username; the registrar's name too) and where the 2FA app and recovery codes are kept. Never a password.",
+      "properties": {
+        "cloudflare": { "$ref": "#/$defs/account" },
+        "google": { "$ref": "#/$defs/account" },
+        "brevo": { "$ref": "#/$defs/account" },
+        "registrar": { "$ref": "#/$defs/account" }
+      }
+    },
+    "quickstart": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Written by «Αρχείο γρήγορης έναρξης»: the look the file chose (seed and design choices) and the forms e-mail kept with the client. Leave it out in a hand-made file.",
+      "properties": {
+        "seed": { "type": "integer", "minimum": 1, "maximum": 9999 },
+        "design": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "style": { "type": "string" },
+            "palette": { "type": "string" },
+            "fonts": { "type": "string" },
+            "home": { "type": "string" },
+            "about": { "type": "string" },
+            "services": { "type": "string" },
+            "contact": { "type": "string" },
+            "phoneMenu": { "type": "string" },
+            "corners": { "type": "string" },
+            "buttons": { "type": "string" },
+            "menuBar": { "type": "string" },
+            "motion": { "type": "string" },
+            "photoFrame": { "type": "string" },
+            "sectionBackground": { "type": "string" },
+            "sectionFocus": { "type": "string" },
+            "enterExtra": { "type": "string" }
+          }
+        },
+        "formsEmail": { "type": "string" }
+      }
+    }
+  }
+}

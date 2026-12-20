@@ -1,0 +1,60 @@
+version: 2
+
+# Semiannual (every 6 months), grouped, non-auto-merge PRs. The stack's core
+# (Next, React, next-intl) is coupled and breaking-prone, so updates are
+# reviewed and tested via CI before merge — never auto-merged. Security
+# updates ignore `interval` entirely and still come as their own immediate
+# PRs, which is what makes a cadence this slow acceptable.
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: semiannually
+    open-pull-requests-limit: 5
+    groups:
+      # One PR for the coupled framework core — upgrade these together or not
+      # at all, since next-intl tracks Next internals.
+      framework-core:
+        patterns:
+          - "next"
+          - "react"
+          - "react-dom"
+          - "eslint-config-next"
+          - "next-intl"
+      # One PR for everything else's minor/patch bumps.
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+    # Blocked upstream — don't recreate this major:
+    #  · eslint 10 breaks eslint-config-next's bundled eslint-plugin-react (PR #8)
+    #
+    # lucide-react is held at ~1.41: 1.42+ adds alias class names to every icon
+    # (`lucide-house lucide-home`), which changes the HTML of every client page
+    # and the mobile-menu goldens without changing the look. Lift the hold only
+    # with an engine upgrade the Owner approves as a class-only page change.
+    #
+    # @types/node is pinned to the RUNTIME, not to "latest". Its majors track
+    # Node's majors, and this project runs Node 24 (.nvmrc 24.22.1, engines
+    # node>=24, CI node-version: 24). Anything above ^24 types APIs the runtime
+    # does not ship — @types/node 26 declares `node:ffi` and `node:quic`, which
+    # Node 24 rejects with ERR_UNKNOWN_BUILTIN_MODULE, so such code type-checks
+    # green and throws at runtime. Raise this pin only when .nvmrc moves, and
+    # keep the two in lockstep.
+    ignore:
+      - dependency-name: "eslint"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "lucide-react"
+        versions: [">=1.42.0"]
+
+  # Every action in .github/workflows is pinned to a full commit SHA (a tag can
+  # be moved to different code; a SHA cannot), with the release named in a
+  # trailing `# vN` comment. Dependabot understands that form: a bump PR
+  # rewrites the SHA and the comment together, so review those PRs like any
+  # other dependency change and never "fix" a pin by going back to a bare tag.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: semiannually

@@ -1,0 +1,634 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./shadcn-tailwind.css";
+/* The print-only rules: dark on white, no header bar, buttons or floating bars on paper. */
+@import "./print.css";
+/* The animation engine's words (effect ids, CSS fragments) are data, not class names: Tailwind must not read them. */
+@source not "../lib/animation";
+/* The section look's CSS text (band and focus rules) is data too: Tailwind must not read it. */
+@source not "../lib/section-look.ts";
+/* Tests, their fixtures and the docs are never drawn on a page: their class-name-looking words must not make rules. */
+@source not "../**/*.test.*";
+@source not "../**/test-fixtures";
+@source not "../**/fixtures";
+@source not "../../scripts/e2e-fixtures";
+@source not "../../docs";
+/* The license texts (icon names such as zoom-out) are never drawn either. */
+@source not "../../public/third-party-notices.txt";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: ui-monospace, monospace;
+  --font-heading: var(--font-display);
+  --font-display: var(--font-display);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-surface: var(--surface);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/*
+ * The engine's default palette — permanent dark-luxury theme.
+ * Warm near-black, cream text, brushed-gold accents.
+ */
+:root {
+  --background: #0c0b09;
+  --foreground: #f3ede3;
+  --surface: #161411;
+  --gold: #c9a25f;
+  --gold-soft: #d9b87a;
+  --card: #161411;
+  --card-foreground: #f3ede3;
+  --popover: #1a1713;
+  --popover-foreground: #f3ede3;
+  --primary: #c9a25f;
+  --primary-foreground: #0c0b09;
+  --secondary: #1e1b17;
+  --secondary-foreground: #f3ede3;
+  --muted: #1e1b17;
+  --muted-foreground: #a89f91;
+  --accent: #241f19;
+  --accent-foreground: #f3ede3;
+  /* 5.76:1 on --background, 5.38:1 on --surface, 4.81:1 on its own 10% tint
+     (the destructive button/badge fill). Every use is text — form validation
+     messages, and the "closed" days in the hours table — so the bar is WCAG
+     AA for small text, 4.5:1. The previous #b3543f managed 3.73:1. */
+  --destructive: #cd7259;
+  /* Decorative only: card and section separators. WCAG 1.4.11 asks 3:1 of a
+     boundary that *identifies* a control, which these do not — --input below
+     is that boundary. Kept low on purpose; the design is quiet edges. */
+  --border: color-mix(in srgb, #f3ede3 12%, transparent);
+  /* 3.08:1 on --background and 3.13:1 on --surface. This is the only thing
+     that draws a text field: Input, Textarea and SelectTrigger are each a
+     transparent box with a border-input edge, so at the previous 16%
+     (1.47:1) the contact form's fields were very nearly invisible — exactly
+     the boundary WCAG 1.4.11 is about. */
+  --input: color-mix(in srgb, #f3ede3 38%, transparent);
+  --ring: color-mix(in srgb, #c9a25f 60%, transparent);
+  --chart-1: #c9a25f;
+  --chart-2: #a89f91;
+  --chart-3: #6f665a;
+  --chart-4: #4a443c;
+  --chart-5: #2c2823;
+  --radius: 0.375rem;
+  /* Vertical rhythm for section padding (plan 26 §11) — a `theme.tokens`
+     override target like every other custom property here, tunable per-site
+     without a code change. */
+  --section-y: clamp(1.75rem, 1.2rem + 1.5vw, 2.75rem);
+  --sidebar: #161411;
+  --sidebar-foreground: #f3ede3;
+  --sidebar-primary: #c9a25f;
+  --sidebar-primary-foreground: #0c0b09;
+  --sidebar-accent: #241f19;
+  --sidebar-accent-foreground: #f3ede3;
+  --sidebar-border: color-mix(in srgb, #f3ede3 12%, transparent);
+  --sidebar-ring: color-mix(in srgb, #c9a25f 60%, transparent);
+}
+
+/* heading and body use the same font: the generated fonts module loads it once, as --font-display, and puts
+   this class on <html> so --font-inter is that font too (SHARED_FONT_CLASS in src/lib/fonts-codegen.ts). */
+.restoria-shared-font {
+  --font-inter: var(--font-display);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  /* Smooth jumps (skip link, «Περιεχόμενα», focus scrolls) only for visitors who did not ask for less motion. A page change and Back/Forward are instant (`data-scroll-behavior` on `<html>`, `back-scroll-script.ts`). */
+  html {
+    @apply font-sans motion-safe:scroll-smooth;
+    /* A focused element or a jumped-to part scrolls below the fixed header, never under it (WCAG 2.4.11). The
+       navbar writes the header's live height; before it runs, the classic row's 4rem. +0.5rem clears the focus
+       ring (2px wide, 2px away). */
+    scroll-padding-top: calc(var(--site-header-height, 4rem) + 0.5rem);
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    /* A word longer than its line breaks inside its box (AUD-03-b-002). `break-word`, not `anywhere`: `anywhere` also lowers
+       the minimum width of a flex or grid item, which would move layouts that fit today (a breadcrumb wrapped, AUD-03 x-b gate). */
+    overflow-wrap: break-word;
+  }
+  ::selection {
+    background: var(--gold);
+    color: var(--background);
+  }
+  /* Clear, consistent keyboard-focus indicator on the dark theme — a gold
+     outline visible on every focusable element that lacks its own ring
+     (raw links, etc.). */
+  :focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
+/* The four groups of capital-letter text (plan 49). Each is exactly Tailwind's `uppercase`, so a site looks as it
+   did; the theme's «Κεφαλαία» switch turns a group back to ordinary letters with one unlayered rule per group
+   (`letterCaseStyleSheet`, src/lib/theme.ts). Site code uses these, never `uppercase` itself. */
+@utility case-titles {
+  text-transform: uppercase;
+}
+@utility case-menu {
+  text-transform: uppercase;
+}
+@utility case-buttons {
+  text-transform: uppercase;
+}
+@utility case-labels {
+  text-transform: uppercase;
+}
+
+@layer utilities {
+  /* Letter-spaced capital label above headings, in the labels group */
+  .kicker {
+    @apply text-[0.7rem] font-medium case-labels tracking-[0.28em] text-gold;
+  }
+  /* Shared section vertical padding, reading from --section-y (tunable via
+     `theme.tokens`) — one place to change every section's rhythm at once. */
+  .section-y {
+    padding-block: var(--section-y);
+  }
+}
+
+/* A section's «Μέγεθος» (plan 42, src/lib/section-size.ts): the sized part of a section (`SizeScope`) re-sets
+   Tailwind's spacing unit and text steps for everything inside it. Every `p-7`, `gap-6`, `size-14` and `mt-4` is a
+   multiple of --spacing and every `text-*` reads its --text-* step, so cards, icons, texts and gaps all scale
+   together, with no rule per component. One number drives it, --size-step: -1 small, 0 normal, 1 large. Body text
+   moves less than titles, so a small card stays readable. The phone value (narrower than Tailwind's `sm`, 40rem)
+   only re-sets the step. The values are Tailwind's defaults times the factor. */
+[data-section-size] {
+  --size-step: 0;
+  /* 1 for «Μικρό», 0 otherwise: what only the small size changes (the large one keeps its numbers). */
+  --size-shrink: max(0, calc(-1 * var(--size-step)));
+  --size-space: calc(1 + var(--size-step) * 0.3);
+  /* Small body text: 13 px (live test 2026-10-08: at 14 px a small card was as tall as a normal one). */
+  --size-text: calc(1 + var(--size-step) * 0.125 - var(--size-shrink) * 0.0625);
+  --size-title: calc(1 + var(--size-step) * 0.3);
+  --spacing: calc(0.25rem * var(--size-space));
+  /* Never under 11 px: the smallest labels (a duration, a year) stay legible. */
+  --text-sm: calc(0.875rem * var(--size-text));
+  --text-base: calc(1rem * var(--size-text));
+  --text-lg: calc(1.125rem * var(--size-text));
+  --text-xl: calc(1.25rem * var(--size-title));
+  --text-2xl: calc(1.5rem * var(--size-title));
+  --text-3xl: calc(1.875rem * var(--size-title));
+  /* Small: the card titles also follow the screen's width (4.2vw = 15 px at 360 px, two cards to a row), so a long
+     word such as «Κυστεοσκόπηση» fits its card; the max() keeps every other size out of it. */
+  --text-xl: min(calc(1.25rem * var(--size-title)), max(4.2vw, calc((1 - var(--size-shrink)) * 10rem)));
+  --text-2xl: min(calc(1.5rem * var(--size-title)), max(4.2vw, calc((1 - var(--size-shrink)) * 10rem)));
+  /* Small: tighter lines, so the text block shrinks with its letters. */
+  --leading-relaxed: calc(1.625 - var(--size-shrink) * 0.2);
+  --leading-snug: calc(1.375 - var(--size-shrink) * 0.1);
+  /* Text with no `text-*` class of its own inherits this, so it scales with the rest. */
+  font-size: var(--text-base);
+  /* Small cards can sit two to a row on a phone: a long word wraps (with a hyphen where the browser knows the
+     language) instead of leaving its card. */
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+[data-section-size="small"] {
+  --size-step: -1;
+}
+[data-section-size="large"] {
+  --size-step: 1;
+}
+/* Small cards that lead to their own page show at most 4 lines of their text: the page has the rest. A card
+   without a page keeps its whole text, it is the only place it is shown. */
+[data-section-size="small"] .group.relative :is(h2, h3, h4) + p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+@media (width < 40rem) {
+  [data-section-size-phone="small"] .group.relative :is(h2, h3, h4) + p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+  }
+  [data-section-size-phone]:not([data-section-size-phone="small"]) .group.relative :is(h2, h3, h4) + p {
+    display: block;
+    -webkit-line-clamp: none;
+    overflow: visible;
+  }
+}
+@media (width < 40rem) {
+  [data-section-size-phone="small"] {
+    --size-step: -1;
+  }
+  [data-section-size-phone="normal"] {
+    --size-step: 0;
+  }
+  [data-section-size-phone="large"] {
+    --size-step: 1;
+  }
+}
+
+/* `Reveal` (src/components/shared/reveal.tsx, plan 36 PERF §5.2): a block that starts below the fold is hidden after
+   hydration and rises into place the first time it scrolls into view. The server HTML never carries these classes,
+   so nothing is hidden before the scripts run; less motion asked = nothing hidden, nothing animated. The distance and
+   the duration are the site's motion level (`--motion-reveal-distance`, `--motion-reveal-duration`, src/lib/motion.ts);
+   a site that sets no level has no such variable, and the fallbacks are today's 32 px over 0.7 s. */
+.reveal-pending {
+  opacity: 0;
+  transform: translateY(var(--motion-reveal-distance, 32px));
+}
+.reveal-in {
+  animation: reveal-rise var(--motion-reveal-duration, 0.7s) cubic-bezier(0.21, 0.47, 0.32, 0.98) var(--reveal-delay, 0s) both;
+}
+@keyframes reveal-rise {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-reveal-distance, 32px));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal-pending {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-in {
+    animation: none;
+  }
+}
+
+/* Printing (ENGINE2-04): nothing waits for a scroll on paper, so a block not yet scrolled to prints in its place. */
+@media print {
+  .reveal-pending {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-in {
+    animation: none;
+  }
+}
+
+/* Freeform element effects (audit 38 FREE-2): `freeformEffectClasses` (src/lib/freeform-values.ts) puts them on
+   an element's grid cell; the hover effects act on the element itself (the cell's child), not on the whole cell.
+   «Λάμψη» only changes the light around it, so every visitor gets it; «Ανύψωση» and the entrance effects move,
+   so they play only for a visitor who has not asked for less motion. The fill is `backwards`, so once an entrance
+   has played the element is plain again and a hover effect still works. «Εμφάνιση κατά την κύλιση» is `Reveal`. */
+.ff-hover-glow > * {
+  transition: box-shadow 0.2s ease;
+}
+.ff-hover-glow > :hover,
+.ff-hover-glow > :focus-visible {
+  box-shadow:
+    0 0 0 3px color-mix(in oklab, var(--gold) 45%, transparent),
+    0 0 18px color-mix(in oklab, var(--gold) 35%, transparent);
+}
+@keyframes ff-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes ff-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ff-hover-lift > * {
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  .ff-hover-lift > :hover,
+  .ff-hover-lift > :focus-visible {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgb(0 0 0 / 0.18);
+  }
+  .ff-enter-fade {
+    animation: ff-fade 0.6s ease-out backwards;
+  }
+  .ff-enter-slide-up {
+    animation: ff-slide-up 0.6s ease-out backwards;
+  }
+}
+
+/* The services «Αναδιπλούμενη λίστα» (`AccordionRow`, src/components/sections/services.tsx): an opening row grows to
+   its panel's height instead of jumping. Only where the browser can animate to `auto` height (`interpolate-size`)
+   and the visitor has not asked for less motion; everywhere else the native `<details>` opens at once. */
+@supports (interpolate-size: allow-keywords) {
+  @media (prefers-reduced-motion: no-preference) {
+    .service-accordion {
+      interpolate-size: allow-keywords;
+    }
+    .service-accordion::details-content {
+      block-size: 0;
+      overflow-y: clip;
+      transition:
+        block-size 0.3s ease-out,
+        content-visibility 0.3s ease-out allow-discrete;
+    }
+    .service-accordion[open]::details-content {
+      block-size: auto;
+    }
+  }
+}
+
+/* The top bar's page rows (`MobileTopNav`, plan 42) fade back in when they return on scroll up; only after they
+   have once been folded away, and never for a visitor who asked for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .top-rows-return {
+    animation: top-rows-return 0.2s ease-out;
+  }
+}
+@keyframes top-rows-return {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+}
+
+/* A hero's name on a phone (live test 2026-10-08: «Παπαδόπουλο / ς» at 320 px): a word too long for the line breaks
+   with a hyphen where the browser knows the page's language (<html lang>). The size stays the heading's own (the Owner's
+   rule: existing sites keep their exact look), so this only acts when a word would otherwise be split without one.
+   The class combination is the heroes' name (and a service page's title), so no markup changes. */
+@media (width < 40rem) {
+  :is(h1, h2).text-4xl.leading-tight:is(.break-words, .\[overflow-wrap\:break-word\]) {
+    hyphens: auto;
+  }
+}
+
+/* ==================================================================================================================
+   Motion (DRK1112, docs/owner/MOTION-AUDIT/; the level, its variables and their values: src/lib/motion.ts).
+
+   `theme.motion.level` writes `data-motion="off|calm|lively"` on <html> and the `--motion-*` variables on :root.
+   A site that sets no level has neither, and every rule below is gated on the attribute (or falls back to today's
+   values, as `.reveal-in` does above), so it looks and moves exactly as it did.
+   Four rules hold throughout:
+   - only `transform`, `translate` and `opacity` move, so nothing ever shifts the layout (a shadow is painted, not laid out);
+   - the server HTML is never hidden: every rule here is CSS that plays after the page is drawn, and a page without
+     JavaScript shows everything at once;
+   - «Χωρίς κίνηση» (`data-motion="off"` on <html>, or on the wrapper of one section) switches the movement off, and wins
+     over every level rule (`!important`, in one block);
+   - a visitor who asked for less motion (`prefers-reduced-motion: reduce`) gets none, whatever the level says: every
+     movement is inside `no-preference`, and the last block here zeroes the rest, for a site that sets a level only
+     (every rule of it starts with `:root[data-motion]`; a site without a level keeps the older block near the top).
+   ================================================================================================================== */
+
+/* Item 2: cards that open something, and buttons, lift under the pointer and the keyboard. «Lifts» = `translate`, so it
+   adds to nothing else that moves (`transform` is the entrance's). Only a card that holds a link lifts: a card nobody
+   can press stays put. The soft shadow is depth, not movement, so a visitor who asked for less motion keeps it. A
+   service card that links as a whole already draws its own gold shadow (`.group`): it keeps it. A card that only holds
+   buttons which lift on their own (`.m-card-static`: the reviews strip's «group» card) stays put too, so the buttons
+   do not move twice. Tailwind's focus ring is a
+   box-shadow too, so the lift shadow lists the ring's two variables first: a keyboard user keeps the ring. */
+:root:is([data-motion="calm"], [data-motion="lively"]) .m-button:is(:hover, :focus-visible),
+:root:is([data-motion="calm"], [data-motion="lively"]) .m-card:not(.group, .m-card-static):is(a[href], :has(a[href])):is(:hover, :focus-within) {
+  box-shadow:
+    var(--tw-ring-offset-shadow, 0 0 #0000),
+    var(--tw-ring-shadow, 0 0 #0000),
+    0 8px 22px color-mix(in oklab, var(--foreground) 16%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:is([data-motion="calm"], [data-motion="lively"]) .m-button {
+    transition-duration: var(--motion-lift-duration);
+  }
+  :root:is([data-motion="calm"], [data-motion="lively"]) .m-card:not(.m-card-static):is(a[href], :has(a[href])) {
+    transition-property: translate, box-shadow, border-color, background-color, color;
+    transition-duration: var(--motion-lift-duration);
+    transition-timing-function: ease-out;
+  }
+  :root:is([data-motion="calm"], [data-motion="lively"]) .m-button:is(:hover, :focus-visible),
+  :root:is([data-motion="calm"], [data-motion="lively"]) .m-card:not(.m-card-static):is(a[href], :has(a[href])):is(:hover, :focus-within) {
+    translate: 0 calc(var(--motion-lift-distance) * -1);
+  }
+  /* Pressed: back to rest, so the press is felt. */
+  :root:is([data-motion="calm"], [data-motion="lively"]) .m-button:active {
+    translate: none;
+  }
+}
+
+/* Item 5: a soft welcome on the top section. Its specialty (the paragraph right after the name) and its buttons fade
+   in once while the page opens; the name and the photo never do, so the page does not look slower. The top section
+   is the one whose name (<h1>) is followed by the specialty, in every hero layout. */
+@keyframes hero-welcome {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-welcome-distance, 0px));
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:is([data-motion="calm"], [data-motion="lively"]) section:has(h1 + p.font-display) :is(h1 + p.font-display, .m-button) {
+    animation: hero-welcome var(--motion-welcome-duration) ease-out backwards;
+  }
+}
+
+/* Item 4: the phone menu's sheet (src/components/ui/sheet.tsx, which slides 40 px over 200 ms in and out): calm fades
+   and slides a short way, 200 ms in and 150 ms out. The sheet's own animation classes read these variables. */
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-motion="calm"] [data-slot="sheet-content"] {
+    --tw-animation-duration: 200ms;
+  }
+  :root[data-motion="calm"] [data-slot="sheet-content"][data-state="closed"] {
+    --tw-animation-duration: 150ms;
+  }
+  :root[data-motion="calm"] [data-slot="sheet-content"][data-side="right"] {
+    --tw-enter-translate-x: 1rem;
+    --tw-exit-translate-x: 1rem;
+  }
+  :root[data-motion="calm"] [data-slot="sheet-content"][data-side="left"] {
+    --tw-enter-translate-x: -1rem;
+    --tw-exit-translate-x: -1rem;
+  }
+  :root[data-motion="calm"] [data-slot="sheet-content"][data-side="bottom"] {
+    --tw-enter-translate-y: 1rem;
+    --tw-exit-translate-y: 1rem;
+  }
+  :root[data-motion="calm"] [data-slot="sheet-content"][data-side="top"] {
+    --tw-enter-translate-y: -1rem;
+    --tw-exit-translate-y: -1rem;
+  }
+}
+
+/* Item 7: the menu bar gets a light shadow once the page scrolls. It follows the scroll position (a scroll timeline,
+   over the first 48 px), so it needs no script and no listener; a browser without scroll timelines shows the bar as it
+   always was. Reduced motion keeps the shadow but without the fade: it is there from the first pixel (the last block). */
+@keyframes header-shadow {
+  from {
+    box-shadow: 0 0 0 transparent;
+  }
+  to {
+    box-shadow: 0 4px 16px color-mix(in oklab, var(--foreground) 10%, transparent);
+  }
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    :root:is([data-motion="calm"], [data-motion="lively"]) header.fixed.inset-x-0.top-0:not([data-shape-floating]) {
+      animation: header-shadow linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 48px;
+    }
+  }
+}
+
+/* Calm and lively (DRK1113: calm had neither, and its entrances were smaller than a site with no level, so the Owner saw no
+   change). Item 9: a photo fades in as it scrolls into view (a view timeline over its first 60%), only where the
+   browser has scroll timelines; a photo already on screen when the page opens is never hidden (it is past the range).
+   The fade follows the scroll, so it has no duration: the variable `--motion-image-fade` is the level's switch for it
+   (0ms = none, which only `off` has) and documents its strength. Item 10: the page fades in over
+   `--motion-page-fade` when it is drawn: on a first visit and on every move to another page (each route draws its own
+   <main>). */
+@keyframes soft-fade {
+  from {
+    opacity: 0;
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    :root:is([data-motion="calm"], [data-motion="lively"]) img[loading="lazy"] {
+      animation: soft-fade linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root:is([data-motion="calm"], [data-motion="lively"]) main {
+    animation: soft-fade var(--motion-page-fade) ease-out;
+  }
+}
+
+/* «Χωρίς κίνηση»: the level `off` on <html>, or one section's wrapper (`InlineSection.motion`). Whatever the level
+   says, nothing inside moves: no entrance, no lift, no welcome, no opening or closing glide; smooth scrolling off too. */
+[data-motion="off"] .reveal-pending {
+  opacity: 1 !important;
+  transform: none !important;
+}
+[data-motion="off"]
+  :is(
+    .reveal-in,
+    .ff-enter-fade,
+    .ff-enter-slide-up,
+    .top-rows-return,
+    .m-button,
+    h1 + p.font-display,
+    [data-slot="sheet-content"],
+    [data-slot="sheet-overlay"],
+    img[loading="lazy"],
+    [class*="animate-"]
+  ) {
+  animation: none !important;
+}
+[data-motion="off"] :is(.m-card, .m-button, .ff-hover-lift > *) {
+  translate: none !important;
+  transform: none !important;
+  transition-duration: 0s !important;
+}
+/* A service card's photo, icon and arrow grow or slide on hover (`group-hover:scale-*`, `translate-x-1`); an audio card's
+   play button grows (`hover:scale-105`). */
+[data-motion="off"] :is(.m-card, [data-audio-facade]) * {
+  scale: none !important;
+  translate: none !important;
+  transition-duration: 0s !important;
+}
+[data-motion="off"] .service-accordion::details-content {
+  transition: none !important;
+}
+:root[data-motion="off"] {
+  scroll-behavior: auto !important;
+}
+
+/* Less motion asked for (`prefers-reduced-motion: reduce`), on a site that sets a level: no motion at all, everything shown
+   at once. The animated things above are named one by one, and the rest (the sheets and menus of the components, any `animate-*` class, every
+   transition, smooth scrolling) are caught by the last three rules. A shadow and a colour may still change, instantly. */
+@media (prefers-reduced-motion: reduce) {
+  :root[data-motion] .reveal-pending {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  :root[data-motion]
+    :is(
+      [class*="animate-"],
+      .reveal-in,
+      .ff-enter-fade,
+      .ff-enter-slide-up,
+      .top-rows-return,
+      .m-button,
+      h1 + p.font-display,
+      [data-slot="sheet-content"],
+      [data-slot="sheet-overlay"],
+      img[loading="lazy"],
+      main
+    ) {
+    animation: none !important;
+  }
+  :root[data-motion] :is(.m-card, .m-button, .ff-hover-lift > *) {
+    translate: none !important;
+    transform: none !important;
+  }
+  :root[data-motion] [data-audio-facade] * {
+    scale: none !important;
+  }
+  :root[data-motion] .service-accordion::details-content {
+    transition: none !important;
+  }
+  :root[data-motion],
+  :root[data-motion] *,
+  :root[data-motion] ::before,
+  :root[data-motion] ::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+  /* The menu bar's shadow still appears once you scroll, with no fade: the same scroll timeline over one pixel. */
+  @supports (animation-timeline: scroll()) {
+    :root:is([data-motion="calm"], [data-motion="lively"]) header.fixed.inset-x-0.top-0:not([data-shape-floating]) {
+      animation: header-shadow linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 1px;
+    }
+  }
+}

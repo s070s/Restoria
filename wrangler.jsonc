@@ -1,0 +1,101 @@
+// Cloudflare Workers static-assets config (plan 14 task 8, mirrors dr-deigmatias).
+// `main` points at a real Worker script (plan 23 §3.6 task 2), invoked only
+// for /api/* and for the self-hosted video under /images/video/ and /media/video/
+// (run_worker_first below). The older Pages-style functions/api/*.ts
+// convention this replaced was deleted (plan 23 §9/§10) once nothing called it
+// anymore. src/worker/index.ts implements two routes: POST /api/forms/:formId
+// (parse -> Turnstile -> resolve -> validate -> upload cap -> compose+send
+// email, plan 23 §3.2-§3.5 — real forms DO send, once a real destination
+// address, Turnstile secret and verified sending domain are provisioned,
+// h23-09, still not done) and POST /api/newsletter (Brevo double opt-in,
+// plan 23 §9 — needs a real BREVO_API_KEY secret plus content.json's
+// integrations.brevo config; this repo's own deploy has none of this
+// provisioned yet).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Worker name `restoria` (since 2026-09-11, plan 16 task 2): this engine repo
+  // is not Git-connected to any Worker. Everything else in this file is the
+  // reference config a client repo copies — a TEMPLATE, so a site's real ids
+  // live only in its own repo, never here. A new site sets only `name` (plus,
+  // once it has its own domain, the FORM_EMAIL `destination_address` with
+  // `vars.FORM_EMAIL_TO` beside it, and the workers.dev and preview addresses
+  // off), all through `patchWranglerConfig`.
+  // The retired `/admin` editor's settings (its drafts namespace and its
+  // Access and App vars) went with that editor in October 2026; an engine
+  // upgrade removes them from a site's file. A manual `npx wrangler deploy`
+  // from here could only ever create a *separate* Worker `restoria`, never
+  // touch a client's Worker — so don't.
+  "name": "restoria",
+  "compatibility_date": "2026-07-31",
+  "main": "src/worker/index.ts",
+  // "404-page": an unmatched path serves Next's out/404.html with a real 404
+  // status, instead of the bare default. That is also what makes
+  // scripts/prune-disabled-pages.mjs work — a page disabled in content.json
+  // has its files removed after the build, and this turns the resulting miss
+  // into a 404 rather than a soft-404 the search engines would index.
+  //
+  // run_worker_first as an array (selective routing, not the boolean
+  // "always run the Worker" form) needs no specific minimum
+  // compatibility_date — re-verified 2026-09-06 against
+  // developers.cloudflare.com/workers/static-assets/binding/#run_worker_first,
+  // which documents it as current, standard behavior with no version/date
+  // caveat; it's gated by Wrangler CLI version (this repo's installed
+  // wrangler@4.125.0 supports it), not by compatibility_date.
+  //
+  // "/images/video/*" (plan 33) is the self-hosted video. Workers Static
+  // Assets never answers a Range request with 206, and Safari and every iPhone
+  // refuse a video without it, so this prefix — and only this prefix — goes
+  // through the Worker, which answers byte ranges (src/worker/video.ts,
+  // src/lib/http-range.ts). src/worker/video.test.ts reads this array and
+  // fails when a VIDEO_PREFIXES entry is not listed. "/media/video/*" (plan 39 A10) is the same for a video of
+  // the media library (content/media/video/…). A static asset above 25 MiB is
+  // refused at upload, so each rendition must stay below it (npm test checks).
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*", "/images/video/*", "/media/video/*"]
+  },
+  // src/worker/email.ts's sendFormEmail() does call .send() now (plan 23 §3.4/
+  // §4 Task 7) — this destination address is still a local-dev placeholder,
+  // though: provisioning (plan 06/27, see h23-09) sets the real per-site
+  // verified address against a live Cloudflare account.
+  // `destination_address` (singular), not `allowed_destination_addresses`
+  // (plan 23 §7: the plural form loses the 25 MiB attachment cap). No minimum
+  // compatibility_date is documented for this binding (re-verified 2026-09-06
+  // against developers.cloudflare.com/email-service/configuration/send-bindings/),
+  // so the date above is untouched.
+  "send_email": [
+    { "name": "FORM_EMAIL", "destination_address": "info@example-client-domain.gr" }
+  ],
+  // The inbox the Worker's mails are sent `to`. Cloudflare refuses any address
+  // but the binding's `destination_address`, so this always equals it: the
+  // publish writes both (patchWranglerConfig, withFormDestination).
+  "vars": { "FORM_EMAIL_TO": "info@example-client-domain.gr" },
+  // Per-IP throttle on the two public, unauthenticated POST routes,
+  // `/api/forms/:formId` and `/api/newsletter` (src/worker/rate-limit.ts, p31-06):
+  // 20 requests per 60 s per client IP, counted separately for each route. It is
+  // Workers' own rate-limit binding — free, and the only throttle available on a
+  // workers.dev host (no zone, so no WAF rate-limiting rules). `period` can only
+  // be 10 or 60. `namespace_id` is a string holding any positive integer, unique
+  // within the Cloudflare account; Workers on one account that use the same id
+  // share counters, which is harmless here. The counters are per Cloudflare
+  // location and eventually consistent (Cloudflare: "not an accurate accounting
+  // system") — a brake on one noisy client, not a global quota — and `wrangler
+  // dev` may not enforce them at all. To change the limit edit `limit` and
+  // deploy. Delete this block and both routes run unthrottled.
+  "ratelimits": [
+    { "name": "PUBLIC_RATE_LIMIT", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } }
+  ],
+  // Weekly, Mondays 05:23 UTC: the Worker's `scheduled` handler (src/worker/brevo-keepalive.ts)
+  // makes one read-only call with the site's Brevo API key, because Brevo deletes a key that
+  // has not been used for 90 days (a practice with no sign-up for three months would lose its
+  // newsletter), and e-mails the Doctor through FORM_EMAIL when Brevo refuses the key. On the first
+  // Monday of January, May and September the same run also e-mails him once to log in to Brevo
+  // (src/worker/brevo-idle-reminder.ts; stateless, no new binding). A site
+  // with no Brevo list or key makes no call. Free plan: cron triggers are allowed (5 per
+  // account, so at most 5 sites in one free account: a sixth site's deploy fails when it sets
+  // the schedules); `wrangler deploy` applies this block. MON, not a digit: the weekday
+  // numbering differs between cron dialects.
+  "triggers": { "crons": ["23 5 * * MON"] }
+}

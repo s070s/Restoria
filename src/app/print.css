@@ -1,0 +1,135 @@
+/* Printing a page (live test 2026-10-07). Paper has no hover, scroll or tap: the fixed header printed over the text of
+   every sheet, and the menu, call and booking buttons meant nothing there. So on paper the header scrolls away with the
+   page and keeps only the name, every button, the floating bars, the cookie banner and the forms are left out, and the
+   colours are dark text on white. The screen colours are untouched: these rules exist only for print. Unlayered on
+   purpose, so they beat every Tailwind utility; `:root:root:root` beats the theme's own `:root:root` palette. Its own file,
+   imported by globals.css, so the screen palette `contrast.test.ts` reads from globals.css stays the screen's. */
+@media print {
+  :root:root:root {
+    --background: #fff;
+    --foreground: #111;
+    --surface: #fff;
+    --card: #fff;
+    --card-foreground: #111;
+    --popover: #fff;
+    --popover-foreground: #111;
+    --secondary: #fff;
+    --secondary-foreground: #111;
+    --muted: #fff;
+    --muted-foreground: #444;
+    --accent: #fff;
+    --accent-foreground: #111;
+    --border: #ccc;
+  }
+  /* The site header (`navbar.tsx`): in the flow, no glass, no menu, no language switch, no call icon. */
+  body > header {
+    position: static;
+    background: none;
+    border: 0;
+    backdrop-filter: none;
+  }
+  body > header nav,
+  body > header [role="group"],
+  body > header a[href^="tel:"],
+  /* Every button and button-styled link (`data-slot="button"`), the forms, the phone-width action bar with its
+     spacer, and the cookie banner (the fixed boxes straight under <body>). */
+  button,
+  [data-slot="button"],
+  form,
+  body > nav,
+  body > div[aria-hidden="true"],
+  body > div.fixed {
+    display: none;
+  }
+  /* AUD-11-h-001: a photo that opens the viewer is a button; on paper it is the photo. After the rule above and more
+     specific, so it wins (`gallery-open-button.tsx`). */
+  button[data-gallery-index] {
+    display: block;
+    border: 0;
+    background: none;
+    padding: 0;
+    cursor: auto;
+  }
+  /* Plan 42: what still printed around those. The newsletter's column in the footer and the newsletter section, with
+     their title and consent line (`form.flex` is only the newsletter's form); the «Άλλες υπηρεσίες» cards under a
+     service page; a carousel's arrows, dots and thumbnails (the box after its track); and the phone action bar by its
+     own look, wherever it sits in the page. Selectors only, so the screen markup stays byte for byte the same.
+     AUD-11-h-003: a band left with only its heading (`cta-band` without text: the inner box holds an `h2` and straight
+     after it the last box, which holds nothing but button links, so no paragraph stands between). A band whose title
+     is the page's `h1`, or one with text, does not match. A `:has()` inside another `:has()` is invalid and drops the
+     whole rule, so the "nothing but button links" part is a `:not(:has())` beside it. */
+  footer div:has(> div > div > form.flex),
+  section:has(> div > h2:first-child + div:last-child > [data-slot="button"]):not(:has(> div > h2:first-child + div:last-child > :not([data-slot="button"]))),
+  section:has(> div > div > div > form.flex),
+  section[aria-labelledby="related-services"],
+  [role="region"][aria-roledescription] + div,
+  nav.fixed {
+    display: none;
+  }
+  /* SITE-009: what prints as an empty or black box. Every video and embedded frame; the intro player's box (its
+     `aspect-ratio` style around the `<video>`); the map's waiting box and every click-to-load card (`bg-muted/30`,
+     `lazy-iframe.tsx` and `consent-embed.tsx` only), with the bordered box around them or around a loaded frame. */
+  video,
+  iframe,
+  div[style*="aspect-ratio"]:has(> video),
+  .bg-muted\/30,
+  div:has(> .bg-muted\/30),
+  div:has(> .contents > iframe) {
+    display: none;
+  }
+  /* UXF2-B6-D (B6-13): the phone number of a service page's booking panel is drawn as an outline button link
+     (`service-detail.tsx`: the title paragraph, then the row of its two links), so the rule above left it out and
+     the printed page had no number to ring. It stays, as plain text; the booking link, which cannot be followed on
+     paper, is still left out. After the rule above and more specific, so it wins. */
+  p.font-display + div > [data-slot="button"][href^="tel:"] {
+    display: inline;
+    border: 0;
+    background: none;
+    padding: 0;
+    color: var(--foreground);
+  }
+  /* UXF3-C14-V (C4-02): a folded answer (FAQ, «Αναδιπλούμενη λίστα») prints its text: the panel shows even while its
+     row is closed, at its full height, with no opening animation. `print-open-details.tsx` opens the rows for browsers
+     without `::details-content`. */
+  :root details::details-content {
+    content-visibility: visible !important;
+    block-size: auto !important;
+    transition: none !important;
+  }
+  /* AUD-11-h-002: print page breaks. A card, a figure, a quote and a footer icon row are never cut across two sheets;
+     a footer column (a direct child of the footer's grid, `presets/footer.ts`: brand, hours, contact) stays whole; a heading
+     or a small label shares its sheet with what follows it. A folded row (a FAQ question) stays whole too: Chrome
+     otherwise breaks inside its top padding, under the FAQ's title, where `break-after` cannot reach (AUD-11 re-audit). */
+  .m-card,
+  figure,
+  blockquote,
+  details,
+  footer li,
+  footer .grid > * {
+    break-inside: avoid;
+  }
+  :is(h1, h2, h3, h4, .kicker) {
+    break-after: avoid;
+  }
+  /* Links print dark: a gold link on white paper is hard to read. */
+  a {
+    color: var(--foreground);
+  }
+  /* AUD-11-h-005: white text on a colour the printer leaves out by default printed white on white (a blog badge, a step
+     number, the announcement bar); on paper: dark text in a thin ring, with or without backgrounds. */
+  .bg-gold.text-primary-foreground,
+  [data-slot="badge"].bg-primary {
+    background: none;
+    color: var(--foreground);
+    outline: 1px solid currentColor;
+    outline-offset: -1px;
+  }
+  /* A block that had not scrolled into view yet (`Reveal`) is still hidden on screen: on paper everything shows.
+     `:root` outranks globals.css's own rules, which come after this file. */
+  :root .reveal-pending,
+  :root .reveal-in {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}

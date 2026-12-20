@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Στέλιος Καραμήτρος",
+      "en": "Dr. Stelios Karamitros"
+    },
+    "doctor.specialty": "Καρδιολόγος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0102",
+      "en": "Reg. No. 0102"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Αθηνών",
+      "en": "Medical Association of Athens"
+    },
+    "doctor.bio": {
+      "el": "Ο Δρ. Στέλιος Καραμήτρος είναι καρδιολόγος στην Αθήνα, με πάνω από 21 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με την πρόληψη και την αρτηριακή υπέρταση.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο του, στη διεύθυνση Σκουφά 18.",
+      "en": "Dr. Stelios Karamitros is a cardiologist in Athens with more than 21 years of experience. He focuses on prevention and high blood pressure.\n\nHe sees patients by appointment at his office, 18 Skoufa Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓερμανικά",
+    "practice.name": {
+      "el": "Καρδιολογικό Ιατρείο Καραμήτρου",
+      "en": "Karamitros Cardiology Office"
+    },
+    "practice.brandLine": {
+      "el": "Φροντίδα για την καρδιά σας",
+      "en": "Caring for your heart"
+    },
+    "practice.wordmark": {
+      "el": "Καραμήτρος",
+      "en": "Karamitros"
+    },
+    "practice.blurb": {
+      "el": "Καρδιολογικό Ιατρείο στην Αθήνα.",
+      "en": "Cardiology Office in Athens."
+    },
+    "contact.phone": "210 555 0102",
+    "contact.mobile": "6944 555 102",
+    "contact.whatsapp": "Όχι",
+    "contact.viber": "Όχι",
+    "contact.email": "karamitros@example.com",
+    "contact.street": {
+      "el": "Σκουφά 18",
+      "en": "18 Skoufa Street"
+    },
+    "contact.zip": "151 24",
+    "contact.area": {
+      "el": "Μαρούσι",
+      "en": "Marousi"
+    },
+    "contact.city": {
+      "el": "Αθήνα",
+      "en": "Athens"
+    },
+    "contact.lat": "37.9820",
+    "contact.lng": "23.7320",
+    "hours.monday": "10:00-14:00, 17:00-21:00",
+    "hours.tuesday": "10:00-14:00, 17:00-21:00",
+    "hours.wednesday": "10:00-14:00",
+    "hours.thursday": "10:00-14:00, 17:00-21:00",
+    "hours.friday": "10:00-14:00, 17:00-21:00",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Καρδιολογική εξέταση",
+      "en": "Cardiological examination"
+    },
+    "services.1.description": {
+      "el": "Εξέταση με ηλεκτροκαρδιογράφημα.",
+      "en": "An examination with an electrocardiogram."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Triplex καρδιάς",
+      "en": "Heart ultrasound"
+    },
+    "services.2.description": {
+      "el": "Υπερηχογράφημα καρδιάς με έγχρωμο Doppler.",
+      "en": "A heart ultrasound with colour Doppler."
+    },
+    "services.2.duration": "30 λεπτά",
+    "services.3.name": {
+      "el": "Holter ρυθμού",
+      "en": "Rhythm Holter"
+    },
+    "services.3.description": {
+      "el": "Καταγραφή του καρδιακού ρυθμού για 24 ώρες.",
+      "en": "A 24-hour recording of the heart rhythm."
+    },
+    "services.3.duration": "20 λεπτά",
+    "about.education.1.years": "1997-2003",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών",
+      "en": "National and Kapodistrian University of Athens"
+    },
+    "about.education.2.years": "2003-2008",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Καρδιολογίας",
+      "en": "Cardiology residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Αθηνών",
+      "en": "Athens General Hospital"
+    },
+    "about.experience.1.years": "2008-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Αθήνα",
+      "en": "Athens"
+    },
+    "about.expertise.1": {
+      "el": "Υπερηχογράφημα καρδιάς",
+      "en": "Heart ultrasound"
+    },
+    "about.expertise.2": {
+      "el": "Αρτηριακή υπέρταση",
+      "en": "High blood pressure"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 210 555 0102 ή στείλτε e-mail στο karamitros@example.com.",
+      "en": "Call 210 555 0102 or send an e-mail to karamitros@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "karamitros@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Στέλιος Καραμήτρος – Καρδιολόγος",
+      "en": "Dr. Stelios Karamitros – cardiologist"
+    },
+    "seo.home.title": {
+      "el": "Καρδιολόγος στην Αθήνα | Δρ. Στέλιος Καραμήτρος",
+      "en": "cardiologist in Athens | Dr. Stelios Karamitros"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με καρδιολόγος στην Αθήνα. Καρδιολογικό Ιατρείο Καραμήτρου.",
+      "en": "Book an appointment with a cardiologist in Athens. Karamitros Cardiology Office."
+    }
+  },
+  "design": {
+    "seed": "1102"
+  }
+}

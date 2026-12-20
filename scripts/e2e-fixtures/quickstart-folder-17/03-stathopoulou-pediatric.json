@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Ευγενία Σταθοπούλου",
+      "en": "Dr. Evgenia Stathopoulou"
+    },
+    "doctor.specialty": "Παιδίατρος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0103",
+      "en": "Reg. No. 0103"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Θεσσαλονίκης",
+      "en": "Medical Association of Thessaloniki"
+    },
+    "doctor.bio": {
+      "el": "Η Δρ. Ευγενία Σταθοπούλου είναι παιδίατρος στη Θεσσαλονίκη, με πάνω από 12 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με την ανάπτυξη των παιδιών και τους εμβολιασμούς.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο της, στη διεύθυνση Εθνικής Αντιστάσεως 63.",
+      "en": "Dr. Evgenia Stathopoulou is a paediatrician in Thessaloniki with more than 12 years of experience. She focuses on child development and vaccinations.\n\nShe sees patients by appointment at her office, 63 Ethnikis Antistaseos Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓαλλικά",
+    "practice.name": {
+      "el": "Παιδιατρικό Ιατρείο Σταθοπούλου",
+      "en": "Stathopoulou Paediatric Office"
+    },
+    "practice.brandLine": {
+      "el": "Υγεία για τα παιδιά σας",
+      "en": "Health for your children"
+    },
+    "practice.wordmark": {
+      "el": "Σταθοπούλου",
+      "en": "Stathopoulou"
+    },
+    "practice.blurb": {
+      "el": "Παιδιατρικό Ιατρείο στη Θεσσαλονίκη.",
+      "en": "Paediatric Office in Thessaloniki."
+    },
+    "contact.phone": "2310 555 103",
+    "contact.mobile": "6944 555 103",
+    "contact.whatsapp": "Ναι",
+    "contact.viber": "Όχι",
+    "contact.email": "stathopoulou@example.com",
+    "contact.street": {
+      "el": "Εθνικής Αντιστάσεως 63",
+      "en": "63 Ethnikis Antistaseos Street"
+    },
+    "contact.zip": "551 33",
+    "contact.area": {
+      "el": "Κέντρο",
+      "en": "City centre"
+    },
+    "contact.city": {
+      "el": "Θεσσαλονίκη",
+      "en": "Thessaloniki"
+    },
+    "contact.lat": "40.6340",
+    "contact.lng": "22.9440",
+    "hours.monday": "08:30-13:30",
+    "hours.tuesday": "08:30-13:30, 17:00-20:00",
+    "hours.wednesday": "08:30-13:30",
+    "hours.thursday": "08:30-13:30, 17:00-20:00",
+    "hours.friday": "08:30-13:30",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Εξέταση παιδιού",
+      "en": "Child examination"
+    },
+    "services.1.description": {
+      "el": "Εξέταση για κάθε ηλικία, από νεογέννητο έως έφηβο.",
+      "en": "An examination for every age, from newborn to teenager."
+    },
+    "services.1.duration": "30 λεπτά",
+    "services.2.name": {
+      "el": "Εμβολιασμοί",
+      "en": "Vaccinations"
+    },
+    "services.2.description": {
+      "el": "Εμβολιασμός σύμφωνα με το εθνικό πρόγραμμα.",
+      "en": "Vaccination following the national programme."
+    },
+    "services.2.duration": "15 λεπτά",
+    "services.3.name": {
+      "el": "Παρακολούθηση ανάπτυξης",
+      "en": "Growth monitoring"
+    },
+    "services.3.description": {
+      "el": "Τακτική μέτρηση ύψους, βάρους και ανάπτυξης.",
+      "en": "Regular measurement of height, weight and development."
+    },
+    "services.3.duration": "30 λεπτά",
+    "about.education.1.years": "2006-2012",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης",
+      "en": "Aristotle University of Thessaloniki"
+    },
+    "about.education.2.years": "2012-2017",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Παιδιατρικής",
+      "en": "Paediatrics residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Θεσσαλονίκης",
+      "en": "Thessaloniki General Hospital"
+    },
+    "about.experience.1.years": "2017-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Θεσσαλονίκη",
+      "en": "Thessaloniki"
+    },
+    "about.expertise.1": {
+      "el": "Εμβολιασμοί",
+      "en": "Vaccinations"
+    },
+    "about.expertise.2": {
+      "el": "Παρακολούθηση ανάπτυξης",
+      "en": "Growth monitoring"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 2310 555 103 ή στείλτε e-mail στο stathopoulou@example.com.",
+      "en": "Call 2310 555 103 or send an e-mail to stathopoulou@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "stathopoulou@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Ευγενία Σταθοπούλου – Παιδίατρος",
+      "en": "Dr. Evgenia Stathopoulou – paediatrician"
+    },
+    "seo.home.title": {
+      "el": "Παιδίατρος στη Θεσσαλονίκη | Δρ. Ευγενία Σταθοπούλου",
+      "en": "paediatrician in Thessaloniki | Dr. Evgenia Stathopoulou"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με παιδίατρος στη Θεσσαλονίκη. Παιδιατρικό Ιατρείο Σταθοπούλου.",
+      "en": "Book an appointment with a paediatrician in Thessaloniki. Stathopoulou Paediatric Office."
+    }
+  },
+  "design": {
+    "seed": "1103"
+  }
+}

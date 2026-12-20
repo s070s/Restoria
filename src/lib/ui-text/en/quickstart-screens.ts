@@ -1,0 +1,186 @@
+/**
+ * English for the quick-start file's screens (RS-QUICKSTART-FILE, Stream D): the panel in «Νέος πελάτης…», the dialogs,
+ * the row menu and the command search (`restoria/components/quickstart-*.tsx`, `restoria/lib/quickstart-copy.ts`).
+ * Greek text → English text; see `ui-text/index.ts`.
+ */
+export const EN = {
+  // The name (EDITOR_GLOSSARY) and the panel
+  "Αρχείο γρήγορης έναρξης": "Quickstart file",
+  "Ένα αρχείο με τα στοιχεία του πελάτη φτιάχνει ολόκληρο τον ιστότοπο. Κατεβάστε το κενό αρχείο, συμπληρώστε το και φορτώστε το με «Επιλογή αρχείου…».":
+    "One file with the client's details builds the whole site. Download the blank file, fill it in and load it with “Choose file…”.",
+  "Λήψη κενού αρχείου": "Download blank file",
+  "Μετατροπή…": "Convert…",
+  "Μορφή": "Format",
+  "Κείμενο (.txt)": "Text (.txt)",
+  "Φτιάχνεται το κενό αρχείο…": "Making the blank file…",
+
+  // The row menu and the command search
+  "Εξαγωγή αρχείου γρήγορης έναρξης…": "Export quickstart file…",
+  "Ενημέρωση από αρχείο γρήγορης έναρξης…": "Update from quickstart file…",
+  "Εισαγωγή φακέλου…": "Import a folder…",
+  "Ένας νέος ιστότοπος για κάθε αρχείο γρήγορης έναρξης ενός φακέλου.": "One new site for each quickstart file in a folder.",
+  "Κενό αρχείο γρήγορης έναρξης…": "Blank quickstart file…",
+  "Εισαγωγή αρχείου γρήγορης έναρξης…": "Import quickstart file…",
+  "Μετατροπή αρχείου γρήγορης έναρξης…": "Convert quickstart file…",
+  "Κατεβάστε το κενό αρχείο γρήγορης έναρξης που συμπληρώνει ο ιατρός.": "Download the blank quickstart file the doctor fills in.",
+  "Φτιάχνει νέο ιστότοπο από ένα συμπληρωμένο αρχείο γρήγορης έναρξης.": "Makes a new site from a filled-in quickstart file.",
+  "Αλλάζει τη μορφή ή τη γλώσσα των ετικετών ενός αρχείου γρήγορης έναρξης.": "Changes the format or the label language of a quickstart file.",
+  "Κατεβάζει τα στοιχεία ενός ιστότοπου σε αρχείο γρήγορης έναρξης.": "Downloads a site's details as a quickstart file.",
+  "Ενημερώνει έναν ιστότοπο από ένα αρχείο γρήγορης έναρξης· δείχνει πρώτα τι θα αλλάξει.": "Updates a site from a quickstart file; it shows what will change first.",
+
+  // Dialog titles
+  "Εισαγωγή αρχείου γρήγορης έναρξης": "Import quickstart file",
+  "Μετατροπή αρχείου γρήγορης έναρξης": "Convert quickstart file",
+  "Κενό αρχείο γρήγορης έναρξης": "Blank quickstart file",
+  // The window's former name, still a search word of «Κενό αρχείο γρήγορης έναρξης…» (TEMPLATE_COMMAND_KEYWORDS)
+  "Κενό πρότυπο γρήγορης έναρξης": "Blank quickstart template",
+  "Φόρμα για τον ιατρό": "Form for the doctor",
+  "Κενό πρότυπο": "Blank template",
+  "Εξαγωγή αρχείου γρήγορης έναρξης": "Export quickstart file",
+  "Ενημέρωση από αρχείο γρήγορης έναρξης": "Update from quickstart file",
+
+  // Picking files
+  "Επιλέξτε το αρχείο": "Choose the file",
+  "Επιλογή αρχείου…": "Choose file…",
+  "Επιλογή φακέλου…": "Choose folder…",
+  "Προσθήκη φωτογραφιών…": "Add photos…",
+  "Επιλεγμένα αρχεία": "Chosen files",
+  "Αφαίρεση": "Remove",
+  "Αφαίρεση του {name}": "Remove {name}",
+  "Δεν επιλέχθηκε αρχείο γρήγορης έναρξης.": "No quickstart file was chosen.",
+  "Το αρχείο {name} είναι μεγαλύτερο από {size}.": "The file {name} is larger than {size}.",
+  "Οι φωτογραφίες είναι περισσότερες από {count}.": "There are more than {count} photos.",
+  "Τα αρχεία μαζί είναι μεγαλύτερα από {size}.": "The files together are larger than {size}.",
+  "Ο φάκελος έχει περισσότερα από ένα αρχεία γρήγορης έναρξης· χρησιμοποιείται το {name}.": "The folder has more than one quickstart file; {name} is used.",
+  "Δύο φωτογραφίες λέγονται {name}· στέλνεται η πρώτη.": "Two photos are called {name}; the first one is sent.",
+  "Το αρχείο δεν διαβάζεται· επιλέξτε το ξανά.": "The file cannot be read; choose it again.",
+
+  // Import
+  "Επιλέξτε το αρχείο που συμπλήρωσε ο πελάτης. Αν έχει και φωτογραφίες, επιλέξτε το .zip ή τον φάκελο, ή προσθέστε τις φωτογραφίες.":
+    "Choose the file the client filled in. If it comes with photos, choose the .zip or the folder, or add the photos.",
+  "Έλεγχος αρχείου": "Check file",
+  "Γίνεται έλεγχος του αρχείου…": "Checking the file…",
+  "Το αρχείο ελέγχθηκε.": "The file was checked.",
+  "Το αρχείο δεν μπορεί να εισαχθεί.": "The file cannot be imported.",
+  "Τι πρέπει να διορθωθεί": "What must be fixed",
+  "Τι βρέθηκε": "What was found",
+  "Σφάλμα": "Error",
+  "Προειδοποίηση": "Warning",
+  "Προειδοποιήσεις": "Warnings",
+  "Προειδοποιήσεις ({count})": "Warnings ({count})",
+  "Δημιουργία ιστότοπου": "Create site",
+  "Ο ιστότοπος δημιουργείται…": "Creating the site…",
+  "Δοκιμάστε ξανά": "Try again",
+  "Ελληνικά και Αγγλικά": "Greek and English",
+  "Μόνο ελληνικά": "Greek only",
+  "{found} βρέθηκαν, {missing} λείπουν": "{found} found, {missing} missing",
+  "Όλες θα γίνουν τυχαία.": "All will be picked at random.",
+  "{chosen} από {total} ορίστηκαν· οι υπόλοιπες γίνονται τυχαία.": "{chosen} of {total} were set; the rest are picked at random.",
+  "Περιεχόμενο": "Content",
+  "Ο φάκελος υπάρχει ήδη.": "The folder already exists.",
+
+  // A folder with several data files: one site per file (RS-QS-FOLDER-17)
+  "Ο φάκελος έχει {count} αρχεία γρήγορης έναρξης· κάθε αρχείο γίνεται ξεχωριστός νέος ιστότοπος.": "The folder has {count} quickstart files; each file becomes a separate new site.",
+  "Ο φάκελος έχει 1 αρχείο γρήγορης έναρξης· γίνεται νέος ιστότοπος.": "The folder has 1 quickstart file; it becomes a new site.",
+  "Κάθε φωτογραφία στέλνεται μόνο με το αρχείο γρήγορης έναρξης που έχει το όνομά του στην αρχή της (dr-a.json → dr-a-portrait.jpg), στον υποφάκελό του (dr-a/portrait.jpg) ή στο .zip με το ίδιο όνομα (dr-a.zip)· οι υπόλοιπες φωτογραφίες και τα άλλα .zip δεν στέλνονται.":
+    "Each photo goes only with the quickstart file whose name starts its name (dr-a.json → dr-a-portrait.jpg), whose sub-folder holds it (dr-a/portrait.jpg) or whose .zip has the same name (dr-a.zip); other photos and other .zip files are not sent.",
+  "Έλεγχος αρχείων": "Check files",
+  "Έλεγχος αρχείου {current} / {total}…": "Checking file {current} / {total}…",
+  "Δημιουργία ιστότοπου {current} / {total}…": "Creating site {current} / {total}…",
+  "{ready} από {total} αρχεία γίνονται ιστότοποι· τα υπόλοιπα παραλείπονται.": "{ready} of {total} files become sites; the rest are skipped.",
+  "1 από τα {total} αρχεία γίνεται ιστότοπος· τα υπόλοιπα παραλείπονται.": "1 of {total} files becomes a site; the rest are skipped.",
+  "Κανένα αρχείο δεν γίνεται ιστότοπος.": "No file becomes a site.",
+  "Και τα {total} αρχεία γίνονται ιστότοποι.": "All {total} files become sites.",
+  "Δημιουργία {count} ιστοτόπων": "Create {count} sites",
+  "Δημιουργήθηκαν {made} από τους {total} ιστοτόπους.": "{made} of {total} sites were created.",
+  "Δημιουργήθηκε 1 από τους {total} ιστοτόπους.": "1 of {total} sites was created.",
+  "Δημιουργήθηκε ο ιστότοπος.": "The site was created.",
+  "Ο ιστότοπος δεν δημιουργήθηκε.": "The site was not created.",
+  "Η δημιουργία θα σταματήσει μετά τον ιστότοπο που δημιουργείται τώρα.": "Creation will stop after the site that is being created now.",
+  "Η δημιουργία σταμάτησε.": "Creation was stopped.",
+  "Δεν δημιουργήθηκε· η δημιουργία σταμάτησε πριν φτάσει σε αυτό.": "Not created; creation was stopped before it reached this one.",
+  "Θα δημιουργηθεί": "Will be created",
+  "Παραλείπεται": "Skipped",
+  "Υπάρχει ήδη ιστότοπος «{name}»· δεν φτιάχνεται δεύτερος. Για ενημέρωσή του: «Ενημέρωση από αρχείο γρήγορης έναρξης…» στο ⋯ της γραμμής του.":
+    "A site “{name}” exists already; no second one is made. To update it: “Update from quickstart file…” in its row's ⋯ menu.",
+  "Το αρχείο δεν έχει όνομα ιατρού· παραλείπεται.": "The file has no doctor's name; it is skipped.",
+  "Δεν επιλέχθηκε.": "Not chosen.",
+  "Εισαγωγή φακέλου": "Import a folder",
+  "Κάθε αρχείο γρήγορης έναρξης του φακέλου γίνεται νέος ιστότοπος, πρόχειρο που δεν δημοσιεύεται. Ελέγξτε τη λίστα, αποεπιλέξτε ό,τι δεν θέλετε και πατήστε «Δημιουργία».":
+    "Each quickstart file in the folder becomes a new site, a draft that is not published. Check the list, untick what you do not want and press “Create”.",
+  "Παραλείφθηκαν {count} αρχεία· ο λόγος για το καθένα είναι στη λίστα.": "{count} files were skipped; the reason for each is in the list.",
+  "Παραλείφθηκε 1 αρχείο· ο λόγος είναι στη λίστα.": "1 file was skipped; the reason is in the list.",
+  "Δημιουργία του {file}": "Create {file}",
+  "Δημιουργήθηκε": "Created",
+  "Απέτυχε": "Failed",
+
+  // Convert, template, export
+  "Επιλέξτε ένα αρχείο γρήγορης έναρξης και τη μορφή που θέλετε. Οι τιμές μένουν ίδιες· αλλάζει μόνο η μορφή ή η γλώσσα των ετικετών.":
+    "Choose a quickstart file and the format you want. The values stay the same; only the format or the label language changes.",
+  "Μετατροπή": "Convert",
+  "Γίνεται μετατροπή…": "Converting…",
+  "Το αρχείο μετατράπηκε και κατέβηκε.": "The file was converted and downloaded.",
+  "Κατεβάζει το κενό αρχείο, με οδηγίες, που συμπληρώνει ο ιατρός.": "Downloads the blank file, with instructions, that the doctor fills in.",
+  "Λήψη": "Download",
+  "Κατεβάζει τα στοιχεία του ιστότοπου «{name}» σε αρχείο γρήγορης έναρξης.": "Downloads the details of the site “{name}” as a quickstart file.",
+  "Εξαγωγή": "Export",
+  "Φτιάχνεται το αρχείο…": "Making the file…",
+  "Το αρχείο κατέβηκε.": "The file was downloaded.",
+
+  // Update review
+  "Ενημερώνει τον ιστότοπο «{name}» από ένα αρχείο γρήγορης έναρξης. Πρώτα δείχνει τι θα αλλάξει.": "Updates the site “{name}” from a quickstart file. It shows what will change first.",
+  "Ενημερώνει έναν ιστότοπο από ένα αρχείο γρήγορης έναρξης. Πρώτα δείχνει τι θα αλλάξει.": "Updates a site from a quickstart file. It shows what will change first.",
+  "Θα αλλάξουν": "Will change",
+  "Θα προστεθούν": "Will be added",
+  "Κενά στο αρχείο": "Empty in the file",
+  "Αν δεν επιλέξετε «Διαγραφή», η τιμή μένει όπως είναι στον ιστότοπο.": "If you do not choose “Delete”, the value stays as it is on the site.",
+  "Επιλογή όλων": "Choose all",
+  "Διαγραφή: {label}": "Delete: {label}",
+  "Τιμή τώρα": "Current value",
+  "Πριν": "Before",
+  "Μετά": "After",
+  "Θα προστεθούν σελίδες/ενότητες": "Pages and sections that will be added",
+  "Θα αφαιρεθούν σελίδες/ενότητες": "Pages and sections that will be removed",
+  "Δεν αλλάζουν από αρχείο": "Not changed by a file",
+  "Αποθηκεύονται οι αλλαγές…": "Saving the changes…",
+  "Οι αλλαγές αποθηκεύτηκαν ως νέα έκδοση. Αναίρεση από το «Ιστορικό εκδόσεων…».": "The changes were saved as a new version. Undo from “Version history…”.",
+  "Το αρχείο δεν αλλάζει τίποτα.": "The file changes nothing.",
+  "Έλεγχος ξανά": "Check again",
+
+  // The groups of the import's summary
+  "Ιατρός": "Doctor",
+  "Ιατρείο": "Office",
+  "Επικοινωνία": "Contact",
+  "Υπηρεσίες": "Services",
+  "Σπουδές και εμπειρία": "Education and experience",
+  "Συχνές ερωτήσεις": "FAQ",
+  "Κριτικές": "Reviews",
+  "Πολυμέσα": "Media",
+  "Φωτογραφίες": "Photos",
+  "Σύνδεσμοι": "Links",
+  "Ραντεβού": "Booking",
+  "Ενημερωτικό δελτίο": "Newsletter",
+  "Φόρμα επικοινωνίας": "Contact form",
+  "Αναζήτηση Google": "Google search",
+  "Νομικά στοιχεία": "Legal details",
+  "Ανακοίνωση": "Announcement",
+  "Ιστότοπος": "Site",
+  "Παράδοση": "Handover",
+  "Επιλογές εμφάνισης": "Look choices",
+  "Ειδικότητα": "Specialty",
+  "Γλώσσες": "Languages",
+  // UXF-02: the look seed in plain words
+  "Παραλλαγή εμφάνισης": "Look variant",
+  "Ίδιος αριθμός, ίδια εμφάνιση.": "Same number, same look.",
+  // UXF2-B12-C: import, update and template dialogs
+  "Διαλέξτε πρώτα ένα αρχείο.": "Choose a file first.",
+  "Προσθέστε τις με «Προσθήκη φωτογραφιών…» ή «Επιλογή φακέλου…» πριν από τη «Δημιουργία ιστότοπου».":
+    "Add them with “Add photos…” or “Choose folder…” before “Create site”.",
+  "Αν το αρχείο δεν φτιάχτηκε από το κενό αρχείο γρήγορης έναρξης, κατεβάστε το κενό αρχείο και στείλτε το στον ιατρό.":
+    "If the file was not made from the blank quickstart file, download the blank file and send it to the doctor.",
+  "Προσθέτει στο αρχείο και επιλογές εμφάνισης (χρώματα, γραμματοσειρές). Για τον ιατρό αφήστε το κενό.":
+    "Adds look choices (colors, fonts) to the file. Leave it unticked for the doctor.",
+  "Το κενό αρχείο αποθηκεύτηκε στις λήψεις ως «{file}».": "The blank file was saved to Downloads as “{file}”.",
+  "Στείλτε το στον ιατρό (στους «Πελάτες»: «Email» → «Στοιχεία για τον ιστότοπο»).":
+    "Send it to the doctor (under “Clients”: “Email” → “Details for the website”).",
+} satisfies Record<string, string>;

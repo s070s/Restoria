@@ -1,0 +1,171 @@
+{
+  "_instructions": [
+    "An invented doctor for the quick-start folder import test (RS-QS-FOLDER-17): every name, number and address in this file is made up."
+  ],
+  "kind": "restoria-quickstart",
+  "templateVersion": 1,
+  "locales": [
+    "el",
+    "en"
+  ],
+  "labels": "el",
+  "values": {
+    "doctor.name": {
+      "el": "Δρ. Φαίδρα Τσιμάρα",
+      "en": "Dr. Faidra Tsimara"
+    },
+    "doctor.specialty": "Ενδοκρινολόγος",
+    "doctor.registrationNo": {
+      "el": "Αρ. μητρώου 0111",
+      "en": "Reg. No. 0111"
+    },
+    "doctor.association": {
+      "el": "Ιατρικός Σύλλογος Αθηνών",
+      "en": "Medical Association of Athens"
+    },
+    "doctor.bio": {
+      "el": "Η Δρ. Φαίδρα Τσιμάρα είναι ενδοκρινολόγος στην Αθήνα, με πάνω από 18 χρόνια εμπειρίας. Ασχολείται ιδιαίτερα με τον διαβήτη και τις παθήσεις του θυρεοειδούς.\n\nΕξετάζει ασθενείς κατόπιν ραντεβού στο ιατρείο της, στη διεύθυνση Μιχαλακοπούλου 30.",
+      "en": "Dr. Faidra Tsimara is an endocrinologist in Athens with more than 18 years of experience. She focuses on diabetes and thyroid conditions.\n\nShe sees patients by appointment at her office, 30 Michalakopoulou Street."
+    },
+    "doctor.languages": "Ελληνικά\nΑγγλικά\nΓερμανικά",
+    "practice.name": {
+      "el": "Ενδοκρινολογικό Ιατρείο Τσιμάρα",
+      "en": "Tsimara Endocrinology Office"
+    },
+    "practice.brandLine": {
+      "el": "Ισορροπία για την υγεία σας",
+      "en": "Balance for your health"
+    },
+    "practice.wordmark": {
+      "el": "Τσιμάρα",
+      "en": "Tsimara"
+    },
+    "practice.blurb": {
+      "el": "Ενδοκρινολογικό Ιατρείο στην Αθήνα.",
+      "en": "Endocrinology Office in Athens."
+    },
+    "contact.phone": "210 555 0111",
+    "contact.mobile": "6944 555 111",
+    "contact.whatsapp": "Ναι",
+    "contact.viber": "Όχι",
+    "contact.email": "tsimara@example.com",
+    "contact.street": {
+      "el": "Μιχαλακοπούλου 30",
+      "en": "30 Michalakopoulou Street"
+    },
+    "contact.zip": "166 74",
+    "contact.area": {
+      "el": "Γλυφάδα",
+      "en": "Glyfada"
+    },
+    "contact.city": {
+      "el": "Αθήνα",
+      "en": "Athens"
+    },
+    "contact.lat": "37.9800",
+    "contact.lng": "23.7340",
+    "hours.monday": "10:00-14:00, 17:00-21:00",
+    "hours.tuesday": "10:00-14:00, 17:00-21:00",
+    "hours.wednesday": "10:00-14:00",
+    "hours.thursday": "10:00-14:00, 17:00-21:00",
+    "hours.friday": "10:00-14:00, 17:00-21:00",
+    "hours.saturday": "Κλειστό",
+    "hours.sunday": "Κλειστό",
+    "services.1.name": {
+      "el": "Ενδοκρινολογική εξέταση",
+      "en": "Endocrinological examination"
+    },
+    "services.1.description": {
+      "el": "Εξέταση και έλεγχος των ορμονών.",
+      "en": "An examination and a check of the hormones."
+    },
+    "services.1.duration": "40 λεπτά",
+    "services.2.name": {
+      "el": "Έλεγχος θυρεοειδούς",
+      "en": "Thyroid check"
+    },
+    "services.2.description": {
+      "el": "Υπερηχογράφημα και εξετάσεις θυρεοειδούς.",
+      "en": "A thyroid ultrasound and tests."
+    },
+    "services.2.duration": "30 λεπτά",
+    "services.3.name": {
+      "el": "Παρακολούθηση διαβήτη",
+      "en": "Diabetes follow-up"
+    },
+    "services.3.description": {
+      "el": "Τακτική παρακολούθηση και οδηγίες διατροφής.",
+      "en": "Regular follow-up and nutrition advice."
+    },
+    "services.3.duration": "30 λεπτά",
+    "about.education.1.years": "2000-2006",
+    "about.education.1.title": {
+      "el": "Πτυχίο Ιατρικής",
+      "en": "Medical degree"
+    },
+    "about.education.1.place": {
+      "el": "Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών",
+      "en": "National and Kapodistrian University of Athens"
+    },
+    "about.education.2.years": "2006-2011",
+    "about.education.2.title": {
+      "el": "Ειδικότητα Ενδοκρινολογίας",
+      "en": "Endocrinology residency"
+    },
+    "about.education.2.place": {
+      "el": "Γενικό Νοσοκομείο Αθηνών",
+      "en": "Athens General Hospital"
+    },
+    "about.experience.1.years": "2011-2026",
+    "about.experience.1.title": {
+      "el": "Ιδιωτικό ιατρείο",
+      "en": "Private office"
+    },
+    "about.experience.1.place": {
+      "el": "Αθήνα",
+      "en": "Athens"
+    },
+    "about.expertise.1": {
+      "el": "Διαβήτης",
+      "en": "Diabetes"
+    },
+    "about.expertise.2": {
+      "el": "Θυρεοειδής",
+      "en": "Thyroid"
+    },
+    "about.insurance.1": "ΕΟΠΥΥ",
+    "about.insurance.2": "Ιδιωτικές ασφαλίσεις",
+    "faq.1.question": {
+      "el": "Πώς κλείνω ραντεβού;",
+      "en": "How do I book an appointment?"
+    },
+    "faq.1.answer": {
+      "el": "Καλέστε στο 210 555 0111 ή στείλτε e-mail στο tsimara@example.com.",
+      "en": "Call 210 555 0111 or send an e-mail to tsimara@example.com."
+    },
+    "faq.2.question": {
+      "el": "Δέχεστε ΕΟΠΥΥ;",
+      "en": "Do you accept EOPYY?"
+    },
+    "faq.2.answer": {
+      "el": "Ναι, δέχομαι ασφαλισμένους του ΕΟΠΥΥ κατόπιν ραντεβού.",
+      "en": "Yes, I see EOPYY-insured patients by appointment."
+    },
+    "forms.email": "tsimara@example.com",
+    "seo.siteName": {
+      "el": "Δρ. Φαίδρα Τσιμάρα – Ενδοκρινολόγος",
+      "en": "Dr. Faidra Tsimara – endocrinologist"
+    },
+    "seo.home.title": {
+      "el": "Ενδοκρινολόγος στην Αθήνα | Δρ. Φαίδρα Τσιμάρα",
+      "en": "endocrinologist in Athens | Dr. Faidra Tsimara"
+    },
+    "seo.home.description": {
+      "el": "Ραντεβού με ενδοκρινολόγος στην Αθήνα. Ενδοκρινολογικό Ιατρείο Τσιμάρα.",
+      "en": "Book an appointment with an endocrinologist in Athens. Tsimara Endocrinology Office."
+    }
+  },
+  "design": {
+    "seed": "1111"
+  }
+}

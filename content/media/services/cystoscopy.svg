@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>Κυστεοσκόπηση</title>
+  <rect x="6" y="22" width="16" height="20" rx="4"/>
+  <path d="M22 32h18c8 0 14 4 14 12"/>
+  <circle cx="54" cy="50" r="4"/>
+  <path d="M10 28h8M10 36h8"/>
+</svg>

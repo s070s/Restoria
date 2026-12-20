@@ -1,0 +1,18 @@
+{
+  "comment": "Hand-made sample of what the browser reads off a Google Maps place page in English (plan 36): every aria-label in page order, and the panel's visible text. Single reviews and review topics carry their own «stars»/«reviews» labels, which the parser must not take for the place's.",
+  "labels": [
+    "Search Google Maps",
+    "Photo of Ιατρείο Παπαδόπουλου",
+    "4.6 stars ",
+    "128 reviews",
+    "Address: Leof. Vasilissis Sofias 10, Athina 106 74 ",
+    "Phone: 21 0000 0000 ",
+    "5 stars, 101 reviews",
+    "4 stars, 18 reviews",
+    "1 stars, 9 reviews",
+    "4.6 stars",
+    "kind doctor, mentioned in 12 reviews",
+    "5 stars"
+  ],
+  "text": "\nIατρείο Παπαδόπουλου\n4.6\n(128)\n\nUrologist·\nOverview\nReviews\nAbout\n"
+}

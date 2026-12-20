@@ -1,0 +1,26 @@
+<!-- Double opt-in confirmation e-mail for a Doctor's Brevo account.
+     Copy everything below this comment into Brevo: Templates -> Create template -> Email -> the HTML code editor.
+     Replace the five «…» placeholders with the site's own details; keep {{ params.DOIurl }} exactly as it is.
+     Recipe: HUMAN-AND-HANDOVER-STEPS.md, "Set up the Doctor's newsletter (Brevo)". -->
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Επιβεβαίωση εγγραφής</title>
+</head>
+<body style="margin:0;padding:24px;background:#f4f4f4;font-family:Arial,Helvetica,sans-serif;color:#222222;">
+<div style="max-width:560px;margin:0 auto;background:#ffffff;padding:32px;border-radius:8px;line-height:1.6;font-size:16px;">
+<p>Καλησπέρα σας,</p>
+<p>Λάβαμε αίτημα εγγραφής αυτής της διεύθυνσης email στο ενημερωτικό δελτίο του ιατρείου του «Όνομα ιατρού στη γενική», «Ειδικότητα».</p>
+<p>Για να ολοκληρωθεί η εγγραφή, πατήστε το κουμπί:</p>
+<p style="text-align:center;margin:28px 0;">
+<a href="{{ params.DOIurl }}" style="display:inline-block;background:#1f5f8b;color:#ffffff;text-decoration:none;padding:14px 28px;border-radius:6px;font-weight:bold;">Επιβεβαίωση εγγραφής</a>
+</p>
+<p>Αν δεν κάνατε εσείς αυτό το αίτημα, απλώς αγνοήστε αυτό το email: δεν θα προστεθείτε στη λίστα και δεν θα λάβετε τίποτε άλλο.</p>
+<p>Με εκτίμηση,<br>«Όνομα ιατρού»<br>«Ειδικότητα»<br>«Διεύθυνση ιατρείου» · «Τηλέφωνο»</p>
+<hr style="border:none;border-top:1px solid #dddddd;margin:24px 0;">
+<p style="font-size:14px;color:#555555;"><em>English:</em> We received a request to subscribe this address to the office newsletter. Click «Επιβεβαίωση εγγραφής» above to confirm; if it was not you, simply ignore this e-mail.</p>
+</div>
+</body>
+</html>

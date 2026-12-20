@@ -1,0 +1,199 @@
+name: CI
+
+# Gate every push and PR on the same checks that must pass locally:
+# type-check, lint, unit tests, and a full static-export build. Cloudflare
+# Workers Builds deploys `main` on push (docs/developer/DEVELOPER-GUIDE/ §9) — this
+# catches breakage in the repo before the deploy build does.
+#
+# Two jobs. `check`: the repo's own content is the fictional doctor example (Restoria is
+# an editor plus the doctor site engine). `editor-e2e`: the editor driven in a headless Chrome.
+
+# A push to main that changes only documentation starts no run (plan 53, OPS-015: the free plan has 2,000 Actions
+# minutes a month, and each run costs about 11). The list equals CI_SKIPPED_PATHS in scripts/engine-ci-state.mjs
+# (build-pipeline.test.ts checks): «Αναβάθμιση μηχανής…» and `npm run package-editor` judge such a commit by the CI
+# of the last commit that changed code. Pull requests always run, so a required check never waits for a run that
+# cannot start.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**/*.md", "docs/**", "plans/**"]
+  pull_request:
+    branches: [main]
+
+# A newer push to the same branch (or update to the same PR) supersedes the run
+# still in flight — its verdict would be about a commit that is no longer the tip.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+# The job only checks the code out and runs scripts, so the workflow token gets
+# read access to the repository contents and nothing else: no write scope for a
+# compromised dependency or action to borrow.
+permissions:
+  contents: read
+
+jobs:
+  check:
+    # A fixed image, not `ubuntu-latest`: GitHub moves "latest" to Ubuntu 26.04 in October 2026, and a runner
+    # change must not turn CI red in the middle of a sale with no code change (plan 45 E4). To move: try
+    # `ubuntu-26.04` on a branch first, then change both jobs here (docs/developer/DEVELOPER-GUIDE/ §9 "CI").
+    runs-on: ubuntu-24.04
+    steps:
+      # Every action is pinned to a full commit SHA, not a tag: a tag can be
+      # moved to different code, and this job runs `npm ci` and the build with
+      # the token in reach. The trailing `# v7` names the release the SHA is;
+      # Dependabot bumps the two together (.github/dependabot.yml).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          # Nothing after checkout pushes or fetches, so don't leave the token
+          # in .git/config for the install scripts of `npm ci` to read.
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          # The one place the Node version is written is .nvmrc (plan 39 A20), so
+          # CI, local dev and the docs cannot drift apart. Node 24 ships npm 11,
+          # which is what generated package-lock.json. npm 10 on Node 22
+          # resolves the tree differently and rejects the lockfile under strict
+          # `npm ci`.
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate route types
+        # tsc needs Next's generated PageProps/LayoutProps types, which
+        # only exist after a build or an explicit typegen.
+        run: npx next typegen
+
+      - name: Type-check
+        run: npx tsc --noEmit
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Editor labels coverage
+        # Every content.json field a future editor form could render must
+        # have a Greek label (plan 15 task 6) — this fails the build the
+        # moment a schema.ts field ships with no matching editor-labels.el.ts
+        # entry, rather than the gap surfacing later as raw English/camelCase
+        # in front of an operator.
+        run: npm run lint:editor-labels
+
+      - name: Test
+        run: npm test
+
+      - name: Content quality report
+        # Reports photoless items, translation gaps and auto-derived gallery
+        # alt text. Deliberately non-blocking: what is acceptable is a
+        # per-client call, so this is a number to read before handover, not
+        # a gate.
+        run: npm run audit-content
+
+      - name: Image variant cache
+        # scripts/optimize-media.mjs keeps every photo's finished AVIF and webp files under
+        # .next/cache/restoria-media/ (p30-05), so a build whose photos did not change encodes
+        # nothing. The key follows the lockfile (sharp's version) and the photos; the restore
+        # key brings the last run's entries along when either changed, and a photo that did not
+        # change is still a hit. The script deletes the entries no photo uses any more, so the
+        # saved cache stays as big as the photos.
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .next/cache/restoria-media
+          key: media-variants-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-${{ hashFiles('content/media/**') }}
+          restore-keys: |
+            media-variants-${{ runner.os }}-
+
+      - name: Build (static export)
+        # `postbuild` ends with the two blocking audits (build-pipeline.test.ts checks), so they are not repeated as
+        # steps (plan 53, OPS-015): audit-routes (the HTML pages under out/<locale>/ are exactly the pages the
+        # document serves; a file the prune step missed is a soft 404 that Cloudflare answers with HTTP 200) and
+        # audit-headings (exactly one <h1> per page and no skipped level).
+        run: npm run build
+
+      - name: Bundle budget
+        # First-load JavaScript per route, read from the build's own
+        # .next/diagnostics/route-bundle-stats.json (plan 39 A13): a change that
+        # makes a public page ship more script than its budget fails here, not
+        # months later on a phone. A raise needs a written reason in the commit.
+        run: node scripts/bundle-budget.mjs
+
+      - name: Pinned pages
+        # The unchanged-sites rule (RS-UPG-GUARD): the built doctor example compared with its record in
+        # src/lib/test-fixtures/pinned-pages/ (a new look's own CSS rules pass, a changed present page or rule fails).
+        # An intended change is re-recorded as DEVELOPER-GUIDE says; never here, and never continue-on-error.
+        run: node scripts/pinned-pages.mjs check
+
+      # What this runner built, kept only when the step above fails, so a difference can be read page by page.
+      - name: Keep the built pages of a failed run
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: built-pages
+          path: |
+            out/**/*.html
+            out/_next/static/**/*.css
+          retention-days: 3
+
+  editor-e2e:
+    # The editor's browser run (scripts/e2e-editor.mjs, plan 45 E5): builds the editor, starts it on a temp
+    # workspace and drives it in the runner's own Google Chrome, headless. Everything it writes lives under one
+    # temp folder; the publishing key file does not exist, so no site is ever backed up to GitHub or Cloudflare.
+    # The dr-deigmatias steps skip themselves because that folder is not in the checkout.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      E2E_ROOT: /tmp/restoria-e2e
+      # The editor's and the script's workspace (the runner is thrown away after the job): every folder is under E2E_ROOT, the secrets file does not exist.
+      RESTORIA_SITES_DIR: /tmp/restoria-e2e/sites
+      RESTORIA_REPOS_DIR: /tmp/restoria-e2e/repos
+      RESTORIA_AUDIT_DIR: /tmp/restoria-e2e/audit
+      RESTORIA_DATA_DIR: /tmp/restoria-e2e/data
+      RESTORIA_SECRETS_FILE: /tmp/restoria-e2e/no-secrets.json
+      EDITOR_PORT: "3300"
+      BASE_URL: http://127.0.0.1:3300
+      CHROME_PATH: /usr/bin/google-chrome
+      # The runner forbids Chrome's own sandbox for a normal user; the page under test is this repo's own editor.
+      E2E_NO_SANDBOX: "1"
+      PLAYWRIGHT_CORE: /tmp/restoria-playwright/node_modules/playwright-core
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install playwright-core (outside the project)
+        # Not a dependency of this project (scripts/browser-paths.mjs): the script loads it from PLAYWRIGHT_CORE.
+        # It drives the Chrome already on the runner, so no browser download.
+        run: npm install --prefix /tmp/restoria-playwright --no-save --no-package-lock --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
+
+      - name: Build and start the editor
+        run: |
+          mkdir -p "$E2E_ROOT/sites" "$E2E_ROOT/repos" "$E2E_ROOT/audit" "$E2E_ROOT/data"
+          nohup npm run editor -- --port "$EDITOR_PORT" > "$E2E_ROOT/editor.log" 2>&1 &
+          # The first start builds the editor: wait up to 10 minutes for the dashboard to answer.
+          for attempt in $(seq 1 300); do
+            if curl --silent --fail --output /dev/null "http://127.0.0.1:$EDITOR_PORT/restoria"; then
+              echo "The editor answered after $attempt checks."
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "The editor did not start. Its log:"
+          cat "$E2E_ROOT/editor.log"
+          exit 1
+
+      - name: Editor end-to-end run
+        run: node scripts/e2e-editor.mjs --runs 1
+
+      - name: Editor log
+        if: failure()
+        run: tail -n 200 "$E2E_ROOT/editor.log"

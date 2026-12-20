@@ -1,0 +1,6 @@
+{
+  // The editor's production build (`npm run editor`, src/lib/editor-mode.ts) hands Next this file instead of
+  // tsconfig.json: Next writes its build folder's type paths into the tsconfig it uses, except into one that
+  // `extends` another, so the committed tsconfig.json stays unchanged.
+  "extends": "./tsconfig.json"
+}
