@@ -18,14 +18,11 @@ const EMPTY_SENTENCE = "Δεν υπάρχουν ακόμη ροές εργασι
 const STATE_WORDS = ["Δεν έχει τρέξει", "Σε εξέλιξη", "Περιμένει εσάς", "Για αργότερα", "Ολοκληρώθηκε", "Απέτυχε"];
 
 export async function workflowsHubSteps(run, page, helpers) {
-  const { step, assert, openDialog, closeTop } = helpers;
+  const { step, assert, openDialog, openDashboardSearch, closeTop } = helpers;
   const { baseUrl } = run.config;
 
   await step(run, page, "workflows hub: «Λογαριασμοί και κλειδιά…» opens from the command search, lists the workflows (or says there are none) and closes", async () => {
-    await page.goto(`${baseUrl}/restoria`);
-    await page.getByRole("heading", { name: "Οι ιστότοποί μου" }).waitFor();
-    await page.keyboard.press("Control+K");
-    const palette = openDialog(page);
+    const palette = await openDashboardSearch(page, baseUrl);
     await palette.getByRole("combobox", { name: "Αναζήτηση εντολών" }).fill("Λογαριασμοί και κλειδιά");
     await palette.getByRole("option", { name: COMMAND, exact: true }).first().click();
     const dialog = openDialog(page);

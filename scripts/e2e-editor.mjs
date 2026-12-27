@@ -546,6 +546,20 @@ const noticeUndo = (page) => page.locator(".editor-notices").getByRole("button",
 const settingsPane = (page) => page.locator("[data-editor-panel]").last();
 const inspector = (page) => page.locator('[data-editor-panel="inspector"]');
 const openDialog = (page) => page.locator("dialog[open]").last();
+/**
+ * Loads the dashboard and opens its command search; returns the search's dialog. The heading is in the server's HTML, before
+ * the page listens to Ctrl K, so a key pressed then is lost: it is pressed until the search is open. A press while a dialog
+ * is open does nothing (`sites-dashboard.tsx`).
+ */
+async function openDashboardSearch(page, baseUrl) {
+  await page.goto(`${baseUrl}/restoria`);
+  await page.getByRole("heading", { name: TEXT.dashboard }).waitFor();
+  await waitUntil(async () => {
+    await page.keyboard.press("Control+K");
+    return (await page.locator("dialog[open]").count()) > 0;
+  }, "the dashboard's command search to open on Ctrl K");
+  return openDialog(page);
+}
 /** The «Ενότητες» popover's rows and handles (open it first: `openOutline`). */
 const outlineRows = (page) => page.locator(".outline-list .outline-select");
 const outlineHandles = (page) => page.locator(".outline-list .outline-handle");
@@ -1554,10 +1568,7 @@ async function clientRecordSteps(run, page) {
   // UXF-11: the one file door. Ctrl+K and «Νέος ιστότοπος…» offer «Από αρχείο…» (no «Από φόρμα στοιχείων…» any more), and the old
   // intake address leads to «Πελάτες» with the notice that its import is part of «Από αρχείο…».
   await step(run, page, "file door: Ctrl+K and «Νέος ιστότοπος…» offer «Από αρχείο…», and /restoria/intake redirects to «Πελάτες» with a notice", async () => {
-    await page.goto(`${baseUrl}/restoria`);
-    await page.getByRole("heading", { name: TEXT.dashboard }).waitFor();
-    await page.keyboard.press("Control+K");
-    const palette = openDialog(page);
+    const palette = await openDashboardSearch(page, baseUrl);
     const search = palette.getByRole("combobox", { name: "Αναζήτηση εντολών" });
     await search.fill("αρχείο");
     await palette.getByRole("option", { name: /^Από αρχείο…/ }).first().waitFor();
@@ -2029,10 +2040,7 @@ async function openQuickstartPanel(page, baseUrl) {
  * answers the open dialog.
  */
 async function openImportDialog(page, baseUrl) {
-  await page.goto(`${baseUrl}/restoria`);
-  await page.getByRole("heading", { name: TEXT.dashboard }).waitFor();
-  await page.keyboard.press("Control+K");
-  const palette = openDialog(page);
+  const palette = await openDashboardSearch(page, baseUrl);
   await palette.getByRole("combobox", { name: "Αναζήτηση εντολών" }).fill("Εισαγωγή αρχείου γρήγορης έναρξης");
   await palette.getByRole("option", { name: "Εισαγωγή αρχείου γρήγορης έναρξης…", exact: true }).first().click();
   const dialog = openDialog(page);
@@ -2256,10 +2264,7 @@ async function quickstartStepsIn(run, page, dir) {
   });
 
   await step(run, page, "quickstart: Ctrl K finds all five commands, and the data commands ask for the site", async () => {
-    await page.goto(`${baseUrl}/restoria`);
-    await page.getByRole("heading", { name: TEXT.dashboard }).waitFor();
-    await page.keyboard.press("Control+K");
-    const palette = openDialog(page);
+    const palette = await openDashboardSearch(page, baseUrl);
     const search = palette.getByRole("combobox", { name: "Αναζήτηση εντολών" });
     for (const label of QUICKSTART_COMMANDS) {
       await search.fill(label.replace("…", ""));
@@ -4018,6 +4023,7 @@ const STEP_HELPERS = Object.freeze({
   testSlug,
   listClientRecords,
   openDialog,
+  openDashboardSearch,
   openQuickstartPanel,
   openImportDialog,
 });
