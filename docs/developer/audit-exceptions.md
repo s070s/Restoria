@@ -1,6 +1,6 @@
 # npm audit — accepted exceptions
 
-Last checked: 2026-11-20
+Last checked: 2026-12-27
 
 **In one sentence:** when `npm audit` complains, compare it with this page. A problem that can reach a visitor's
 browser or a site's Worker is fixed at once; anything else is written down here with its reason and a date to look
@@ -8,8 +8,10 @@ again, so nobody has to judge it from scratch.
 
 ## Where things stand
 
-Reviewed 2026-11-20 on `next` 16.4.6, `react` and `react-dom` 19.3.1, `eslint` 9.39.5, `eslint-config-next` 16.4.6,
+Reviewed 2026-12-27 on `next` 16.4.6, `react` and `react-dom` 19.3.1, `eslint` 9.39.5, `eslint-config-next` 16.4.6,
 `sharp` 0.35.5 and `wrangler` 4.153.0: `npm audit` and `npm audit --omit=dev` both report **0 advisories**.
+The two of December 2026 (`semver` moderate, `minimatch` low, both in the lint and build tools only) were same-major patches and
+were applied: `semver` 6.3.2 and 7.8.6, `minimatch` 11.0.13.
 
 **There are no accepted exceptions right now.** **Re-review by:** 2027-01-30, or sooner when `npm audit` reports
 anything.

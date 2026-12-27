@@ -1,6 +1,6 @@
 # Restoria
 
-Last checked: 2026-12-05
+Last checked: 2026-12-27
 
 Restoria is the studio's **editor plus the doctor site engine**: the local multi-site editor (`npm run editor`, the
 dashboard at `/restoria`, with its live-preview frame at `/admin/preview`) and the shared engine every client site is
@@ -137,6 +137,11 @@ and open http://localhost:3000/el (Greek) or `/en` (English).
 - **Delete** moves a site's folder to `data/sites/.trash/<slug>--<time>/`. The dashboard's Trash («Κάδος») restores it;
   Delete forever («Οριστική διαγραφή») and Empty trash («Άδειασμα κάδου») remove from the trash for good, on this PC only (the GitHub copy and the live
   site stay); they ask the site's name, or the word «ΑΔΕΙΑΣΜΑ», while the move to the trash is a plain question.
+- **Accounts and keys… («Λογαριασμοί και κλειδιά…»)** on the dashboard runs the account work on Cloudflare, GitHub, Brevo,
+  the domain and Google as step-by-step workflows: first business setup, a new computer, renewing the keys, a client's
+  accounts, domain and email, colleagues, the site handover, a client who leaves. The editor does what the services let it
+  do and opens the right page for the steps a person must click; a workflow that deletes something asks for a typed word
+  first. Runs are kept in `data/control-plane.db`, never with a key in them, and can be resumed.
 - **Everything else about the editor** (the dashboard, New client… («Νέος πελάτης…»), Clients («Πελάτες»), the editor screen, Composition («Σύνθεση»), the
   library, every command and message) is in the Owner's editor guide, `docs/owner/EDITOR-GUIDE/` (Restoria repository only).
   The code map is `docs/developer/DEVELOPER-GUIDE/` §7 and §8.
@@ -144,15 +149,17 @@ and open http://localhost:3000/el (Greek) or `/en` (English).
 ### Publishing from the editor
 
 - **The secrets file.** The control-plane Cloudflare key, the GitHub organization and the expected GitHub login live in
-  `%USERPROFILE%\.restoria\secrets.json`, outside every repository, or in the file `RESTORIA_SECRETS_FILE` names. Never
-  commit, paste or share it; tests set `RESTORIA_SECRETS_FILE` to a temp file. How it is written, encrypted and moved:
+  `%USERPROFILE%\.restoria\secrets.json`, outside every repository, or in the file `RESTORIA_SECRETS_FILE` names. The
+  same file keeps each site's build key and Brevo key, so renewing or repairing one needs no new paste. It is encrypted
+  for this Windows user only. Never commit, paste or share it; tests set `RESTORIA_SECRETS_FILE` to a temp file. How it is written and moved:
   [`docs/developer/RUNBOOK/`](docs/developer/RUNBOOK/03-3-operating-notes.md) §3.
 - **How it works.** GitHub goes through `gh`; builds run on Cloudflare Workers Builds in each site's own account,
   triggered by a push to the site repository's `main`; every command previews its plan before it changes anything; each
   site's folder is also backed up to the branch `restoria-draft` of its private repository, which never builds. The
   details: [`docs/developer/DEVELOPER-GUIDE/`](docs/developer/DEVELOPER-GUIDE/12-9-deploying/05-publishing-from-the-editor-plan-35.md) §9.
 - **Changing PC:** a new Cloudflare key (delete the old one), `gh auth login` again, and `data\sites\` (copied, or
-  restored with Restore from GitHub… («Επαναφορά από GitHub…»)): [`docs/developer/RUNBOOK/`](docs/developer/RUNBOOK/02-2-recovery-procedures/06-2f-changing-pc-or-a-lost-pc.md) §2f.
+  restored with Restore from GitHub… («Επαναφορά από GitHub…»)). The workflow New computer («Νέος υπολογιστής») walks
+  through the sign-in and the keys; each site's build key and Brevo key are pasted once more when they are next renewed: [`docs/developer/RUNBOOK/`](docs/developer/RUNBOOK/02-2-recovery-procedures/06-2f-changing-pc-or-a-lost-pc.md) §2f.
 - **Emergency fallback** when the editor or Workers Builds cannot publish: build and deploy by hand from the site's own
   repository, never from this engine repository
   ([`docs/developer/RUNBOOK/`](docs/developer/RUNBOOK/02-2-recovery-procedures/01-2a-roll-back-a-bad-deploy.md) §2a, route C).
@@ -191,6 +198,7 @@ in [`docs/developer/DEVELOPER-GUIDE/`](docs/developer/DEVELOPER-GUIDE/README.md)
 | `npm run audit-headings` | One `<h1>` per page and no skipped levels in `out/`; needs a build first |
 | `npm run audit-routes` | The pages in `out/` are exactly the pages the document serves; needs a build first |
 | `node scripts/bundle-budget.mjs` | First-load JavaScript budget per route, from the last build |
+| `node scripts/pinned-pages.mjs check` | The built example against its recorded pages, so an engine change never alters an existing site's look unnoticed; needs a build first. An intended change is recorded with `record` and a reason in the commit |
 | `node scripts/compare-out.mjs --strict <out A> <out B>` | Two built `out/` folders byte for byte (`--placeholders`: chunk names and build id replaced, JS sizes reported) |
 | `node scripts/e2e-editor.mjs` | The editor's end-to-end run in headless Chrome against a running editor; needs `E2E_SITES_DIR` or `RESTORIA_SITES_DIR` set to the editor's sites folder |
 | `npx tsx scripts/seo-checklist.mjs [--base-url=<url>]` | The SEO checklist over `out/` or a live site; fails on any failed check |
@@ -223,7 +231,7 @@ in [`docs/developer/DEVELOPER-GUIDE/`](docs/developer/DEVELOPER-GUIDE/README.md)
 | `npx tsx scripts/gen-section-docs.mjs` | Regenerates `docs/developer/SECTION-PROPS.md` |
 | `npm start` | Serves the production build on `127.0.0.1` only (a local check, not the deploy) |
 
-In Restoria only, not in a site repository (the keep set leaves them out): `scripts/e2e-editor.mjs`, `scripts/seo-checklist.mjs`, `scripts/gen-section-docs.mjs`, `scripts/lint-editor-labels.mjs`, `scripts/gen-google-fonts.mjs` and the editor's own scripts.
+In Restoria only, not in a site repository (the keep set leaves them out): `scripts/e2e-editor.mjs`, `scripts/pinned-pages.mjs`, `scripts/seo-checklist.mjs`, `scripts/gen-section-docs.mjs`, `scripts/lint-editor-labels.mjs`, `scripts/gen-google-fonts.mjs` and the editor's own scripts.
 
 On a Windows PC with an antivirus, set `TEMP` and `TMP` to a folder the antivirus skips before `npm run check`, or use
 `npm run test:local`. Details: `docs/developer/DEVELOPER-GUIDE/` §6.
@@ -258,7 +266,7 @@ None is required.
 | `RESTORIA_OFFLINE` | Set to `true` by «Απόκρυψη από το κοινό…» on the build trigger; the deploy then deploys nothing. Never set by hand |
 | `RESTORIA_SITES_DIR` | Local editor: the folder of the editor's sites. Default `data/sites/` |
 | `RESTORIA_SECRETS_FILE` | Local editor: the publishing credentials file. Default `%USERPROFILE%\.restoria\secrets.json`, outside every repository (encrypted for the Windows user). Tests always set it to a temp file |
-| `RESTORIA_CONTROL_PLANE_DB` | Local editor: the SQLite file (clients, colleagues, upgrade runs). Default `data/control-plane.db`; in memory under a test run |
+| `RESTORIA_CONTROL_PLANE_DB` | Local editor: the SQLite file (clients, colleagues, upgrade runs, account workflow runs). Default `data/control-plane.db`; in memory under a test run |
 | `RESTORIA_AUDIT_DIR` | Local editor: the folder of the publishing audit logs. Default `data/audit/` |
 | `RESTORIA_REPOS_DIR` | Local editor: the folder of the site repositories' working copies. Default `data/repos/` |
 | `RESTORIA_DATA_DIR` | Local editor: the folder of `control-plane.db`, sample files, client files, domain dates and the component library. Default `data/`; a packaged copy sets it to `%USERPROFILE%\Restoria-data\data\` |
@@ -315,6 +323,9 @@ deploy.**
   until switched on). `POST /api/newsletter` (a Brevo double opt-in) fails closed on its own: `503
   newsletter_unavailable` until Brevo is set up, `502 newsletter_failed` when Brevo refuses. Neither stores anything:
   the emailed notification is the only copy of a form submission. Any other path under `/api/` answers a JSON 404.
+- **Weekly job:** every Monday the Worker makes one read-only call with the site's Brevo key, because Brevo deletes a key
+  unused for 90 days, and emails the form inbox when Brevo refuses it; three times a year it also reminds the Doctor to log
+  in to Brevo (`triggers.crons` in `wrangler.jsonc`). A site without Brevo makes no call.
 - **Self-hosted video:** the Worker answers `GET`/`HEAD` on `/images/video/*` and `/media/video/*` with byte ranges
   (`206`), which Safari and iPhones need and Workers Static Assets never gives (`src/worker/video.ts`). Cloudflare
   refuses a static asset above 25 MiB. The `curl` check is in `docs/developer/RUNBOOK/` §3.
@@ -339,13 +350,17 @@ npm run test:changed   # only the tests your change affects (versus main)
 npm run check          # the whole chain before a commit is merged
 ```
 
-Work on a branch and merge to `main`; CI checks every push. A site gets engine changes through Upgrade engine… («Αναβάθμιση μηχανής…») in
+Work on a branch and merge to `main`. CI runs on every pull request and on every push to `main` that changes more than
+documentation, as two jobs: `check` (types, lint, tests, build, bundle budget, pinned pages) and `editor-e2e` (the editor
+in headless Chrome). A site gets engine changes through Upgrade engine… («Αναβάθμιση μηχανής…») in
 the editor.
 
 ## Dependencies & upgrades
 
 - **Pinning rule:** the framework core (`next`, `react`, `react-dom`, `eslint-config-next`, `next-intl`) is grouped by
-  Dependabot (`.github/dependabot.yml`, engine repo only) because the pieces are tightly coupled. Everything else uses caret (`^`) ranges.
+  Dependabot (`.github/dependabot.yml`, engine repo only) because the pieces are tightly coupled. `next` with its ESLint packages, `react` and
+  `react-dom` are pinned to exact versions, `lucide-react` stays on 1.41 (later versions change every page's HTML) and
+  `xlsx` comes from its maker's own download address; everything else uses caret (`^`) ranges.
   The committed `package-lock.json` is the source of truth; installs use `npm ci`.
 - **Updates:** Dependabot opens grouped pull requests that are never auto-merged, every 6 months, plus immediate
   security pull requests (when Dependabot alerts and security updates are switched on for the repository, a GitHub
