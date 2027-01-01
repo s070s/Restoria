@@ -685,8 +685,9 @@ test("AUD-02-a-003: a footer with no phone, e-mail, address or social link has n
 });
 
 test("AUD-02-a-003: the copyright line drops the name's slot when the name is empty", () => {
+  // The server render shows the build's year, whatever today's year is.
   const line = (name: string, locale: "el" | "en" = "el") => textOf(render(createElement(Copyright, { name, buildYear: 2026 }), locale));
-  assert.equal(line("Όνομα"), `© ${new Date().getFullYear()} Όνομα. Με επιφύλαξη παντός δικαιώματος.`);
-  assert.equal(line(""), `© ${new Date().getFullYear()}. Με επιφύλαξη παντός δικαιώματος.`);
-  assert.equal(line("  ", "en"), `© ${new Date().getFullYear()}. All rights reserved.`);
+  assert.equal(line("Όνομα"), "© 2026 Όνομα. Με επιφύλαξη παντός δικαιώματος.");
+  assert.equal(line(""), "© 2026. Με επιφύλαξη παντός δικαιώματος.");
+  assert.equal(line("  ", "en"), "© 2026. All rights reserved.");
 });
